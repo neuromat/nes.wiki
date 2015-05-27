@@ -1,7 +1,6 @@
-### Diretrizes para a padronização do uso de questionários do LimeSurvey 
 (Dezembro / 2014) 
 
-1. Guidelines related to questionnaires structure:
+#### Guidelines related to questionnaires structure:
 
 Propriedades (configurações gerais) que todo questionário deve ter:
 * Entrar em: “Configurações Gerais” >> aba “Códigos de acesso (Tokens)” >> colocar “sim” para a opção “Habilitar a persistência das respostas baseadas em códigos de acesso?”
