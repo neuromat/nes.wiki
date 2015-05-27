@@ -15,6 +15,6 @@ Módulos adicionais - ver arquivo requirements.txt do projeto
 
 Primeiramente é necessário instalar o PIP, o instalador de pacotes do Python
 
-<sudo apt-get install python-pip>
+    sudo apt-get install python-pip
 
 
