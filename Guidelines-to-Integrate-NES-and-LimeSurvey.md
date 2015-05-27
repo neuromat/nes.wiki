@@ -1,8 +1,8 @@
 ### Diretrizes para a padronização do uso de questionários do LimeSurvey 
-### (Dezembro / 2014) 
+(Dezembro / 2014) 
 
 - Propriedades (configurações gerais) que todo questionário deve ter:
-Entrar em: “Configurações Gerais” >> aba “Códigos de acesso (Tokens)” >> colocar “sim” para a opção “Habilitar a persistência das respostas baseadas em códigos de acesso?”
+* Entrar em: “Configurações Gerais” >> aba “Códigos de acesso (Tokens)” >> colocar “sim” para a opção “Habilitar a persistência das respostas baseadas em códigos de acesso?”
 - “Cabeçalho” de perguntas que todo questionário deve ter:
 Número identificador do participante do estudo → código do campo: “subjectid”
 Número identificador do avaliador → código do campo: “responsibleid”
