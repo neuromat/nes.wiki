@@ -1,0 +1,1 @@
+Current version (0.2) supports the creation and management of [[patients]], [[users]], [[studies]], and [[questionnaires]].
