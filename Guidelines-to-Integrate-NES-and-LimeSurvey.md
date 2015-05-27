@@ -1,4 +1,4 @@
-(Dezembro / 2014) 
+(v0.1 - Dezembro / 2014) 
 
 #### Guidelines related to questionnaires structure:
 
@@ -21,7 +21,7 @@ Sobre os códigos usados nas perguntas, convencionaremos o uso de prefixos no no
 * Campos calculados a partir das respostas dadas a outras perguntas (ou seja, campos do tipo “fórmula” → prefixo “for”
 * Para números identificadores → prefixo “id”. 
 
-2. Guidelines related to questionnaires fill:
+#### Guidelines related to questionnaires fill:
 
 Deve-se usar “Códigos de acesso” (Tokens) para controlar as permissões de preenchimento. Para todo novo preenchimento de um questionário, é necessário ter um código de acesso. Para os questionários que serão utilizados pelo sistema, os códigos de acesso serão gerados automaticamente no momento do preenchimento. Para os outros questionários, os códigos de acesso devem ser gerados pelo administrador do questionário. O administrador deve distribuir os códigos para os pesquisadores responsáveis pelo preenchimento do questionário.
 * Antes de gerar os códigos de acesso, é necessário criar uma tabela de tokens para o questionário. Para isso, o administrador deve acessar o menu “Gerenciamento de códigos de acesso” e depois clicar no botão “Inicializar códigos de acesso”. 
