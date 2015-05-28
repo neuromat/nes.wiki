@@ -1,25 +1,16 @@
-(v0.1 - Dezembro / 2014) 
+(v0.2 - Maio / 2015) 
 
 #### Guidelines related to questionnaires structure:
 
-Propriedades (configurações gerais) que todo questionário deve ter:
+Para que um questionário criado no LimeSurvey possa ser usado no sistema NES, é preciso que esse questionário tenha algumas propriedades descritas a seguir. : 
+
+**Propriedades (configurações gerais) que todo questionário deve ter:**
 * Entrar em: “Configurações Gerais” >> aba “Códigos de acesso (Tokens)” >> colocar “sim” para a opção “Habilitar a persistência das respostas baseadas em códigos de acesso?”
 
-“Cabeçalho” de perguntas que todo questionário deve ter:
+**“Cabeçalho” de perguntas que todo questionário deve ter:**
 * Número identificador do participante do estudo → código do campo: “subjectid”
 * Número identificador do avaliador → código do campo: “responsibleid”
 * Data do preenchimento → código do campo: “acquisitiondate”
-
-Sobre os códigos usados nas perguntas, convencionaremos o uso de prefixos no nome do código que caracterizem o tipo de dado da resposta:
-* Campos para a digitação de números inteiros → prefixo “int”
-* Campos para a digitação de números decimais → prefixo “dec”
-* Campos para a digitação de texto → prefixo “tex”
-* Campos para a digitação ou seleção de datas → prefixo “dat”
-* Campos com resposta do tipo “sim” ou “não” → prefixo “sn”
-* Campos para a seleção de uma única opção dentre várias → prefixo “opc”
-* Campos para a seleção de uma ou mais opções dentre várias → prefixo “lis”
-* Campos calculados a partir das respostas dadas a outras perguntas (ou seja, campos do tipo “fórmula” → prefixo “for”
-* Para números identificadores → prefixo “id”. 
 
 #### Guidelines related to questionnaires fill:
 
@@ -36,6 +27,24 @@ Sempre que um novo preenchimento for iniciado ou para continuar um preenchimento
 * No Chrome: aperte  [CTRL + SHIFT + N]
 * No Firefox: aperte [CTRL + SHIFT + P]
 * No Internet Explorer: [CTRL + SHIFT + P] 
+
+
+***
+### Naming Conventions for Question Codes
+
+Para facilitar o entendimento e a manipulação dos dados coletados por meio dos questionários, aconselha-se usar um prefixo no código (identificador) de cada questão que caracterize o tipo de dado da resposta que é dada à questão. Por exemplo, para uma questão do tipo "Qual é a sua idade?", *intIdade* seria um bom código; o prefixo *int* pode designar que o valor para a idade é um número inteiro.
+ 
+A lista a seguir contém uma sugestão de prefixos para os tipos de respostas mais frequentes:
+* Campos para a digitação de números inteiros → prefixo “int”
+* Campos para a digitação de números decimais → prefixo “dec”
+* Campos para a digitação de texto → prefixo “tex”
+* Campos para a digitação ou seleção de datas → prefixo “dat”
+* Campos com resposta do tipo “sim” ou “não” → prefixo “sn”
+* Campos para a seleção de uma única opção dentre várias → prefixo “opc”
+* Campos para a seleção de uma ou mais opções dentre várias → prefixo “lis”
+* Campos calculados a partir das respostas dadas a outras perguntas (ou seja, campos do tipo “fórmula” → prefixo “for”
+* Para números identificadores → prefixo “id”. 
+
 
 Instruções para criar campos calculados a partir da resposta de outros:
 http://manual.limesurvey.org/Expression_Manager
