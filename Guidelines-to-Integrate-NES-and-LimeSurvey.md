@@ -38,7 +38,7 @@ Para um questionário que joi ativado:
 Para um questionário que ainda não foi ativado, o uso de códigos de acesso para controlar as permissões de preenchimento pode ser habilitado no momento da ativação do questionário:
 * Depois que o questionário estiver pronto para uso, entrar no menu `Ativar questionário` e depois clicar no botão `Salvar / Ativar pesquisa`
 * Na tela seguinte, clicar no botão `Mudar para modo de acesso restrito`
-* Na tela seguinte, clicar no botão `Inicialiazar códigos de acesso`
+* Na tela seguinte, clicar no botão `Inicializar códigos de acesso`
 * Na tela seguinte, clicar no botão `Continuar`
 
 ***
