@@ -7,7 +7,8 @@ Para que um questionário criado no LimeSurvey possa ser usado no sistema NES, �
 **Propriedades (configurações gerais) que todo questionário deve ter:**
 * Entrar em: “Configurações Gerais” >> aba “Códigos de acesso (Tokens)” >> colocar “sim” para a opção “Habilitar a persistência das respostas baseadas em códigos de acesso?”
 
-**“Cabeçalho” de perguntas que todo questionário deve ter:**
+**Grupo de perguntas que todo questionário deve ter:**
+O questionário deve ter um grupo de questões ocultas chamado *NESIdentification*. Esse grupo deve conter as seguintes três questões: 
 * Número identificador do participante do estudo → código do campo: “subjectid”
 * Número identificador do avaliador → código do campo: “responsibleid”
 * Data do preenchimento → código do campo: “acquisitiondate”
@@ -44,7 +45,3 @@ A lista a seguir contém uma sugestão de prefixos para os tipos de respostas ma
 * Campos para a seleção de uma ou mais opções dentre várias → prefixo “lis”
 * Campos calculados a partir das respostas dadas a outras perguntas (ou seja, campos do tipo “fórmula” → prefixo “for”
 * Para números identificadores → prefixo “id”. 
-
-
-Instruções para criar campos calculados a partir da resposta de outros:
-http://manual.limesurvey.org/Expression_Manager
