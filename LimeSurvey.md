@@ -4,4 +4,7 @@ The LimeSurvey application can be downloaded from www.limesurvey.org. A comprehe
 1. The page https://manual.limesurvey.org/Installation explains how to install the system in a new server;
 2. The page https://manual.limesurvey.org/Creating_surveys_-_Introduction is a manual giving the main concepts and some instructions about how to create surveys using the LimeSurvey.
 
+1. Teste
+
+
 In order to integrate NES and LimeSurvey, it is necessary to follow some guidelines that are presented in [[Guidelines to Integrate NES and LimeSurvey]] page.
