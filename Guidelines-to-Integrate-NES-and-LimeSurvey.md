@@ -23,7 +23,7 @@ Esse grupo deve conter três questões, com os mesmos códigos e tipos definidos
 * Data do preenchimento → código do campo: `acquisitiondate`
 
 É possível incluir facilmente esse grupo de questões em um questionário por meio da funcionalidade de *importação de grupo* disponível no LimeSurvey. Para importar o grupo `NESIdentification` para um questionário, siga os seguintes passos:
-* Faça o download do arquivo `NESIdentification.lsg` disponível em [ttps://github.com/neuromat/nes/](ttps://github.com/neuromat/nes/)
+* Faça o download do arquivo `NESIdentification.lsg` disponível em [https://github.com/neuromat/nes/](https://github.com/neuromat/nes/)
 * Abra o questionário para edição no LimeSurvey
 * Entrar no menu `Adicionar novo grupo ao questionário` e depois na aba `Importar grupo de questões` 
 * No campo `Arquivo de grupo de questões (*.lsg/*.csv):`, selecionar o arquivo `NESIdentification.lsg` baixado na máquina
