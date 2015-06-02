@@ -1,6 +1,7 @@
 LimeSurvey is an open-source survey application used by NES to manage questionnaires applied to experiments subjects.
 
 The LimeSurvey application can be downloaded from www.limesurvey.org. A comprehensive manual can be found in https://manual.limesurvey.org/LimeSurvey_Manual. Two sections of it are specially important:
+
 1. The page https://manual.limesurvey.org/Installation explains how to install the system in a new server;
 
 2. The page https://manual.limesurvey.org/Creating_surveys_-_Introduction is a manual giving the main concepts and some instructions about how to create surveys using the LimeSurvey.
