@@ -3,4 +3,4 @@ The Research, Innovation and Dissemination Center for Neuromathematics (CEPID Ne
 This documentation is divided in  3 parts:
 * [[Installation]]: Shows the step-by-step required to install NES in a new location;
 * [[LimeSurvey]]: Explains how LimeSurvey, an open source system for online question-and-answer surveys, can be used in a way that allows future integration with NES;
-* [[User Guide]]: Explains the utility and how to use functionality of NES.
+* [[User Guide |3. User Guide]]: Explains the utility and how to use functionality of NES.
