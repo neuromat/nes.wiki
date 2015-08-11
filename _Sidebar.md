@@ -6,6 +6,5 @@
     1. [[Users]] 
     1. [[Studies]] 
         1. [[Experiments]] 
-            1. [[Teste]]
     1. [[Questionnaires]] 
     1. [[Permissions]]
