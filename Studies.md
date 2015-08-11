@@ -11,3 +11,5 @@ To access the list of studies already registered in the system, click in the _St
 
 Users can see more information about an existing study by clicking on its title:
 ![Screenshot showing information about an existing study](https://github.com/neuromat/nes/blob/master/resources/study.png?raw=true)
+
+The screen that allows to update the title, description or 
