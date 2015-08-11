@@ -17,3 +17,5 @@ While creating a new study, the screen asks only for the title, description, and
 
 Keywords can be managed while viewing information about a study. To add a new keyword, the user simply types the word in the text field. The system suggests key words already in use by other studies that are still not in use in the current study, or the creation of a new one. The user should then select on of the options from the list.
 ![Screenshot of the part of the screen that allows management of keywords](https://github.com/neuromat/nes/blob/master/resources/keywords.png?raw=true)
+
+A study may have multiple experiments. You find explanations about experiments at 
