@@ -1,8 +1,8 @@
 NES offers to the users the possibility of creating experiments. This page is divided into 4 sections:
-* [[Creation and Edition of an Experiment | Experiment#creation-and-edition-of-an-experiment]]
-* [[Visualization of an Experiment | Experiment#visualization-of-an-experiment]]
-* [[Groups of Participants | Experiment#group-of-participants]]
-* [[Steps for the Experimental Protocol | Experiment#steps-for-the-experimental-protocol]]
+* [[Creation and Edition of an Experiment | Experiments#creation-and-edition-of-an-experiment]]
+* [[Visualization of an Experiment | Experiments#visualization-of-an-experiment]]
+* [[Groups of Participants | Experiments#group-of-participants]]
+* [[Steps for the Experimental Protocol | Experiments#steps-for-the-experimental-protocol]]
 
 #### Creation and Edition of an Experiment
 An experiment contains:
