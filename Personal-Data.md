@@ -2,7 +2,7 @@
 
 Personal data is divided into 3 sections:
 
-* [[Basic Information|personal-data#basic-information]]
+* [[Basic Information|#basic-information]]
 * Address
 * Telephones
 
