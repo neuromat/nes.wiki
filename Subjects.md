@@ -1,5 +1,5 @@
 <inform what Participant is>
-Participant is an entity that 
+Participant is an entity that =>>> *insert information here* 
 
 In this section, you will find the following information:
 * [[Searching Participant|Subjects#searching-participant]]
