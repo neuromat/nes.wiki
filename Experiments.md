@@ -1,6 +1,6 @@
-NES offers to the users the possibility of creating experiments. This page is divided into 4 sections:
+NES offers to the users the possibility of creating experiments. This page about experiments is divided into 4 sections:
 * [[Creating and Editing an Experiment | Experiments#creating-and-editing-an-experiment]]
-* [[Visualizing of an Experiment | Experiments#visualizing-an-experiment]]
+* [[Visualizing an Experiment | Experiments#visualizing-an-experiment]]
 * [[Groups of Participants | Experiments#group-of-participants]]
 * [[Steps for Experimental Protocol | Experiments#steps-for-experimental-protocol]]
 
