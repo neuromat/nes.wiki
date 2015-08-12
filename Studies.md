@@ -35,4 +35,4 @@ Keywords can be managed while viewing information about a study. To add a new ke
 ![Screenshot of the part of the screen that allows management of keywords](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/keywords.png)
 
 #### Experiments of a study
-A study may have multiple [[experiments]]. Again, only users that have permission to update a study can add experiments. Non-authorized users cannot see the _Insert new_ button.
+A study may have multiple [[experiments | Experiment]]. Again, only users that have permission to update a study can add experiments. Non-authorized users cannot see the _Insert new_ button.
