@@ -2,17 +2,15 @@ NES offers to the users the possibility of creating experiments. This page is di
 * [[Creation and Edition of an Experiment | Experiment#creation-and-edition-of-an-experiment]]
 * [[Visualization of an Experiment | Experiment#visualization-of-an-experiment]]
 * [[Groups of Participants | Experiment#group-of-participants]]
-* [[Steps of the Experimental Protocol | Experiment#steps-of-the-experimental-protocol]]
+* [[Steps for the Experimental Protocol | Experiment#steps-for-the-experimental-protocol]]
 
 #### Creation and Edition of an Experiment
-A study contains:
+An experiment contains:
+* A study (obligatory);
 * A title (obligatory);
 * A description (obligatory);
-* A start date (obligatory);
-* An end date;
-* A list of keywords;
-* A list of experiments;
-* An owner (obligatory).
+* A list of groups of participants;
+* A list of steps for the experimental protocol;
 
 However, while creating a new study, the screen asks only for the title, description, and term of a study. Those are also the fields that can be updated if the user clicks on the _Edit_ button. Keywords and experiments can be added while visualizing a study. During creation, the logged user becomes the owner of the study. The owner cannot be changed. Only authorized users can update a study, which means the owner of the study or users included in the _Senior researcher_ group (See [[Permissions]] for more information).
 
@@ -28,5 +26,5 @@ Keywords can be managed while viewing information about a study. To add a new ke
 
 ![Screenshot of the part of the screen that allows management of keywords](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/keywords.png)
 
-#### Steps of the Experimental Protocol
+#### Steps for the Experimental Protocol
 A study may have multiple [[experiments]]. Again, only users that have permission to update a study can add experiments. Non-authorized users cannot see the _Insert new_ button.
