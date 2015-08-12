@@ -1,4 +1,4 @@
-NES offers to the users the possibility of creating studies. This page is divided into 4 sections:
+NES offers to the users the possibility of creating studies. This page is divided into 5 sections:
 * [[List of Studies | Studies#list-of-studies]]
 * [[Creation and Edition of a Study | Studies#creation-and-edition-of-a-study]]
 * [[Visualization of a Study | Studies#visualization-of-a-study]]
