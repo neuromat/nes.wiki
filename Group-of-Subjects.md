@@ -1,6 +1,6 @@
 Subjects of the experiments are organized into groups. This page about group of subjects is divided into 4 sections:
-* [[Listing and Inserting Subjects  | Group-of-Participants#listing-and-inserting-subjects]]
-* [[Visualizing a Subject | Group-of-Participants#visualizing-a-subject]]
+* [[Listing and Inserting Subjects  | Group-of-Subjects#listing-and-inserting-subjects]]
+* [[Visualizing a Subject | Group-of-Subjects#visualizing-a-subject]]
 
 #### Listing and Inserting Subjects
 An experiment contains:
