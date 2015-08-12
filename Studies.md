@@ -1,6 +1,6 @@
 NES offers to the users the possibility of creating studies. This page about studies in NES is divided into 4 sections:
 * [[List of Studies | Studies#list-of-studies]]
-* [[Visualization of a Study | Studies#visualization-of-a-studies]]
+* [[Visualization of a Study | Studies#visualization-of-a-study]]
 * [[Creation and Edition of a Study | Studies#creation-and-edition-of-a-study]]
 * [[keywords of a Study | Studies#keywords-of-a-study]]
 
