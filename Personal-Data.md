@@ -48,4 +48,4 @@ When creating a new participant, NES verifies for homonyms, which are full name 
 
 If this occurs, an warning message is presented:
 
-![Homonym](https://github.com/neuromat/nes/DEV-0.2.1/resources/participant_homonym.png)
+![Homonym](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_homonym.png)
