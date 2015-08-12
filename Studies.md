@@ -1,4 +1,8 @@
-NES offers to the users the possibility of creating studies. A study contains:
+NES offers to the users the possibility of creating studies. This page about studies in NES is divided into 4 sections:
+* [List of studies]
+* Address
+* Telephones
+A study contains:
 * A title (obligatory);
 * A description (obligatory);
 * A start date (obligatory);
@@ -11,7 +15,7 @@ To access the list of studies already registered in the system, click in the _St
 
 ![Screenshot of the screen that shows the list of existing studies](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/list_of_studies.png)
 
-#### Vizualization ####
+#### Visualization ####
 Users can see more information about an existing study by clicking on its title. While viewing a research study, user can delete it by clicking on the _Exclude_ button. However, this button is visible only for the users that have permission to update a study, which means the owner of the study or users included in the _Senior researcher_ group (See [[Permissions]] for more information).
 
 ![Screenshot of the screen that shows information about an existing study](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/view_study.png)
