@@ -1,7 +1,7 @@
 NES offers to the users the possibility of creating studies. This page about studies in NES is divided into 4 sections:
 * [[List of Studies | Studies#list-of-studies]]
-* [[Visualization of a Study | Studies#visualization-of-a-study]]
 * [[Creation and Edition of a Study | Studies#creation-and-edition-of-a-study]]
+* [[Visualization of a Study | Studies#visualization-of-a-study]]
 * [[keywords of a Study | Studies#keywords-of-a-study]]
 
 #### List of Studies
@@ -9,23 +9,24 @@ To access the list of studies already registered in the system, click in the _St
 
 ![Screenshot of the screen that shows the list of existing studies](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/list_of_studies.png)
 
-#### Visualization of a Study
+#### Creation and Edition of a Study
 A study contains:
 * A title (obligatory);
 * A description (obligatory);
 * A start date (obligatory);
 * An end date;
 * A list of keywords;
-* A list of [[experiments]].
+* A list of [[experiments]];
+* An owner (obligatory).
 
-Users can see more information about an existing study by clicking on its title. While viewing a research study, user can delete it by clicking on the _Exclude_ button. However, this button is visible only for the users that have permission to update a study, which means the owner of the study or users included in the _Senior researcher_ group (See [[Permissions]] for more information).
-
-![Screenshot of the screen that shows information about an existing study](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/view_study.png)
-
-#### Creation and Edition of a Study
-While creating a new study, the screen asks only for the title, description, and term of a study. The logged user becomes the owner of the study being created. Those are also the fields that can be updated if the user clicks on the _Edit_ button. Again, only authorized users can update a study.
+However, while creating a new study, the screen asks only for the title, description, and term of a study. Those are also the fields that can be updated if the user clicks on the _Edit_ button. Keywords and experiments can be added while visualizing a study. During the logged user becomes the owner of the study. The owner cannot be changed. Only authorized users can update a study, which means the owner of the study or users included in the _Senior researcher_ group (See [[Permissions]] for more information)
 
 ![Screenshot of the screen for creating a new study or updating an existing study](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_study.png)
+
+#### Visualization of a Study
+Users can see more information about an existing study by clicking on its title in the list of studies. While viewing a research study, user can delete it by clicking on the _Exclude_ button. However, this button is visible only for the users that have permission to update a study.
+
+![Screenshot of the screen that shows information about an existing study](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/view_study.png)
 
 #### Keywords
 Keywords can be managed while viewing information about a study. To add a new keyword, the user simply types the word in the text field. The system suggests key words already in use by other studies that are still not in use in the current study, or the creation of a new one. The user should then select one of the options from the list. To remove a keyword, the user simply clicks on the red x button. Again, only users that have permission to update a study can add or remove keywords.
