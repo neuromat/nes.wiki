@@ -1,7 +1,7 @@
 NES offers to the users the possibility of creating studies. This page is divided into 5 sections:
 * [[List of Studies | Studies#list-of-studies]]
 * [[Creating and Editing a Study | Studies#creating-and-editing-a-study]]
-* [[Visualizing a Study | Studies#visualizing-of-a-study]]
+* [[Visualizing a Study | Studies#visualizing-a-study]]
 * [[Keywords of a Study | Studies#keywords-of-a-study]]
 * [[Experiments of a Study | Studies#experiments-of-a-study]]
 
