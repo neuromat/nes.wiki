@@ -12,7 +12,7 @@ An experiment contains:
 * A list of groups of participants;
 * A list of steps for the experimental protocol;
 
-However, while creating a new experiment, the screen asks only for the title and description. Those are also the fields that can be updated if the user clicks on the _Edit_ button in the visualization screen. Groups and steps of for the experimental protocol can be added while visualizing a study. The study of the experiment is inferred from the screen where the _Insert new_ button was clicked. Only authorized users can update a study, which means the owner of the study or users included in the _Senior researcher_ group (See [[Permissions]] for more information).
+However, while creating a new experiment, the screen asks only for the title and description. Groups and steps of for the experimental protocol can be added while visualizing a study. The study of the experiment is inferred from the screen where the _Insert new_ button was clicked. If the user clicks on the _Edit_ button in the visualization screen the fields study, title, and description can be updated. Only authorized users can update a study, which means the owner of the study or users included in the _Senior researcher_ group (See [[Permissions]] for more information).
 
 ![Screenshot of the screen for creating a new study or updating an existing study](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_experiment.png)
 
