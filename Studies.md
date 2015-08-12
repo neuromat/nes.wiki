@@ -1,5 +1,5 @@
 NES offers to the users the possibility of creating studies. This page about studies in NES is divided into 4 sections:
-* [[List of studies | Studies#List-of-Studies]]
+* [[List of studies | Studies#list-of-studies]]
 
 #### List of Studies
 To access the list of studies already registered in the system, click in the _Study_ menu item. This screen allows the creation of a new study or the visualisation of an existing study.
