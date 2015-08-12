@@ -2,7 +2,7 @@ NES offers to the users the possibility of creating experiments. This page is di
 * [[Creation and Edition of an Experiment | Experiments#creation-and-edition-of-an-experiment]]
 * [[Visualization of an Experiment | Experiments#visualization-of-an-experiment]]
 * [[Groups of Participants | Experiments#group-of-participants]]
-* [[Steps for the Experimental Protocol | Experiments#steps-for-the-experimental-protocol]]
+* [[Steps for Experimental Protocol | Experiments#steps-for-experimental-protocol]]
 
 #### Creation and Edition of an Experiment
 An experiment contains:
@@ -10,7 +10,7 @@ An experiment contains:
 * A title (obligatory);
 * A description (obligatory);
 * A list of groups of participants;
-* A list of steps for the experimental protocol;
+* A list of steps for experimental protocol;
 
 However, while creating a new experiment, the screen asks only for the title and description. Groups and steps of for the experimental protocol can be added while visualizing an experiment. The study of the experiment is inferred from the screen where the _Insert new_ button was clicked. User can update the study, title and description fields by clicking on the _Edit_ button in the visualization screen. Only authorized users can update an experiment, which means the owner of the study of this experiment or users included in the _Senior researcher_ group (See [[Permissions]] for more information).
 
@@ -22,7 +22,7 @@ While in the screen for visualizing a study, users can see more information abou
 ![Screenshot of the screen that shows information about an existing experiment](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/view_experiment.png)
 
 #### Group of Participants
-Keywords can be managed while viewing information about a study. To add a new keyword, the user simply types the desired keyword in the text field. The system suggests keywords already in use by other studies that are still not in use in the current study, or the creation of a new one. The user should then select one of the options from the list. It is not possible to include more than one keyword at the same time. To remove a keyword, the user simply clicks on the red **X** button associated to it. Again, only users that have permission to update a study can add or remove keywords. Non-authorized users cannot see the text field.
+Researchers should include at least one [[group of participants]] in the experiment. An experiment can have an unlimited number of groups. Only authorized users can see the _Insert new_ button and include new groups to an experiment.
 
-#### Steps for the Experimental Protocol
-A study may have multiple [[experiments]]. Again, only users that have permission to update a study can add experiments. Non-authorized users cannot see the _Insert new_ button.
+#### Steps for Experimental Protocol
+An experimental protocol is composed of steps, that may be of one of the following types: _instruction_, _pause_, _questionnaire_, _set of steps_, _stimulus_, _task for the experimenter_, and _task for the subject_. Each step is created with at least an identification and a description. A single step may be used more than once in the same experiment. The protocol of an experiment is defined by organising the uses of steps in a way that determines the moment in which each use of step should happen. This is done inside each group of participant, because the experimental protocol of a group might be different from the experimental protocol of another group. However, as it is possible to use a specific step in more than one group, the screen for [[managing steps for experimental protocol]] is accessed from the screen for visualizing the experiment.
