@@ -30,9 +30,9 @@ Users can see more information about an existing study by clicking on its title 
 ![Screenshot of the screen that shows information about an existing study](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/view_study.png)
 
 #### Keywords of a study
-Keywords can be managed while viewing information about a study. To add a new keyword, the user simply types the desired keyword in the text field. The system suggests keywords already in use by other studies that are still not in use in the current study, or the creation of a new one. The user should then select one of the options from the list. It is not possible to include more than one keyword at the same time. To remove a keyword, the user simply clicks on the red **X** button associated to it. Again, only users that have permission to update a study can add or remove keywords.
+Keywords can be managed while viewing information about a study. To add a new keyword, the user simply types the desired keyword in the text field. The system suggests keywords already in use by other studies that are still not in use in the current study, or the creation of a new one. The user should then select one of the options from the list. It is not possible to include more than one keyword at the same time. To remove a keyword, the user simply clicks on the red **X** button associated to it. Again, only users that have permission to update a study can add or remove keywords. Non-authorized users cannot see the text field.
 
 ![Screenshot of the part of the screen that allows management of keywords](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/keywords.png)
 
 #### Experiments of a study
-A study may have multiple [[experiments]].
+A study may have multiple [[experiments]]. Again, only users that have permission to update a study can add experiments. Non-authorized users cannot see the _Insert new_ button.
