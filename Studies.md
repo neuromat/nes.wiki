@@ -1,7 +1,7 @@
 NES offers to the users the possibility of creating studies. This page is divided into 5 sections:
 * [[List of Studies | Studies#list-of-studies]]
-* [[Creation and Edition of a Study | Studies#creation-and-edition-of-a-study]]
-* [[Visualization of a Study | Studies#visualization-of-a-study]]
+* [[Creating and Editing a Study | Studies#creating-and-editing-a-study]]
+* [[Visualizing of a Study | Studies#visualizing-of-a-study]]
 * [[Keywords of a Study | Studies#keywords-of-a-study]]
 * [[Experiments of a Study | Studies#experiments-of-a-study]]
 
@@ -10,7 +10,7 @@ To access the list of studies already registered in the system, click in the _St
 
 ![Screenshot of the screen that shows the list of existing studies](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/list_of_studies.png)
 
-#### Creation and Edition of a Study
+#### Creating and Editing a Study
 A study contains:
 * A title (obligatory);
 * A description (obligatory);
@@ -24,7 +24,7 @@ However, while creating a new study, the screen asks only for the title, descrip
 
 ![Screenshot of the screen for creating a new study or updating an existing study](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_study.png)
 
-#### Visualization of a Study
+#### Visualizing a Study
 Users can see more information about an existing study by clicking on its title in the list of studies. While viewing a study, user can delete it by clicking on the _Exclude_ button. However, this button is visible only for the users that have permission to update a study.
 
 ![Screenshot of the screen that shows information about an existing study](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/view_study.png)
