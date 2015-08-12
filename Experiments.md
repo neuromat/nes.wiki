@@ -1,10 +1,10 @@
 NES offers to the users the possibility of creating experiments. This page is divided into 4 sections:
-* [[Creation and Edition of an Experiment | Experiments#creation-and-edition-of-an-experiment]]
-* [[Visualization of an Experiment | Experiments#visualization-of-an-experiment]]
+* [[Creating and Editing an Experiment | Experiments#creating-and-editing-an-experiment]]
+* [[Visualizing of an Experiment | Experiments#visualizing-an-experiment]]
 * [[Groups of Participants | Experiments#group-of-participants]]
 * [[Steps for Experimental Protocol | Experiments#steps-for-experimental-protocol]]
 
-#### Creation and Edition of an Experiment
+#### Creating and Editing an Experiment
 An experiment contains:
 * A study (obligatory);
 * A title (obligatory);
@@ -16,7 +16,7 @@ However, while creating a new experiment, the screen asks only for the title and
 
 ![Screenshot of the screen for creating a new study or updating an existing experiment](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_experiment.png)
 
-#### Visualization of an Experiment
+#### Visualizing an Experiment
 While in the screen for visualizing a study, users can see more information about an existing experiment by clicking on its title in the list of experiments. While viewing an experiment, user can delete it by clicking on the _Exclude_ button. However, this button is visible only for the users that have permission to update the experiment.
 
 ![Screenshot of the screen that shows information about an existing experiment](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/view_experiment.png)
