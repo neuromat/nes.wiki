@@ -17,7 +17,7 @@ A study contains:
 * A start date (obligatory);
 * An end date;
 * A list of keywords;
-* A list of [[experiments]];
+* A list of experiments;
 * An owner (obligatory).
 
 However, while creating a new study, the screen asks only for the title, description, and term of a study. Those are also the fields that can be updated if the user clicks on the _Edit_ button. Keywords and experiments can be added while visualizing a study. During the logged user becomes the owner of the study. The owner cannot be changed. Only authorized users can update a study, which means the owner of the study or users included in the _Senior researcher_ group (See [[Permissions]] for more information)
