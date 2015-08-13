@@ -51,9 +51,9 @@ If you clicked either the *insert a new participant* or *edit* button, NES enter
 
 Information with errors are presented for correction (in red).
 
-After enter new information you have to click *save* button.
+After enter new information, you have to click *save* button.
 
-You must choose from one of three options before change tabs:
+You must choose from one of three options before changing tabs:
 
 * Cancel - continue editing at the same tab
 * Not save - change tab without updating current tab
