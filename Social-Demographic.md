@@ -37,7 +37,7 @@ In this section, you can view/edit/create new social demographic's basic informa
 The address section contains (all information is optional):
 * Schooling
 
-Besides that, it is presented the amount of familiar comfort items (according to Brazilian 2013 criteria), like TV, DVD, Radio, number of bathrooms in the house, automobile, number of housing employees, wash machine, refrigerator, freezer. You can click the quantities in each item.
+Besides that, it is presented the amount of familiar comfort items (according to Brazilian 2013 criteria), like TV, DVD, Radio, number of bathrooms in the house, automobile, number of housekeeping employees, wash machine, refrigerator, freezer. You can click the quantities in each item.
 
 According to the amounts given, NES calculates the *calculated social class* field.
 
