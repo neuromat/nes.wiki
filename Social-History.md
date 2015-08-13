@@ -1,0 +1,28 @@
+Social History is the tab where you can inform participant's information about frequency of use of some addiction.
+
+In this page you will see:
+* [[Social History Tab|Social-History#social-history-tab]]
+
+####Social History Tab
+
+You can view the [[Subjects]] to understand how to navigate the page.
+
+![Participant Social History](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_social_history.png)
+
+It is possible to view, update, and create new information.
+
+You may also delete the participant if you have  the right [[permission|Permissions]] . The *delete* button will show up in this case (in red, at the bottom of the page), but won't appear if you are at the [[edition mode|Subjects#creating-and-editing-participant]].
+
+Social History tab has only one section, with the following information:
+
+* Smoking
+    * quantity of cigarettes per day
+    * if the participant is a former smoker
+
+* Alcoholism
+    * frequency of use (every day, sometimes, weekends)
+    * time of use (less than 1 year, 1-5 years, 5-10 years, more than 10 years)
+
+* Illegal drugs
+    * never used, use, have done sometime in life
+
