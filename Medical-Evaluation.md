@@ -19,9 +19,21 @@ You may also delete the participant if you have  the right [[permission|Permissi
 ![Medical Evaluation view](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_view.png)
 
 
-Click :mag: button 
+In this screen you can see a list of all medical evaluations registered for that participant, by date and responsible.
+
+
+Click :mag: button to see the respective medical evaluation details.
+
+
 
 ####Editing Medical Evaluation
 
 ![Medical Evaluation edit](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit.png)
+
+You have to have the right [[permissions|Permissions]] to add a new medical evaluation. For editing an existing medical 
+
+When you click *add new medical evaluation* button, you'll see the following:
+
+![Medical Evaluation edit](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit_diag_exam.png) a list of diagnosis and exam results that were seen.
+
 
