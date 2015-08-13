@@ -59,6 +59,6 @@ You must choose from one of three options before changing tabs:
 
 * Cancel - continue editing at the same tab
 * Not save - change tab without updating current tab
-* Save - save current tab e move to other tab
+* Save - save current tab and move to other tab
 
 ![Participant change tab](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_change_tab.png)
