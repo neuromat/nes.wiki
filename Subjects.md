@@ -51,7 +51,9 @@ If you clicked either the *insert a new participant* or *edit* button, NES enter
 
 Information with errors are presented for correction (in red).
 
-After enter new information, you have to click *save* button.
+After entering new information, you have to click *save* button.
+
+You can realize that the buttons at the bottom page changed their names in order to allow saving.
 
 You must choose from one of three options before changing tabs:
 
