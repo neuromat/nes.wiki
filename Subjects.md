@@ -44,7 +44,7 @@ Click edit button for changing participant's information.
 
 #### Creating and Editing Participant
 
-If you clicked either the insert a new participant or edit buttons, it allows editing:
+If you clicked either the "insert a new participant" or "edit" button, NES enters the edition mode:
 
 ![Participant edit new](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_edit_new.png)
 
