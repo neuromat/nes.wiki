@@ -15,7 +15,7 @@ A group contains:
 * A list of participants;
 * An experimental protocol
 
-However, while creating a new group, the screen asks only for the title and description. Inclusion criteria and experimental protocol can be added while visualizing a group. User can update the title and description fields by clicking the _Edit_ button in the visualization screen. Only authorized users can update a group, which means the owner of the study of the experiment of this group or users included in the _Senior researcher_ group (See [[Permissions]] for more information).
+However, while creating a new group, the screen asks only for the title and description. Those are also the fields that can be updated if the user clicks the _Edit_ button in the visualization screen. Inclusion criteria and experimental protocol can be added while visualizing a group. Only authorized users can update a group, which means the owner of the study of the experiment of this group or users included in the _Senior researcher_ group (See [[Permissions]] for more information).
 
 ![Screenshot of the screen for creating a new group or updating an existing group](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_group.png)
 
@@ -31,6 +31,8 @@ Researchers may include one or more diagnosis to be used as inclusion criteria f
 
 #### Questionnaires of the Experimental Protocol
 To help users visualizing data already collected from participants of the group, the screen that shows detailed information about a group has a specific section that summarizes the number of fills for each questionnaire of the experimental protocol. Each line shows the identification of the questionnaire, the number of fills needed per participant, the total number of fills needed for the group and the total number of fills already done. By clicking the identification of the questionnaire, the user can see a screen showing detailed information about the questionnaire and a list of subjects. The list include a graphical representation of the number of fills already done by the subject in relation to the number of fills needed from the subject and the date of each started or finished fill. The date is a link to a page that allows finishing the fill, in case of an uncompleted fill, or a page that shows the answers, in case of a completed fill. See [[Questionnaire Fill]] for more details.
+
+![Screenshot of the screen that gives detailed information about a questionnaire from the experimental protocol of the group](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_of_a_group_with_list_of_subjects.png)
 
 #### Listing and Inserting Subjects
 ![Screenshot of the screen for listing and inserting subjects in a group](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/list_of_subjects.png)
