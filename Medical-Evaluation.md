@@ -3,7 +3,7 @@ Medical Evaluation data is the tab where you can inform participant's informatio
 In this page you will see:
 * [[Medical Evaluation Tab|Medical-Evaluation#medical-evaluation-tab]]
 * [[Viewing Medical Evaluation|Medical-Evaluation#viewing-medical-evaluation]]
-* [[Editing Medical Evaluation|Medical-Evaluation#editing-medical-evaluation]]
+* [[Creating and Editing Medical Evaluation|Medical-Evaluation#creating-and-editing-medical-evaluation]]
 
 ####Medical Evaluation Tab
 
@@ -26,14 +26,17 @@ Click :mag: button to see the respective medical evaluation details.
 
 
 
-####Editing Medical Evaluation
+####Creating and Editing Medical Evaluation
 
 ![Medical Evaluation edit](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit.png)
+
+Clicking *edit* button allows either edition or a creation of a new medical evaluation. (edition does not allow changing the data)
 
 You have to have the right [[permissions|Permissions]] to add a new medical evaluation. For editing an existing medical 
 
 When you click *add new medical evaluation* button, you'll see the following:
 
-![Medical Evaluation edit](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit_diag_exam.png) a list of diagnosis and exam results that were seen.
+![Medical Evaluation edit](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit_diag_exam.png) 
 
+A list of diagnosis and exam results that were seen.
 
