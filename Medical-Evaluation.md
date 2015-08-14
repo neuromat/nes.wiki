@@ -18,13 +18,33 @@ You may also delete the participant if you have  the right [[permission|Permissi
 
 ![Medical Evaluation view](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_view.png)
 
+In this screen you can see a list of all medical evaluations registered for that participant, by date and responsible, sorted by date.
 
-In this screen you can see a list of all medical evaluations registered for that participant, by date and responsible.
+Click :mag: button to see the respective medical evaluation details, which are diagnosis and exams:
+
+![Medical Evaluation diag exam view](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_view_diag_exam.png)
+
+On the top of the page, you can see the following breadcrumb:
+
+![Medical Evaluation breadcrumb diag exam](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_breadcrumb_diag_exam.png)
+
+This is a shortcut to go back to the specific screen. Click directly the link you want to go. For example, if you want to go back to the Participants screen, you don't need to click *back* button many times, but go directly to there through the Participants link.
 
 
-Click :mag: button to see the respective medical evaluation details.
+You can click each exam link in order to see exam details, that contains the following information:
 
+* Date
+* Held in (Place where exam was held in)
+* Description
+* CRM (doctor id)
+* Doctor's name
+* Attachments - files with information about the exam (results)
 
+if you click ![download_icon](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/download_icon.png) icon, the file attached can be downloaded.
+
+![Medical Evaluation breadcrumb diag exam](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_view_exam.png)
+
+Click *back* button to go to the previous screen. 
 
 ####Creating and Editing Medical Evaluation
 
@@ -36,7 +56,6 @@ You have to have the right [[permissions|Permissions]] to add a new medical eval
 
 When you click *add new medical evaluation* button, you'll see the following:
 
-![Medical Evaluation edit](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit_diag_exam.png) 
+![Medical Evaluation diag exam edit](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit_diag_exam.png) 
 
 A list of diagnosis and exam results that were seen.
-
