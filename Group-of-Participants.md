@@ -51,6 +51,8 @@ Clicking the name of the participant takes you to a screen that shows all the fi
 #### Experimental Protocol
 If no experimental protocol has yet been configured in the group, you will see a _Configure / Create_ button. If you click this button, NES will show the screen for creating or reusing a component that will become the root of the experimental protocol of the group. The root of an experimental protocol will always be a _set of steps_. If you do not have the [[permission | Permissions]] to change the study, you will only see a message informing that no experimental protocol was configured.
 
+![Screenshot of part of the screen that allows configuration of the experimental protocol of the group](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/no_experimental_protocol.png)
+
 If the root of the experimental protocol has already been configured, you will see a link whose text informes the identification of the set of steps that is the root of the experimental protocol of the group. If you click this link, NES will show the visualization screen for this set of steps. If you have the [[permission | Permissions]] to change the study, you will also see a :x: button that can be used to unset the experimental protocol.
 
 You find more information about this topic in [[Configuring an experimental protocol]].
