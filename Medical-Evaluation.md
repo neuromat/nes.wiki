@@ -4,6 +4,10 @@ In this page you will see:
 * [[Medical Evaluation Tab|Medical-Evaluation#medical-evaluation-tab]]
 * [[Viewing Medical Evaluation|Medical-Evaluation#viewing-medical-evaluation]]
 * [[Creating and Editing Medical Evaluation|Medical-Evaluation#creating-and-editing-medical-evaluation]]
+* [[Including a New Diagnosis|Medical-Evaluation#including-a-new-diagnosis]]
+* [[Deleting Diagnosis|Medical-Evaluation#deleting-the-selected-diagnosis]]
+* [[Including Diagnosis Details|Medical-Evaluation#including-diagnosis-details]]
+* [[Including a New Exam|Medical-Evaluation#including-a-new exam]]
 
 ####Medical Evaluation Tab
 
@@ -51,6 +55,8 @@ Click *Back* button to go to the previous screen.
 
 Clicking *Edit* button enters the [[edition mode|Subjects#creating-and-editing-participant]] and allows the creation of a new medical evaluation. Unless for the bottom buttons, the behavior of edition is the same as [[Viewing Medical Evaluation|Medical-Evaluation#viewing-medical-evaluation]] and it does not allow changing the data. 
 
+####Including a New Diagnosis
+
 You have to have the right [[permissions|Permissions]] to add a new medical evaluation. 
 
 When you click *Add new medical evaluation* button, you'll see the following:
@@ -64,15 +70,23 @@ In order to include a diagnosis, you must type at least three characters of the 
 
 The selected diagnosis appears and provide a chance of:
 
-* Include a new diagnosis, as informed above
-* Delete the selected diagnosis, clicking :x icon
-* Include details about the selected diagnosis, clicking *Details* link
-* Click *Insert exam*, to include a new exam for the selected diagnosis
+* [[Including a New Diagnosis|Medical-Evaluation#including-a-new-diagnosis]], as informed above
+* [[Deleting the selected diagnosis|Medical-Evaluation#deleting-the-selected-diagnosis]], by clicking :x icon
+* [[Including Diagnosis Details|Medical-Evaluation#including-diagnosis-details]], by clicking *Details* link
+* [[Including a New Exam|Medical-Evaluation#including-a-new exam]], by clicking *Insert exam* button
 
 ![Medical Evaluation diag exam edit](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit_choose_diag.png) 
+
+####Deleting the Selected Diagnosis
 
 If you choose deleting the diagnosis, the selected diagnosis disappears from the screen and you'll have the chance of choosing another diagnosis.
 
 ![Medical Evaluation diag exam edit](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit_del_diag.png) 
 
+
+####Including Diagnosis Details
+
 Clicking the  
+
+####Including a New Exam
+
