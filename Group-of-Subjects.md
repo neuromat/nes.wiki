@@ -35,14 +35,17 @@ To help users visualizing data already collected from participants of the group,
 ![Screenshot of the screen that gives detailed information about a questionnaire from the experimental protocol of the group](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_of_a_group_with_list_of_subjects.png)
 
 #### Listing and Inserting Participants
-Researchers should include at least one participant in each group. A group can have an unlimited number of subjects. If no participant has yet been registered in the group, the visualization screen will show to users that have permission to update the group a _Register_ button. Other users will only see a message explaining that no subject was registered. If at least one subject was registered, a message informes the number of subjects already registered. Authorized users will see this message as a link.
+A group can have an unlimited number of participants. If no participant has yet been registered in the group, you will see a _Register_ button. If at least one subject was registered, you will see a link whose text informes the number of participants already registered. Both this link and the _Register_ button will take the user to a screen that allows a subject to be registered and lists the subjects already registered. If you do not have the [[permission | Permissions]] to add a participant to a group, you will only see a message informing the number of participants already registered.
 
-Both this link and the _Register_ button will take the user to a screen that allows a subject to be registered and lists the subjects already registered. To register a new subject, the user should type the name or the CPF of the participant. While the user types, the system suggest participants that match the typed term. The list of registered subjects includes a link (:paperclip:) to a screen that allows to attach / visualize the file that stores the term of consent signed by the subject, and a graphical representation of the number of fills already done by the subject in relation to the number of fills needed from the subject.
+To register a new subject, the user should type the name or the CPF of the participant. While the user types, the system suggests participants that match the typed term. Suggestions are given since the first character typed. Each suggestion is a link. By clinking the link you include the participant in the list of registered participants.
+
+The list of registered participants includes a link (:paperclip:) to a screen that allows to attach / visualize the file that stores the term of consent signed by the subject, and a graphical representation of the number of questionnaires already completed (all the required fills have been done) by the subject in relation to the number of questionnaires included in the experimental protocol.
 
 ![Screenshot of the screen for listing and inserting subjects in a group](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/list_of_subjects.png)
 
 #### Visualizing a Subject
-Clicking the name of the subject takes you to a screen that shows all the fills of this subject.
+Clicking the name of the subject takes you to a screen that shows all the fills of this subject. If you have the [[permission | Permissions]] to remove a participant from the group, you will also see an _Exclude_ button.
+
 ![Screenshot of the screen that shows information about a participant of a group](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/subject_of_a_group.png)
 
 #### Experimental Protocol
