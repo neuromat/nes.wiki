@@ -11,7 +11,7 @@ You can view the [[Subjects]] to understand how to navigate the page.
 
 It is possible to view, update, and create new information.
 
-You may also delete the participant if you have  the right [[permission|Permissions]] . The *delete* button will show up in this case (in red, at the bottom of the page), but won't appear if you are at the [[edition mode|Subjects#creating-and-editing-participant]].
+You may also delete the participant if you have  the right [[permission|Permissions]] . The *Delete* button will show up in this case (in red, at the bottom of the page), but won't appear if you are at the [[edition mode|Subjects#creating-and-editing-participant]].
 
 
 ####Viewing Medical Evaluation
@@ -28,8 +28,7 @@ On the top of the page, you can see the following breadcrumb:
 
 ![Medical Evaluation breadcrumb diag exam](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_breadcrumb_diag_exam.png)
 
-This is a shortcut to go back to the specific screen. Click directly the link you want to go. For example, if you want to go back to the Participants screen, you don't need to click *back* button many times, but go directly to there through the Participants link.
-
+This is a shortcut to go back to the specific screen. Click directly the link you want to go. For example, if you want to go back to the Participants screen, you don't need to click *Back* button many times, but go directly to there through the Participants link.
 
 You can click each exam link in order to see exam details, that contains the following information:
 
@@ -44,18 +43,36 @@ if you click ![download_icon](https://raw.githubusercontent.com/neuromat/nes/DEV
 
 ![Medical Evaluation breadcrumb diag exam](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_view_exam.png)
 
-Click *back* button to go to the previous screen. 
+Click *Back* button to go to the previous screen. 
 
 ####Creating and Editing Medical Evaluation
 
 ![Medical Evaluation edit](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit.png)
 
-Clicking *edit* button allows either edition or a creation of a new medical evaluation. (edition does not allow changing the data)
+Clicking *Edit* button enters the [[edition mode|Subjects#creating-and-editing-participant]] and allows the creation of a new medical evaluation. Unless for the bottom buttons, the behavior of edition is the same as [[Viewing Medical Evaluation|Medical-Evaluation#viewing-medical-evaluation]] and it does not allow changing the data. 
 
-You have to have the right [[permissions|Permissions]] to add a new medical evaluation. For editing an existing medical 
+You have to have the right [[permissions|Permissions]] to add a new medical evaluation. 
 
-When you click *add new medical evaluation* button, you'll see the following:
+When you click *Add new medical evaluation* button, you'll see the following:
 
 ![Medical Evaluation diag exam edit](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit_diag_exam.png) 
 
-A list of diagnosis and exam results that were seen.
+In order to include a diagnosis, you must type at least three characters of the word and will see a list of possible diagnosis, where you can click the correct link, like that:
+
+![Medical Evaluation diag exam edit](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit_list_diag.png) 
+
+
+The selected diagnosis appears and provide a chance of:
+
+* Include a new diagnosis, as informed above
+* Delete the selected diagnosis, clicking :x icon
+* Include details about the selected diagnosis, clicking *Details* link
+* Click *Insert exam*, to include a new exam for the selected diagnosis
+
+![Medical Evaluation diag exam edit](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit_choose_diag.png) 
+
+If you choose deleting the diagnosis, the selected diagnosis disappears from the screen and you'll have the chance of choosing another diagnosis.
+
+![Medical Evaluation diag exam edit](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit_del_diag.png) 
+
+Clicking the  
