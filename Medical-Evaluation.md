@@ -71,7 +71,7 @@ In order to include a diagnosis, you must type at least three characters of the 
 The selected diagnosis appears and provide a chance of:
 
 * [[Including a New Diagnosis|Medical-Evaluation#including-a-new-diagnosis]], as informed above
-* [[Deleting the selected diagnosis|Medical-Evaluation#deleting-the-selected-diagnosis]], by clicking :x icon
+* [[Deleting the selected diagnosis|Medical-Evaluation#deleting-the-selected-diagnosis]], by clicking  :x:  icon
 * [[Including Diagnosis Details|Medical-Evaluation#including-diagnosis-details]], by clicking *Details* link
 * [[Including a New Exam|Medical-Evaluation#including-a-new exam]], by clicking *Insert exam* button
 
