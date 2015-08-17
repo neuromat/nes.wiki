@@ -13,6 +13,7 @@
         1. [[Experiments]] 
             1. [[Group of Participants]]
             1. [[Managing Steps for Experimental Protocol]]
+            1. [[Configuring an Experimental Protocol]]
     1. [[Questionnaires]] 
         1. [[Questionnaire Fill]]
     1. [[Permissions]]
