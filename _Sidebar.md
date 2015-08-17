@@ -2,7 +2,7 @@
 1. [[LimeSurvey]]
     1. [[Guidelines to Integrate NES and LimeSurvey]]
 1. [[User Guide]] 
-    1. [[Subjects]]
+    1. [[Participants]]
         1. [[Personal Data]]
         1. [[Social Demographic]]
         1. [[Social History]]
