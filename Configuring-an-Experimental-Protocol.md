@@ -1,4 +1,4 @@
-Each group of participant may have an experimental protocol, which is composed of steps. Details about the different types of steps is given in [[Managing Steps for Experimental Protocol]]. This page about a Set of Steps and how to configure an experimental protocol is divided into 4 sections:
+Each group of participant may have an experimental protocol, which is composed of steps. Details about the different types of steps is given in [[Managing Steps for Experimental Protocol]]. This page about a _set of steps_ and how to configure an experimental protocol is divided into 4 sections:
 * [[Creating and Editing a Set of Steps | Configuring-an-Experimental-Protocol#creating-and-editing-a-set-of-steps]]
 
 #### Creating and Editing a Set of Steps
