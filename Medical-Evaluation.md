@@ -94,6 +94,7 @@ Fields Observation and Date are optional. After including new information, you c
 
 ![Medical Evaluation diag details](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_show_diag_details.png) 
 
+You can include as many diagnosis details as necessary.
 
 ####Including a New Exam
 
@@ -117,7 +118,7 @@ You will see the name of file close to the button.
 ![Medical Evaluation exam file included](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_exam_file_included.png) 
 
 
-Click *Upload* to include file as an attachment. A message to confirm file attachment is presented (in green, on the top right of the screen) and file will be inserted into the attachment area. 
+Click *Upload* to include file as an attachment. A message to confirm file attachment is presented (in green, on the top right of the screen) and file will be inserted into the attachment area. You can include as many files as necessary.
 
 ![Medical Evaluation exam file attach](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_exam_file_attached.png) 
 
@@ -131,3 +132,9 @@ If you click *Go back* button, you will see the attached exam:
 
 You can include more exams if necessary.
 
+
+***
+
+It is important to note that, once you click *Finalize evaluation*, you won't to be able to edit information again. So, pay attention to this, and only click that button when you really ended with entering the diagnosis and exams information.
+
+***
