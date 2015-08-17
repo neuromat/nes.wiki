@@ -117,8 +117,17 @@ You will see the name of file close to the button.
 ![Medical Evaluation exam file included](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_exam_file_included.png) 
 
 
-Click *Upload* to include file as a attachment. A message to confirm file attachment is presented (in green, on right top) and file will be inserted into the attachment area. 
+Click *Upload* to include file as an attachment. A message to confirm file attachment is presented (in green, on the top right of the screen) and file will be inserted into the attachment area. 
 
 ![Medical Evaluation exam file attach](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_exam_file_attached.png) 
 
-Now you can either Download the file (by clicking ![download_icon](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/download_icon.png) icon)  or Delete it (by clicking :x: icon).
+Now you can either download the file (by clicking ![download_icon](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/download_icon.png) icon)  or delete it (by clicking :x: icon).
+
+You can save exam information by clicking *Save* button.
+
+If you click *Go back* button, you will see the attached exam:
+
+![Medical Evaluation show exam](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_show_exam.png)
+
+You can include more exams if necessary.
+
