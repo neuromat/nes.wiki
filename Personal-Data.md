@@ -61,7 +61,7 @@ The telephones section contains:
 
 ![Participant Phone](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_phone.png)
 
-You have to click the *save and include more telephones* button ([[only in edition mode|Participants#creating-and-editing-participant]]) if you need more room for entering new telephones. If you want to delete one line of telephone, you may also click this button.
+You have to click the *Save and include more telephones* button ([[only in edition mode|Participants#creating-and-editing-participant]]) if you need more room for entering new telephones. If you want to delete one line of telephone, you may also click this button.
 
 ####Participant Homonym
 
