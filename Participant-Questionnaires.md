@@ -3,6 +3,9 @@ Questionnaires is the tab where you can verify questionnaire information from on
 In this page you will see:
 * [[Participant Questionnaires Tab|Participant-Questionnaires#participant-questionnaires-tab]]
 * [[Input Evaluation|Participant-Questionnaires#input-evaluation]]
+* [[Answering a Questionnaire|Participant-Questionnaires#answering-a-questionnaire]]
+* [[Editing a Questionnaire at LimeSurvey|Participant-Questionnaires#editing-a-questionnaire-at-limesurvey]]
+* [[Answering Questionnaires Again Later|Participant-Questionnaires#answering-questionnaires-again-later]]
 * [[Questionnaires of Experiments|Participant-Questionnaires#questionnaires-of-experiments]]
 
 ####Participant Questionnaires Tab
@@ -36,6 +39,8 @@ In this list you see 3 different information:
 * fill - how many questionnaires of that type must be filled and how many of them were effectively answered
 * message - this is an indicator that informs if the participant filled the questionnaire. If the message is yellow, it must be filled, but if it is green, the questionnaire is completely filled. 
 
+#### Answering a Questionnaire
+
 When you enter the [[edition mode|Participants#creating-and-editing-participant]], a *New fill* button is made available (for users with the right [[permissions]]).
 
 ![Questionnaires Input Evaluation list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_edit.png)
@@ -54,6 +59,7 @@ Information above is read-only: user cannot change, but
 can be changed by the user. By default, date is filled with current date.
 
 if you click *New fill* button on this screen, you will be redirected to a [[LimeSurvey]] questionnaire, that can be answered by the participant.
+
 
 #### Editing a Questionnaire at LimeSurvey
 
@@ -85,7 +91,7 @@ When the process is finished, a message showing this is presented:
 
 #### Answering Questionnaires Again Later
 
-If sometime later you want to go back to call LimeSurvey and continue filling the questionnaire you can click *Continue fill* button.
+If some time later you want to go back to call LimeSurvey and continue filling the questionnaire you can click *Continue fill* button.
 
 ![Questionnaires Input Evaluation continue filling](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_continue_filling.png)
 
