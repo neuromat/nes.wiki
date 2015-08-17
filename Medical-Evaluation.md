@@ -86,6 +86,39 @@ If you choose deleting the diagnosis, the selected diagnosis disappears from the
 
 ####Including Diagnosis Details
 
-Clicking the  
+Clicking the Details link, a new widow shows up: 
+
+![Medical Evaluation diag details](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit_diag_details.png) 
+
+Fields Observation and Date are optional. After including new information, you can click either *Save* button, if you want to keep the information, or *Cancel* button to discard information.
+
+![Medical Evaluation diag details](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_show_diag_details.png) 
+
 
 ####Including a New Exam
+
+Click *Add new Exam* to include the exam information about the selected diagnosis, and enter the following information: 
+
+* Date (obligatory)
+* Held in (Place where exam was held in)
+* Description (obligatory)
+* CRM (doctor id)
+* Doctor's name
+* Attachments - files with information about the exam (results) (obligatory)
+
+![Medical Evaluation new exam](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_new_exam.png) 
+
+
+Click *Choose File* to choose the file with information about the exam. Click *Open* button to select the file.
+
+![Medical Evaluation exam file](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_exam_file.png) 
+
+You will see the name of file close to the button. 
+![Medical Evaluation exam file included](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_exam_file_included.png) 
+
+
+Click *Upload* to include file as a attachment. A message to confirm file attachment is presented (in green, on right top) and file will be inserted into the attachment area. 
+
+![Medical Evaluation exam file attach](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_exam_file_attached.png) 
+
+Now you can either Download the file (by clicking ![download_icon](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/download_icon.png) icon)  or Delete it (by clicking :x: icon).
