@@ -2,9 +2,9 @@
 Participant is an entity that =>>> **insert information here** 
 
 In this section, you will find the following information:
-* [[Searching Participant|Subjects#searching-participant]]
-* [[Viewing Participant|Subjects#viewing-participant]]
-* [[Creating and Editing Participant|Subjects#creating-and-editing-participant]]
+* [[Searching Participant|Participants#searching-participant]]
+* [[Viewing Participant|Participants#viewing-participant]]
+* [[Creating and Editing Participant|Participants#creating-and-editing-participant]]
 
 In order to access participants registered at NES, click *Participants* menu item and the *Search Participant* will show up. 
 
