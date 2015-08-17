@@ -5,8 +5,7 @@ An experimental protocol is composed of steps. This page about different types o
 * [[Questionnaire | Managing-Steps-for-Experimental-Protocol#questionnaire]]
 * [[Set of Steps | Managing-Steps-for-Experimental-Protocol#set-of-steps]]
 * [[Stimulus | Managing-Steps-for-Experimental-Protocol#stimulus]]
-* [[Task for the Experimenter | Managing-Steps-for-Experimental-Protocol#task-for-the-experimenter]]
-* [[Task for the Subject | Managing-Steps-for-Experimental-Protocol#task-for-the-subject]]
+* [[Task for the Experimenter or Task for the Subject| Managing-Steps-for-Experimental-Protocol#task-for-the-experimenter-or-task-for-the-subject]]
 
 #### List of Steps
 All the steps already created for specifying the protocols of the experiments are listed when you click the _Manage_ button while visualizing an experiment.
@@ -55,3 +54,9 @@ The type of a stimulus may be one of the types registered in the database of NES
 ![Screenshot of the screen for creating a new stimulus or updating an existing stimulus](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_stimulus.png)
 
 #### Task for the Experimenter or Task for the Subject
+Both a _task for the experimenter_ or a _task for the subject_ contains:
+* An identification (obligatory);
+* A description; and
+* A duration.
+
+![Screenshot of the screen for creating a new task or updating an existing task](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_task_for_the_experimenter.png)
