@@ -1,4 +1,4 @@
-An experimental protocol is composed of steps. This page about different types of steps and how to manage them is divided into 7 sections:
+An experimental protocol is composed of steps. This page is about different types of steps and how to manage them. It is divided into 7 sections:
 * [[List of Steps | Managing-Steps-for-Experimental-Protocol#list-of-steps]]
 * [[Instruction | Managing-Steps-for-Experimental-Protocol#instruction]]
 * [[Pause | Managing-Steps-for-Experimental-Protocol#pause]]
