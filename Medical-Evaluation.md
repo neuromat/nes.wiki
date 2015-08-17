@@ -65,8 +65,9 @@ When you click *Add new medical evaluation* button, you'll see the following:
 
 In order to include a diagnosis, you must type at least three characters of the word and will see a list of possible diagnosis, where you can click the correct link, like that:
 
-![Medical Evaluation diag exam edit](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit_list_diag.png) 
+![Medical Evaluation edit list diag](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit_list_diag.png) 
 
+The more letters you type, the more details you get.
 
 The selected diagnosis appears and provide a chance of:
 
