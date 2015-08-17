@@ -13,30 +13,45 @@ All the steps already created for specifying the protocols of the experiments ar
 
 ![Screenshot of the screen for listing the steps available for use in the protocols of an experiment](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/list_of_steps.png)
 
-From this screen, you can create new steps by clicking the _Insert New Step_ button and choosing one of the available types. All types have at least an identification and a description, and may have a duration, which is composed of a value and an unit. Possible units are: millisecond, second, minute, hour, day, week, month and year. See the following sections for specificities of each type of step.
+From this screen, you can create new steps by clicking the _Insert New Step_ button and choosing one of the available types. All types have at least an identification, and may have a description and a duration, which is composed of a value and an unit. Possible units are: millisecond, second, minute, hour, day, week, month and year. See the following sections for specificities of each type of step.
 
 #### Instruction
 An _instruction_ contains:
 * An identification (obligatory);
-* A description (obligatory);
-* A duration;
-* The text of the instruction (obligatory);
+* A description;
+* A duration; and
+* The text of the instruction (obligatory).
 
 ![Screenshot of the screen for creating a new instruction or updating an existing instruction](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_instruction.png)
 
 #### Pause
 An _pause_ contains:
 * An identification (obligatory);
-* A description (obligatory);
-* A duration (obligatory);
+* A description; and
+* A duration (obligatory).
 
 ![Screenshot of the screen for creating a new pause or updating an existing pause](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/create_pause.png)
 
 #### Questionnaire
+An _questionnaire_ contains:
+* An identification (obligatory);
+* A description; and
+* A duration (obligatory).
+
+![Screenshot of the screen for creating a new questionnaire or updating an existing questionnaire](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_questionnaire.png)
 
 #### Set of Steps
-A single step may be used more than once in the same experiment. The protocol of an experiment is defined by organising the uses of steps in a way that determines the moment in which they should happen. This is done inside each group of participant, because the experimental protocol of a group might be different from the experimental protocol of another group. However, as it is possible to use a specific step in more than one group, you access the screen for [[managing steps for experimental protocol]] from the screen for visualizing the experiment.
+The _set of steps_ is a special type of step, because it is used to aggregate uses of other steps in a way that defines the moment in which they should happen. Thus, we explain about a _set of steps_ in detail in [[Configuring an Experimental Protocol]].
 
 #### Stimulus
-#### Task for the Experimenter
-#### Task for the Subject
+A _stimulus_ contains:
+* An identification (obligatory);
+* A description;
+* A duration; and
+* A type.
+
+The type of a stimulus may be one of the types registered in the database of NES. The [[script for creating initial data]] includes the following types: Auditory, Gustative, interoceptive, Olfactory, Somatosensory, Visual.
+
+![Screenshot of the screen for creating a new stimulus or updating an existing stimulus](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_stimulus.png)
+
+#### Task for the Experimenter or Task for the Subject
