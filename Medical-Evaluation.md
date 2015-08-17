@@ -11,7 +11,7 @@ In this page you will see:
 
 ####Medical Evaluation Tab
 
-You can view the [[Subjects]] to understand how to navigate the page.
+You can view the [[Participants]] to understand how to navigate the page.
 
 It is possible to view, update, and create new information.
 
@@ -89,4 +89,3 @@ If you choose deleting the diagnosis, the selected diagnosis disappears from the
 Clicking the  
 
 ####Including a New Exam
-
