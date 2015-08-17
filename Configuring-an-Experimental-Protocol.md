@@ -10,7 +10,7 @@ A _set of steps_ contains:
 * A number of obligatory children (obligatory); and
 * A list of children
 
-However, while creating a new set of steps, the screen does not ask for the children. Those are also the fields that can be updated if the user clicks the _Edit_ button in the visualization screen. You can add children while visualizing a set of steps.
+However, while creating a new set of steps or updating an existing one, the screen does not ask for the children. You can add children while visualizing a set of steps. The type of organization of its children can be _In a sequence_, which means that the steps will be executed one after the other, or _In parallel_, which means that all steps will happen at the same time. You can not edit the duration of a set of steps, because this value is calculated automatically. It is the sum of the duration of the children, in the case of a sequential set of steps, or the duration of the longest child, in the case of a parallel set of steps. The number of obligatory children indicates if all children should be executed while executing the set of steps (this is the default behaviour), or if only a subset, whose size should be indicated in the text field, should be executed.
 
 ![Screenshot of the screen for creating a new set of steps or updating an existing set of steps](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_set_of_steps.png)
 
