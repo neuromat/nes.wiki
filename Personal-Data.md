@@ -12,7 +12,7 @@ You can view the [[Participants]] to understand how to navigate the page.
 
 It is possible to view, update, and create new information.
 
-You may also delete the participant if you have  the right [[permission|Permissions]] . The *delete* button will show up in this case (in red, at the bottom of the page), but won't appear if you are at the [[edition mode|Subjects#creating-and-editing-participant]].
+You may also delete the participant if you have  the right [[permission|Permissions]] . The *delete* button will show up in this case (in red, at the bottom of the page), but won't appear if you are at the [[edition mode|Participants#creating-and-editing-participant]].
 
 Personal data tab is divided into 3 sections:
 
@@ -61,7 +61,7 @@ The telephones section contains:
 
 ![Participant Phone](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_phone.png)
 
-You have to click the *save and include more telephones* button ([[only in edition mode|Subjects#creating-and-editing-participant]]) if you need more room for entering new telephones. If you want to delete one line of telephone, you may also click this button.
+You have to click the *save and include more telephones* button ([[only in edition mode|Participants#creating-and-editing-participant]]) if you need more room for entering new telephones. If you want to delete one line of telephone, you may also click this button.
 
 ####Participant Homonym
 
