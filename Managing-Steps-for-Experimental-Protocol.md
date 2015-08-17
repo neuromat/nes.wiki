@@ -35,7 +35,8 @@ An _pause_ contains:
 An _questionnaire_ contains:
 * An identification (obligatory);
 * A description; and
-* A duration (obligatory).
+* A duration; and
+* The name of a questionnaire in LimeSurvey (obligatory).
 
 ![Screenshot of the screen for creating a new questionnaire or updating an existing questionnaire](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_questionnaire.png)
 
@@ -47,7 +48,7 @@ A _stimulus_ contains:
 * An identification (obligatory);
 * A description;
 * A duration; and
-* A type.
+* A type (obligatory).
 
 The type of a stimulus may be one of the types registered in the database of NES. The [[script for creating initial data]] includes the following types: Auditory, Gustative, interoceptive, Olfactory, Somatosensory, Visual.
 
