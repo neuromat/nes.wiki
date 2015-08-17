@@ -5,14 +5,6 @@ In this page you will see:
 * [[Input Evaluation|Participant-Questionnaires#input-evaluation]]
 * [[Questionnaires of Experiments|Participant-Questionnaires#questionnaires-of-experiments]]
 
-
-* [[Viewing Medical Evaluation|Medical-Evaluation#viewing-medical-evaluation]]
-* [[Creating and Editing Medical Evaluation|Medical-Evaluation#creating-and-editing-medical-evaluation]]
-* [[Including a New Diagnosis|Medical-Evaluation#including-a-new-diagnosis]]
-* [[Deleting Diagnosis|Medical-Evaluation#deleting-the-selected-diagnosis]]
-* [[Including Diagnosis Details|Medical-Evaluation#including-diagnosis-details]]
-* [[Including a New Exam|Medical-Evaluation#including-a-new exam]]
-
 ####Participant Questionnaires Tab
 
 You can view the [[Participants]] to understand how to navigate the page.
@@ -23,18 +15,63 @@ You may also delete the participant if you have  the right [[permission|Permissi
 
 ![Questionnaires list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_data.png)
 
-Participant Questionnaires is divided into 2 sections:
+Participant Questionnaires tab is divided into 2 sections:
 
-* [[Input Evaluation|Participant-Questionnaires#input-evaluation]]
-* [[Questionnaires of Experiments|Participant-Questionnaires#questionnaires-of-experiments]]
+* [[Input Evaluation Questionnaires List|Participant-Questionnaires#input-evaluation-questionnaires -list]]
+* [[Questionnaires of Experiments List|Participant-Questionnaires#questionnaires-of-experiments-list]]
 
 These are questionnaires types discussed in [[Questionnaires]].
 
-#### Input Evaluation
+
+
+#### Input Evaluation Questionnaires List
+
+This section shows a list of all input evaluation questionnaires that must be answered by the participant. 
 
 ![Questionnaires Input Evaluation list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation.png)
+
+In this list you see 3 different information:
+
+* the name of the questionnaire
+* fill - how many questionnaires of that type must be filled and how many of them were effectively answered
+* message - this is an indicator that informs if the participant filled the questionnaire. If the message is yellow, it must be filled, but if it is green, the questionnaire is completely filled. 
+
+When you enter the [[edition mode|Participants#creating-and-editing-participant]], a *New fill* button is made available (for users with the right [[permissions]]).
+
+![Questionnaires Input Evaluation list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_edit.png)
+
+If you click *New fill* button, the following information is shown:
+
+![Questionnaires Input Evaluation list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_new_fill.png)
+
+* Questionnaire name
+* Participant name
+* User responsible 
+
+Information above is read-only: user cannot change, but
+* Date of questionnaire fill
+
+can be changed by the user. By default, date is filled with current date.
+
+if you click *New fill* button on this screen, you will be redirected to a [[LimeSurvey]] questionnaire, that can be answered by the participant.
+
+#### Editing a Questionnaire at LimeSurvey
+
+This is an example of a LimeSurvey questionnaire:
+
+![LimeSurvey Questionnaire](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_limesurvey_questionnaire.png)
+
+Click *Exit and clear survey* if you want to exit LimeSurvey and every answer will be deleted. Important to say that this is not going to delete the fill in NES, it will take effect only in LimeSurvey.
+
+If you click *Next* button, you will start answering the questionnaire at LimeSurvey.
+
+According to each different type of questionnaire, you may click the desired answer and one of this actions may be taken:
+
+* Resume later - you can stop 
+* Next -
+* Submit - 
+* Exit and clear survey - it has been already explained above  
 
 #### Questionnaires of Experiments
 
 ![Questionnaires of Experiments list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_of_experiments.png)
-
