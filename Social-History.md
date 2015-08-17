@@ -11,7 +11,7 @@ You can view the [[Participants]] to understand how to navigate the page.
 
 It is possible to view, update, and create new information.
 
-You may also delete the participant if you have  the right [[permission|Permissions]] . The *delete* button will show up in this case (in red, at the bottom of the page), but won't appear if you are at the [[edition mode|Participants#creating-and-editing-participant]].
+You may also delete the participant if you have  the right [[permission|Permissions]]. The *delete* button will show up in this case (in red, at the bottom of the page), but won't appear if you are at the [[edition mode|Participants#creating-and-editing-participant]].
 
 Social History tab has only one section, with the following information:
 
