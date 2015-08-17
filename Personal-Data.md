@@ -6,7 +6,7 @@ In this page you will see:
 
 ####Personal Data Tab
 
-You can view the [[Subjects]] to understand how to navigate the page.
+You can view the [[Participants]] to understand how to navigate the page.
 
 ![Participant data](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_personal_data.png)
 
