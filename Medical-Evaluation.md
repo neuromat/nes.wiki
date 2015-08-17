@@ -15,7 +15,7 @@ You can view the [[Participants]] to understand how to navigate the page.
 
 It is possible to view, update, and create new information.
 
-You may also delete the participant if you have  the right [[permission|Permissions]] . The *Delete* button will show up in this case (in red, at the bottom of the page), but won't appear if you are at the [[edition mode|Subjects#creating-and-editing-participant]].
+You may also delete the participant if you have  the right [[permission|Permissions]] . The *Delete* button will show up in this case (in red, at the bottom of the page), but won't appear if you are at the [[edition mode|Participants#creating-and-editing-participant]].
 
 
 ####Viewing Medical Evaluation
@@ -53,7 +53,7 @@ Click *Back* button to go to the previous screen.
 
 ![Medical Evaluation edit](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit.png)
 
-Clicking *Edit* button enters the [[edition mode|Subjects#creating-and-editing-participant]] and allows the creation of a new medical evaluation. Unless for the bottom buttons, the behavior of edition is the same as [[Viewing Medical Evaluation|Medical-Evaluation#viewing-medical-evaluation]] and it does not allow changing the data. 
+Clicking *Edit* button enters the [[edition mode|Participants#creating-and-editing-participant]] and allows the creation of a new medical evaluation. Unless for the bottom buttons, the behavior of edition is the same as [[Viewing Medical Evaluation|Medical-Evaluation#viewing-medical-evaluation]] and it does not allow changing the data. 
 
 ####Including a New Diagnosis
 
