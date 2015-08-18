@@ -1,17 +1,17 @@
 In this page you will see:
 
-* [[Answering a Questionnaire at LimeSurvey|Participant-Questionnaires#answering-a-questionnaire-at-limesurvey]]
-* [[Correcting Questionnaire|Participant-Questionnaires#correcting-questionnaire]]
-* [[Answering Questions Later|Participant-Questionnaires#answering-questions-later]]
-* [[Exiting and Clearing Questionnaires|Participant-Questionnaires#exiting-and-clearingQuestionnaires]]
-* [[Finishing Questionnaire|Participant-Questionnaires#Finishing Questionnaire]]
+* [[Answering a Questionnaire at LimeSurvey|Answering-a-LimeSurvey-Questionnaire#answering-a-questionnaire-at-limesurvey]]
+* [[Correcting Questionnaire|Answering-a-LimeSurvey-Questionnaire#correcting-questionnaire]]
+* [[Answering Questions Later|Answering-a-LimeSurvey-Questionnaire#answering-questions-later]]
+* [[Exiting and Clearing Questionnaires|Answering-a-LimeSurvey-Questionnaire#exiting-and-clearingQuestionnaires]]
+* [[Finishing Questionnaire|Answering-a-LimeSurvey-Questionnaire#Finishing Questionnaire]]
 
 
 NES interfaces with LimeSurvey questionnaires in two different moments:
 
 * participant has to answer questions (see [[Participant Questionnaires]])
 
-* experiment needs more information (see [[Questinnaires]])
+* experiment needs more information (see [[Questionnaires]])
  
 
 #### Answering a Questionnaire at LimeSurvey
