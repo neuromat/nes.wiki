@@ -48,7 +48,7 @@ In the picture above, you see 2 questionnaires:
 
 If the questionnaire is completely filled (green message), a link on the fills field is enabled and you can view the result of your answers to this questionnaire.
 
-![Questionnaires Input Evaluation list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_view.png)
+![Questionnaires Input Evaluation view](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_view.png)
 
 #### Answering a Questionnaire
 
