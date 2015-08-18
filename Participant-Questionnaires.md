@@ -61,33 +61,6 @@ can be changed by the user. By default, date is filled with current date.
 if you click *New fill* button on this screen, you will be redirected to a [[LimeSurvey]] questionnaire, that can be answered by the participant.
 
 
-#### Editing a Questionnaire at LimeSurvey
-
-This is an example of a LimeSurvey questionnaire:
-
-![LimeSurvey Questionnaire](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_limesurvey_questionnaire.png)
-
-Click *Exit and clear survey* button if you want to exit LimeSurvey and every answer will be deleted. Important to say that this is not going to delete the fill in NES, it will take effect only in LimeSurvey.
-
-If you click *Next* button, you will start answering the questionnaire at LimeSurvey.
-
-According to each different type of questionnaire, you may click the desired answer and one of this actions may be taken:
-
-* Resume later - you can stop answering and go back to the questionnaire later. If you click here, NES indicates that your questionnaire is not filled.
-* Before, Next - go to before or next page and continue answering
-* Submit - when you answered all questions you can send your answers and finish the questionnaire. This indicates that your questionnaire is complete at NES.
-* Exit and clear survey - it has been already explained above 
-
-![LimeSurvey Questionnaire answer](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_limesurvey_answer.png) 
-
-You have to pay attention to obligatory questions (indicated with a red '*'), because you won't continue answering the questionnaire unless all of these were filled.
-
-![LimeSurvey Questionnaire error](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_limesurvey_answer_error.png) 
-
-
-When the process is finished, a message showing this is presented:
-![LimeSurvey Questionnaire end](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_limesurvey_answer_end.png) 
-
 
 #### Answering Questionnaires Again Later
 
