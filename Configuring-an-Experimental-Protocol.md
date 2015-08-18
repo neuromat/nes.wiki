@@ -44,8 +44,12 @@ If you want to reuse an existing step, click the drop down list shown just bello
 The second section of the screen allows you to specify the number of uses of the step that you want to include. This is just a shortcut that avoids the need to include one use at a time. All the uses will be included at the end of the children list. You can then reorder them as you wish.
 
 #### Editing a Use of a Step
+The identification of the step shown in the list of children is a link to a screen that allows updating information about the use of the step. A use of step may have a name, that is useful to differentiate two or more uses of the same step. If the step is used in a sequential set of steps, you will be able to change type of position it has in the sequence from _Fixed_ to _Random_ or vice versa. You can also set the number of times you want this step to be repeated. Default value for this field is one.
+
 ![Screenshot of the screen that allows edition of the use of a step in a set of steps](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_use_of_step.png)
 
-Observe that this is not the same as inserting multiple uses of the same step, as explained in the previous section. It is preferable to include only one use and to specify the number of repetitions, because it will let your set of steps more readable and because it allows you to specify an interval between repetitions without the need to explicitly include pause steps. You should use multiple uses of the same step if you want them to be intercalated with other steps.
+If you change the number of repetitions to _Unlimited_, or if you set a value greater than one, a new field will be shown, allowing you to set the interval between repetitions. The interval may be _Undefined_ or may be set by a value and a unit.
 
 ![Screenshot of the screen that allows edition of the use of a step, with repetitions and interval between repetitions, in a set of steps](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_use_of_step_with_interval.png)
+
+Observe that setting the number of repetitions is not the same as inserting multiple uses of the same step, as explained in the previous section. It is preferable to include only one use and to specify the number of repetitions, because it will let your set of steps cleaner and because it allows you to specify an interval between repetitions without the need to explicitly include pause steps. You should use multiple uses of the same step if you want them to be intercalated with other steps.
