@@ -23,7 +23,7 @@ Participant Questionnaires tab is divided into 2 sections:
 * [[Input Evaluation Questionnaires List|Participant-Questionnaires#input-evaluation-questionnaires -list]]
 * [[Questionnaires of Experiments List|Participant-Questionnaires#questionnaires-of-experiments-list]]
 
-These are questionnaires types discussed in [[Questionnaires]].
+These are questionnaires types discussed in the [[Questionnaires]] page.
 
 
 
@@ -33,11 +33,22 @@ This section shows a list of all input evaluation questionnaires that must be an
 
 ![Questionnaires Input Evaluation list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation.png)
 
-In this list you see 3 different information:
+In this list you see 3 different information per line:
 
 * the name of the questionnaire
-* fill - how many questionnaires of that type must be filled and how many of them were effectively answered
-* message - this is an indicator that informs if the participant filled the questionnaire. If the message is yellow, it must be filled, but if it is green, the questionnaire is completely filled. 
+* fills - date that a questionnaire started to be filled
+* message - this is an indicator that informs if the participant filled the questionnaire. If the message is yellow, questionnaire is incomplete and must be filled, but if it is green, the questionnaire is completely filled. 
+
+In the picture above, you see 2 questionnaires: 
+
+* the first has 3 fills, 2 of them completely filled and the third is incomplete
+* the second questionnaire has not been filled before, so there is no information of fills, but the message inform a lack of fill (in yellow).  
+
+#### Viewing a Questionnaire
+
+If the questionnaire is completely filled (green message), a link on the fills field is enabled and you can view the result of your answers to this questionnaire.
+
+![Questionnaires Input Evaluation list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_view.png)
 
 #### Answering a Questionnaire
 
@@ -58,8 +69,7 @@ Information above is read-only: user cannot change, but
 
 can be changed by the user. By default, date is filled with current date.
 
-if you click *New fill* button on this screen, you will be redirected to a [[LimeSurvey]] questionnaire, that can be answered by the participant.
-
+if you click *New fill* button on this screen, you will be redirected to a [[LimeSurvey]] questionnaire, that can be answered by the participant (see [[Answering a LimeSurvey Questionnaire]], for details).
 
 
 #### Answering Questionnaires Again Later
