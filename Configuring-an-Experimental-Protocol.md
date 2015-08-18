@@ -33,6 +33,17 @@ Each use of step with fixed position contains :arrow_up: and :arrow_down: button
 Each child of a set of steps will show a :x: button, that allows you to remove this use of step from the set. This operation does not delete the step from NES. You will still be able to find it in the list of steps of the experiment. Only authorized users will see the :x: buttons. Remember that to exclude a step from the system, including sets of steps, you have to click the _Exclude_ button, while visualizing the step you want to remove. However, this button is visible only for the users that have permission to update the experiment.
 
 #### Inserting a Use of a Step
+To insert a step in the set of steps, you should click a _Insert step_ button and choose the type of step you want to include from the drop down list. A sequential set of steps has two _Insert step_ buttons, one in the section for fixed positioned children an the other in the section for random positioned children. Then, you will see a screen that allows the creation of a new step or the reuse of an already created one. The default options is the creation of a new step. In this case you have to fill the fields for the kind of step you are creating.
+
+![Screenshot of the screen that allows creation of a new step to include in a set of steps](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/insert_new_step.png)
+
+If you want to reuse an existing step, click the drop down list shown just bellow the title of the first section of the screen. A list with the existing steps of the type you want will be shown. After selecting one, the scree will show the information about it, without giving you the option to edit it.
+
+![Screenshot of part of the screen that allows reuse of an existing step in a set of steps](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/reuse_step.png)
+
 
 
 #### Editing a Use of a Step
+![Screenshot of the screen that allows edition of the use of a step in a set of steps](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_use_of_step.png)
+
+![Screenshot of the screen that allows edition of the use of a step, with repetitions and interval between repetitions, in a set of steps](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_use_of_step_with_interval.png)
