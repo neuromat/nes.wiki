@@ -1,7 +1,8 @@
 Each group of participant may have an experimental protocol, which is composed of steps. Details about the different types of steps is given in [[Managing Steps for Experimental Protocol]]. This page about _sets of steps_ and how to configure experimental protocols. It is divided into 4 sections:
 * [[Creating and Editing a Set of Steps | Configuring-an-Experimental-Protocol#creating-and-editing-a-set-of-steps]]
 * [[Visualizing a Set of Steps | Configuring-an-Experimental-Protocol#visualizing-a-set-of-steps]]
-* [[Editing the Use of a Step | Configuring-an-Experimental-Protocol#editing-the-use-of-a-step]]
+* [[Inserting a Use of a Step | Configuring-an-Experimental-Protocol#inserting-a-use-of-a-step]]
+* [[Editing a Use of a Step | Configuring-an-Experimental-Protocol#editing-a-use-of-a-step]]
 
 #### Creating and Editing a Set of Steps
 A _set of steps_ contains:
@@ -17,7 +18,7 @@ However, while creating a new set of steps or updating an existing one, the scre
 ![Screenshot of the screen for creating a new set of steps or updating an existing set of steps](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_set_of_steps.png)
 
 #### Visualizing a Set of Steps
-The screen for visualizing a sequential set of steps will show two sections related to its children. The first one, called _Steps with fixed position_, lists the use of steps that are children of the set in the order they should be executed. If the set uses a step in a random position inside the sequence, this step is not listed in this section. Instead, this section will contain a line for each step with a random position, so that you can indicate the exact position of the fixed steps in relation to the positions reserved to random steps. The random step itself is listed in the second section, called _Steps with random position_. You can define if the use of a step has a fixed or random position while inserting a step in the set of steps, or while editing the use of a step, as shown in [[Editing the Use of a Step | Configuring-an-Experimental-Protocol#editing-the-use-of-a-step]]. If the set of steps contains only random positioned children, the section for fixed positioned uses will not show a placeholder for each random positioned child. It will only inform that there is no fixed positioned use of step.
+The screen for visualizing a sequential set of steps will show two sections related to its children. The first one, called _Steps with fixed position_, lists the use of steps that are children of the set in the order they should be executed. If the set uses a step in a random position inside the sequence, this step is not listed in this section. Instead, this section will contain a line for each step with a random position, so that you can indicate the exact position of the fixed steps in relation to the positions reserved to random steps. The random step itself is listed in the second section, called _Steps with random position_. You can define if the use of a step has a fixed or random position while [[inserting a step | Configuring-an-Experimental-Protocol#inserting-a-use-of-a-step]] in the set of steps, or while editing the use of a step, as shown in [[Editing the Use of a Step | Configuring-an-Experimental-Protocol#editing-a-use-of-a-step]]. If the set of steps contains only random positioned children, the section for fixed positioned uses will not show a placeholder for each random positioned child. It will only inform that there is no fixed positioned use of step.
 
 ![Screenshot of the screen that shows information about an existing set of steps](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/view_set_of_steps.png)
 
@@ -31,4 +32,7 @@ Each use of step with fixed position contains :arrow_up: and :arrow_down: button
 
 Each child of a set of steps will show a :x: button, that allows you to remove this use of step from the set. This operation does not delete the step from NES. You will still be able to find it in the list of steps of the experiment. Only authorized users will see the :x: buttons. Remember that to exclude a step from the system, including sets of steps, you have to click the _Exclude_ button, while visualizing the step you want to remove. However, this button is visible only for the users that have permission to update the experiment.
 
-#### Editing the Use of a Step
+#### Inserting a Use of a Step
+
+
+#### Editing a Use of a Step
