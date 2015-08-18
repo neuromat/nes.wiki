@@ -37,13 +37,15 @@ To insert a step in the set of steps, you should click a _Insert step_ button an
 
 ![Screenshot of the screen that allows creation of a new step to include in a set of steps](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/insert_new_step.png)
 
-If you want to reuse an existing step, click the drop down list shown just bellow the title of the first section of the screen. A list with the existing steps of the type you want will be shown. After selecting one, the scree will show the information about it, without giving you the option to edit it.
+If you want to reuse an existing step, click the drop down list shown just bellow the title of the first section of the screen. A list with the existing steps of the type you want will be shown. After selecting one, the screen will show the information about it, without giving you the option to edit it.
 
 ![Screenshot of part of the screen that allows reuse of an existing step in a set of steps](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/reuse_step.png)
 
-
+The second section of the screen allows you to specify the number of uses of the step that you want to include. This is just a shortcut that avoids the need to include one use at a time. All the uses will be included at the end of the children list. You can then reorder them as you wish.
 
 #### Editing a Use of a Step
 ![Screenshot of the screen that allows edition of the use of a step in a set of steps](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_use_of_step.png)
+
+Observe that this is not the same as inserting multiple uses of the same step, as explained in the previous section. It is preferable to include only one use and to specify the number of repetitions, because it will let your set of steps more readable and because it allows you to specify an interval between repetitions without the need to explicitly include pause steps. You should use multiple uses of the same step if you want them to be intercalated with other steps.
 
 ![Screenshot of the screen that allows edition of the use of a step, with repetitions and interval between repetitions, in a set of steps](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_use_of_step_with_interval.png)
