@@ -36,7 +36,7 @@ Click *Insert new questionnaire* button and a new screen show up to include a ne
 
 From Questionnaire list, you select the questionnaire you want to. It is important to notice that these questionnaires were previously created in LimeSurvey (see [[LimeSurvey]] to learn how to create a new questionnaire).
 
-If this questionnaire is going to be an Input Evaluation Questionnaire, you have to check the *Input Evaluation* button.
+If this questionnaire is going to be an Input Evaluation Questionnaire, you have to check :ballot_box_with_check: the *Input Evaluation* button.
 
 Click either *Save* button to include the questionnaire or *Cancel* to go back to previous page without saving.
 
@@ -49,9 +49,7 @@ Click Questionnaire link that you want to see questionnaire contents:
 You are seeing 3 sections:
 
 * [[Questionnaire Information|Questionnaires#questionnaire-information]]
-
 * [[Answered as Input Evaluation|Questionnaires#answered-as-input-evaluation]]
-
 * [[Use in Experiments|Questionnaires#Use in Experiments]] 
 
 #### Questionnaire Information
@@ -66,7 +64,7 @@ You cannot change the questionnaire chosen, just toggle between input evaluation
 
 #### Answered as Input Evaluation
 
-If input evaluation is set on the [[Questionnaire Information|Questionnaires#questionnaire-information]] section, here you will see all the participants who should answer this questionnaire, as you can see below.
+If input evaluation is set :ballot_box_with_check: on the [[Questionnaire Information|Questionnaires#questionnaire-information]] section, here you will see all the participants who should answer this questionnaire, as you can see below.
 
 ![Questionnaire view input evaluation](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_view_input_evaluation.png)
 
@@ -78,7 +76,7 @@ Here it is not possible to fill input evaluation questionnaires. If you want to 
 
 This is only an informative section; you won't be able to edit information or get further information. If you want details about the fields, verify 
 
-### Deleting a Questionnaire
+#### Deleting a Questionnaire
 
 If you have the right [[permissions]], you can delete the questionnaire in NES.
 
