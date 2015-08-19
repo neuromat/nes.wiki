@@ -3,7 +3,9 @@ After installing NES, all you have in the database is a single user. However, th
 To facilitate the process of writing these data into the database, the development team has created a script. To run the script, you have to follow these steps:
 
 1. To enter the folder where the script is located
+
     cd [folder where NES is installed]/patientregistrationsystem/qdc
 
 1. To give execution permission to the script
+
     chmod +x add_initial_data.py  
