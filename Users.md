@@ -24,9 +24,13 @@ All this fields can be set while creating or updating a user. You have always to
 ![Screenshot of the screen for creating a new user or updating an existing one](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/create_user.png)
 
 #### Logging in and out
-After typing the url of NES, the first screen you see is the login screen. This allows the system to control the access to the information managed by NES. It asks you only your username and password. If you do not remember you pass word, you can click the link _Forgot my password_, which allows you to [[reset the password | Users#reseting-the-password]].
+After typing the url of NES, the first screen you see is the login screen. This allows the system to control the access to the information managed by NES. It asks you only your username and password.
 
 ![Screenshot of the screen that shows the list of registered users](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/login.png)
+
+ If you do not remember you pass word, you can click the link _Forgot my password_, which allows you to [[reset the password | Users#resetting-the-password]].
+
+To log out, you should click your username shown in the top-right corner of the page and choose the option _Exit_.
 
 ![Screenshot of the screen that shows the list of registered users](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/logout.png)
 
@@ -46,4 +50,3 @@ Redirected to Participants
 ![Screenshot of the screen that shows the list of registered users](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/reset_password.png)
 
 ![Screenshot of the screen that shows the list of registered users](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/reset_password_success.png)
-
