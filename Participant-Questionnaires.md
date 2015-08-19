@@ -9,7 +9,9 @@ In this page you will see:
      * [[Including a New Fill|Participant-Questionnaires#including-a-new-fill]]
      * [[Editing a Questionnaire|Participant-Questionnaires#editing-a-questionnaire]]
      * [[Finishing a Questionnaire|Participant-Questionnaires#Finishing-a-questionnaire]]
-  * [[Questionnaires of Experiments|Participant-Questionnaires#questionnaires-of-experiments]]
+  * [[Questionnaires of Experiments List|Participant-Questionnaires#questionnaires-of-experiments-list]]
+     * [[Viewing a Questionnaire of Experiment|Participant-Questionnaires#viewing-a-questionnaire-of-experiment]]
+     * [[Deleting a Questionnaire of Experiment|Participant-Questionnaires#deleting-a-questionnaire-of-experiment]]
 
 ####Participant Questionnaires Tab
 
@@ -113,6 +115,45 @@ Once you changed or included a new fill and closed the LimeSurvey tab, you can c
 
 You can now click *Save* button to leave the [[edition mode|Participants#creating-and-editing-participant]].
 
-#### Questionnaires of Experiments
+***
+
+#### Questionnaires of Experiments List
 
 ![Questionnaires of Experiments list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_of_experiments.png)
+
+This list is a bit different from Evaluation Input list, because it shows specific information about questionnaires that are used with experiments.
+
+The questionnaire of experiments section lists the following fields (sorted by date):
+* Study
+* Experiment
+* Group
+* Questionnaire
+* Date
+* status
+
+You can see details about the information above at ____
+
+The [[edition mode|Participants#creating-and-editing-participant]] doesn't work here: you can only see information. If you want to change the questionnaire of experiment, see ____
+
+When the questionnaire is completely filled, a link at the Date field is enabled and you can see the questionnaire fill details.
+
+#### Viewing a Questionnaire of Experiment
+
+Click Date field link to see questionnaire details:
+
+![Questionnaires of Experiments list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_of_experiments_view.png)
+
+This image show 2 different sections: 
+
+* Questionnaire information - questionnaire name, participant who answered the questionnaire, responsible for it, and date that questionnaire was filled.
+
+* Questionnaire details - this changes from one questionnaire to another. It shows answers to the specific questionnaire.
+
+#### Deleting a Questionnaire of Experiment
+
+You can delete a questionnaire of experiment if you have the right [[permissions]]. Click *Delete* button and a confirmation message will show up:
+
+![Questionnaires of Experiments list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_of_experiments_questionnaire_del.png)
+
+Click either *Delete* button to confirm deletion of the questionnaire or *Cancel* button if you don't want to delete it.
+
