@@ -80,7 +80,7 @@ A *New fill* button is made available (for users with the right [[permissions]])
 
 ![Questionnaires Input Evaluation list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_edit.png)
 
-Please look at the special section on [[Managing a Questionnaire Fill||Managing-a-Questionnaire-Fill#including-a-new-fill]] to see procedures on including a new questionnaire fill.
+Please look at the special section on [[Managing a Questionnaire Fill|Managing-a-Questionnaire-Fill#including-a-new-fill]] to see procedures on including a new questionnaire fill.
 
 #### Editing a Questionnaire
 
@@ -101,16 +101,16 @@ You can now click *Save* button to leave the [[edition mode|Participants#creatin
 This list is a bit different from Evaluation Input list, because it shows specific information about questionnaires that are used with experiments.
 
 The questionnaire of experiments section lists the following fields (sorted by date):
-* Study
-* Experiment
-* Group
-* Questionnaire
-* Date
-* status
+* [[Study|Studies]]
+* [[Experiment|Experiments]]
+* [[Group|Group of Participants]]
+* [[Questionnaire|Managing-Steps-for-Experimental-Protocol#questionnaire]]
+* Date (date that a questionnaire was filled)
+* message (indicator that informs if the participant filled the questionnaire, as explained [[here|Participant-Questionnaires#input-evaluation-questionnaires-list]])
 
-You can see details about the information above at ____
+You can see details about the information above at the corresponding links.
 
-The [[edition mode|Participants#creating-and-editing-participant]] doesn't work here: you can only see information. If you want to change the questionnaire of experiment, see ____
+The [[edition mode|Participants#creating-and-editing-participant]] doesn't work here: you can only see information. If you want to change the questionnaire of experiment, see [[Questionnaires of the Experimental Protocol|Group-of-Participants#questionnaires-of-the-experimental-protocol]].
 
 When the questionnaire is completely filled, a link at the Date field is enabled and you can see the questionnaire fill details.
 
