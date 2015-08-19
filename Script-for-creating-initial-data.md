@@ -8,4 +8,4 @@ To facilitate the process of writing these data into the database, the developme
 
 1. To give execution permission to the script
 
-    chmod +x add_initial_data.py  
+    chmod +x add_initial_data.py
