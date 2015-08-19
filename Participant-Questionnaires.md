@@ -80,38 +80,15 @@ A *New fill* button is made available (for users with the right [[permissions]])
 
 ![Questionnaires Input Evaluation list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_edit.png)
 
-If you click *New fill* button, the following information is shown:
-
-![Questionnaires Input Evaluation fill](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_new_fill.png)
-
-* Questionnaire name
-* Participant name
-* User responsible 
-
-Information above is read-only: user cannot change, but
-* Date of questionnaire fill
-
-can be changed by the user. By default, date is filled with current date.
-
-if you click *New fill* button on this screen, you will be redirected to a [[LimeSurvey]] questionnaire, that can be answered by the participant (see [[Answering a LimeSurvey Questionnaire]], for details).
-
-When finished with LimeSurvey questionnaire inclusion, you can go to [[Finishing a Questionnaire|Participant-Questionnaires#finishing-a-questionnaire]].
+Please look at the special section on [[Managing a Questionnaire Fill||Managing-a-Questionnaire-Fill#including-a-new-fill]] to see procedures on including a new questionnaire fill.
 
 #### Editing a Questionnaire
 
-If some time later you want to go back to call LimeSurvey and continue filling the questionnaire you can click *Continue fill* button. You will be redirected to a [[LimeSurvey]] questionnaire, that can be answered by the participant (see [[Answering a LimeSurvey Questionnaire]], for details).
-
-![Questionnaires Input Evaluation continue filling](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_continue_filling.png)
-
-When finished with LimeSurvey questionnaire update, you can go to [[Finishing a Questionnaire|Participant-Questionnaires#finishing-a-questionnaire]].
+Please look at the special section on [[Managing a Questionnaire Fill|Managing-a-Questionnaire-Fill#editing-a-questionnaire]] to see procedures on editing a questionnaire fill.
 
 #### Finishing a Questionnaire
 
-![Questionnaires Input Evaluation questionnaire end](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_questionnaire_end.png)
-
-Once you changed or included a new fill and closed the LimeSurvey tab, you can click *Back* button in order to see the Input Evaluation Questionnaires List updated.
-
-![Questionnaires Input Evaluation questionnaire edit](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_questionnaire_list_edit.png)
+Please look at the special section on [[Managing a Questionnaire Fill|Managing-a-Questionnaire-Fill#Finishing-a-questionnaire]] to see procedures on finishing a questionnaire fill.
 
 You can now click *Save* button to leave the [[edition mode|Participants#creating-and-editing-participant]].
 
@@ -155,5 +132,5 @@ You can delete a questionnaire of experiment if you have the right [[permissions
 
 ![Questionnaires of Experiments list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_of_experiments_questionnaire_del.png)
 
-Click either *Delete* button to confirm deletion of the questionnaire or *Cancel* button if you don't want to delete it.
+Click either *Delete* button to confirm deletion of the questionnaire or *Cancel* button if you don't want to delete it. 
 
