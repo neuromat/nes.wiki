@@ -1,12 +1,15 @@
-Questionnaires is the tab where you can verify questionnaire information from one specific participant.
+Questionnaires is the tab where you can verify questionnaire answers (fills) from one specific participant.
 
 In this page you will see:
 * [[Participant Questionnaires Tab|Participant-Questionnaires#participant-questionnaires-tab]]
-* [[Input Evaluation|Participant-Questionnaires#input-evaluation]]
-* [[Answering a Questionnaire|Participant-Questionnaires#answering-a-questionnaire]]
-* [[Editing a Questionnaire at LimeSurvey|Participant-Questionnaires#editing-a-questionnaire-at-limesurvey]]
-* [[Answering Questionnaires Again Later|Participant-Questionnaires#answering-questionnaires-again-later]]
-* [[Questionnaires of Experiments|Participant-Questionnaires#questionnaires-of-experiments]]
+  * [[Input Evaluation Questionnaires List|Participant-Questionnaires#input-evaluation-questionnaires-list]]
+     * [[Viewing a Questionnaire|Participant-Questionnaires#viewing-a-questionnaire]]
+     * [[Deleting a Questionnaire|Participant-Questionnaires#deleting-a-questionnaire]]
+     * [[Answering a Questionnaire|Participant-Questionnaires#answering-a-questionnaire]]
+     * [[Including a New Fill|Participant-Questionnaires#including-a-new-fill]]
+     * [[Editing a Questionnaire|Participant-Questionnaires#editing-a-questionnaire]]
+     * [[Finishing a Questionnaire|Participant-Questionnaires#Finishing-a-questionnaire]]
+  * [[Questionnaires of Experiments|Participant-Questionnaires#questionnaires-of-experiments]]
 
 ####Participant Questionnaires Tab
 
@@ -25,34 +28,53 @@ Participant Questionnaires tab is divided into 2 sections:
 
 These are questionnaires types discussed in the [[Questionnaires]] page.
 
-
-
 #### Input Evaluation Questionnaires List
 
 This section shows a list of all input evaluation questionnaires that must be answered by the participant. 
 
 ![Questionnaires Input Evaluation list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation.png)
 
-In this list you see 3 different information per line:
+In this list you see 3 different fields per line:
 
-* the name of the questionnaire
-* fills - date that a questionnaire started to be filled
+* Questionnaire - the name of the questionnaire
+* Fills - date that a questionnaire started to be filled
 * message - this is an indicator that informs if the participant filled the questionnaire. If the message is yellow, questionnaire is incomplete and must be filled, but if it is green, the questionnaire is completely filled. 
 
-In the picture above, you see 2 questionnaires: 
+As an example, in the picture above, you see 2 questionnaires: 
 
 * the first has 3 fills, 2 of them completely filled and the third is incomplete
-* the second questionnaire has not been filled before, so there is no information of fills, but the message inform a lack of fill (in yellow).  
+* the second questionnaire has not been filled before, so there is no information of fills, but the message that informs a lack of fill (in yellow).  
 
 #### Viewing a Questionnaire
 
-If the questionnaire is completely filled (green message), a link on the fills field is enabled and you can view the result of your answers to this questionnaire.
+If the questionnaire is completely filled (green message), a link on the Fills field is enabled and you can view the result of your answers to this questionnaire. You can also delete the questionnaire (*Delete* red button).
 
 ![Questionnaires Input Evaluation view](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_view.png)
 
+#### Deleting a Questionnaire
+
+If you have the right [[permissions]], you can delete the questionnaire:
+
+![Questionnaires Input Evaluation delete questionnaire](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_survey_del.png)
+
+
+Click either *Delete* button to confirm deletion of the questionnaire or *Cancel* button if you don't want to delete it.
+
 #### Answering a Questionnaire
 
-When you enter the [[edition mode|Participants#creating-and-editing-participant]], a *New fill* button is made available (for users with the right [[permissions]]).
+When you enter the [[edition mode|Participants#creating-and-editing-participant]], different actions can be taken, according to the fill status:
+
+* complete - if status is complete fill (green message), you can view the questionnaire (see [[Viewing a Questionnaire|Participant-Questionnaires#viewing-a-questionnaire]]). In this case, you won't be able to change the questionnaire fill.
+
+* incomplete - if status is incomplete fill (yellow message), you can click Fill field link and access the questionnaire once more (see [[Editing a Questionnaire|Participant-Questionnaires#editing-a-questionnaire]]).
+
+* start a new fill - you can see [[Including a New Fill|Participant-Questionnaires#including-a-new-fill]], for more information.
+
+You can include as many fills as you want to.
+
+#### Including a New Fill
+
+A *New fill* button is made available (for users with the right [[permissions]]).
 
 ![Questionnaires Input Evaluation list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_edit.png)
 
@@ -71,12 +93,25 @@ can be changed by the user. By default, date is filled with current date.
 
 if you click *New fill* button on this screen, you will be redirected to a [[LimeSurvey]] questionnaire, that can be answered by the participant (see [[Answering a LimeSurvey Questionnaire]], for details).
 
+When finished with LimeSurvey questionnaire inclusion, you can go to [[Finishing a Questionnaire|Participant-Questionnaires#finishing-a-questionnaire]].
 
-#### Answering Questionnaires Again Later
+#### Editing a Questionnaire
 
-If some time later you want to go back to call LimeSurvey and continue filling the questionnaire you can click *Continue fill* button.
+If some time later you want to go back to call LimeSurvey and continue filling the questionnaire you can click *Continue fill* button. You will be redirected to a [[LimeSurvey]] questionnaire, that can be answered by the participant (see [[Answering a LimeSurvey Questionnaire]], for details).
 
 ![Questionnaires Input Evaluation continue filling](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_continue_filling.png)
+
+When finished with LimeSurvey questionnaire update, you can go to [[Finishing a Questionnaire|Participant-Questionnaires#finishing-a-questionnaire]].
+
+#### Finishing a Questionnaire
+
+![Questionnaires Input Evaluation questionnaire end](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_questionnaire_end.png)
+
+Once you changed or included a new fill and closed the LimeSurvey tab, you can click *Back* button in order to see the Input Evaluation Questionnaires List updated.
+
+![Questionnaires Input Evaluation questionnaire edit](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_questionnaire_list_edit.png)
+
+You can now click *Save* button to leave the [[edition mode|Participants#creating-and-editing-participant]].
 
 #### Questionnaires of Experiments
 
