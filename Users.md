@@ -19,7 +19,7 @@ A user contains:
 * A password (obligatory); and
 * A list of roles (obligatory).
 
-All this fields can be set while creating or updating a user. You have always to inform the password twice, and ir has to have at least 8 characters, including at least a upper case letter, a digit, or a special character. Only authorized users can update a user (See [[Permissions]] for more information).
+All this fields can be set while creating or updating a user. You have always to inform the password twice, and ir has to have at least 8 characters, including at least a upper case letter, a digit, or a special character. An explanation about roles is given in [[Group of Users / Roles | Permissions#group-of-users--roles]]. Only authorized users can update a user (See [[Permissions]] for more information).
 
 ![Screenshot of the screen for creating a new user or updating an existing one](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/create_user.png)
 
