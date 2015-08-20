@@ -52,7 +52,7 @@ A _stimulus_ contains:
 * A duration; and
 * A type (obligatory).
 
-The type of a stimulus may be one of the types registered in the database of NES. The [[script for creating initial data]] includes the following types: Auditory, Gustative, interoceptive, Olfactory, Somatosensory, Visual.
+The type of a stimulus may be one of the types registered in the database of NES. The [[script for creating initial data]] includes the following types: Auditory, Gustative, Interoceptive, Olfactory, Somatosensory, Visual.
 
 ![Screenshot of the screen for creating a new stimulus or updating an existing stimulus](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_stimulus.png)
 
