@@ -48,7 +48,7 @@ Some tables store data whose changes are tracked. You can only see the changes m
 
 To see the changes made in one of the records, first click the name of the table. If you click the link to the experiment table, for exemple, you will see the list of all experiments currently registered.
 
-![Screenshot of the screen of the administration interface that lists experiments currently registered](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/administratiion_interface_experiments.png)
+![Screenshot of the screen of the administration interface that lists experiments currently registered](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/administration_interface_experiments.png)
 
 Then, you click the name of the record whose changes you want to see. Suppose you want to see changes in the experiment called "Touch Threshold and Referred Sensation in BPIs".
 
