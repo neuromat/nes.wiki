@@ -4,10 +4,10 @@ NES current version (0.2.1) supports the creation and management of [[participan
 
 Participants are people who take part in experiments.
 
-Studies is a collection of [[experiments]] that are developed by researchers.  
+Studies are research projects with a collection of [[experiments]] developed by researchers.  
 
-Questionnaires have to be answered by participants. They are either related to experiments or not.
+Questionnaires have to be answered by participants. They might be or not be related to experiments.
 
 Users can be included in different user groups in order to have specific [[permissions]] and access restricted functionalities of the system. 
 
-This version of NES was developed only in Portuguese, so the screens are presented in this language in this documentation. Future versions will be translated into English.
+This version of NES was developed only in Portuguese, so the screenshots in this documentation are presented in this language. Future versions of NES have multi-language support and all images of the documentation will be in English.
