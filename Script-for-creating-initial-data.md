@@ -116,7 +116,7 @@ Then, the script creates options related to fields that describe a participant. 
 * 5º Ano Fundamental
 * Analfabeto / até 4º Ano Fundamental
 
-Finally, the script create stimulus types:
+Finally, the script create **stimulus types**:
 * Auditory
 * Gustative
 * Interoceptive
