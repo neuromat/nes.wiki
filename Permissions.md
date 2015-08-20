@@ -1,4 +1,4 @@
-NES determines what an authenticated user is allowed to do by looking at the permissions s/he has. A permission is a binary (yes/no) flag designating whether a user may perform a certain task. Here is the list of permissions that NES checks while a user is navigating the system:
+NES determines what an authenticated user is allowed to do by looking at the permissions s/he has. A permission is a binary (yes/no) flag designating whether a user may perform a certain task. Here is the list of permissions that NES checks while you use the system:
 
 * _Add user_
 * _Change user_
