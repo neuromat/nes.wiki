@@ -9,11 +9,11 @@ Some of the data stored in the database is not frequently changed and is not int
 
 To enter the administration interface, you should type "/admin" after the base URL of NES. A login screen will be shows. Only users that has the flag _Staff member_ are able to log in (See [[Users | Administration-Interface#users]]).
 
-![Screenshot of the login screen of the administrative interface](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/administrative_interface_login.png)
+![Screenshot of the login screen of the administrative interface](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/administration_interface_login.png)
 
 After login, the home screen will show a list of selected tables, which includes tables that store [[data that are read-only | Administration-Interface#read-only-data]] for most of the users, and [[tables whose changes are tracked | Administration-Interface#historical-records]] and stored in auxiliary tables.
 
-![Screenshot of the home screen of the administrative interface, listing tables grouped by modules of NES](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/administrative_interface_home.png)
+![Screenshot of the home screen of the administrative interface, listing tables grouped by modules of NES](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/administration_interface_home.png)
 
 #### Users
 Although it possible to edit most of users' data using the regular NES interface, some data can only be changed  through the administration interface:
@@ -51,10 +51,10 @@ To see the changes made in one of the records, first click the name of the table
 
 Then, you click the name of the record whose changes you want to see. Suppose you want to see changes in the experiment called "Touch Treshold and Referred Sensation in BPIs".
 
-![Screenshot of the screen of the administrative interface that shows information about an experiment](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/administrative_interface_experiment.png)
+![Screenshot of the screen of the administrative interface that shows information about an experiment](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/administration_interface_experiment.png)
 
 Then, you click the _History_ button, in the upper-right corner of the table.
 
-![Screenshot of the screen of the administrative interface that shows information about an experiment](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/administrative_interface_experiment.png)
+![Screenshot of the screen of the administrative interface that shows information about an experiment](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/administration_interface_experiment.png)
 
 Each line of this list represents a version of the record. Clicking the the link of the first column (the name of the experiment, in this case), you see information about this record at a specific point in time.
