@@ -6,7 +6,7 @@ Participants are people who take part in experiments.
 
 Studies are research projects with a collection of [[experiments]] developed by researchers.  
 
-Questionnaires have to be answered by participants. They might be or not be related to experiments.
+Questionnaires have to be answered by participants. They might be or not be related to experiments. Questionnaires that are not related to experiments are called Entrance Evaluation.
 
 Users can be included in different user groups in order to have specific [[permissions]] and access restricted functionalities of the system. 
 
