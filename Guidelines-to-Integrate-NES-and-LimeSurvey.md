@@ -1,7 +1,3 @@
-(v0.2 - Maio / 2015) 
-
-## Guidelines to Questionnaire Creation and Activation
-
 Para que um questionário criado no LimeSurvey possa ser usado no sistema NES, é preciso que esse questionário tenha determinadas propriedades definidas no momento da criação e da ativação do questionário. Essas propriedades são:
 * Ter persistência de respostas baseada em códigos de acesso
 * Ter um grupo de questões ocultas chamado `NESIdentification`
