@@ -54,8 +54,8 @@ Then, you click the name of the record whose changes you want to see. Suppose yo
 
 ![Screenshot of the screen of the administration interface that shows information about an experiment](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/administration_interface_experiment.png)
 
-Then, you click the _History_ button, in the upper-right corner of the table.
+Then, you click the _History_ button, in the upper-right corner of the screen.
 
 ![Screenshot of the screen of the administration interface that shows information about an experiment](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/administration_interface_experiment_history.png)
 
-Each line of this list represents a version of the record. Clicking the the link of the first column (the name of the experiment, in this case), you see information about this record at a specific point in time.
+Each line of this list represents a version of the record. Clicking one of the links of the first column (the name of the experiment, in this case), you see information about this record at a specific point in time.
