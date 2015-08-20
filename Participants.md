@@ -1,5 +1,4 @@
-<inform what Participant is>
-Participant is an entity that =>>> **insert information here** 
+Participant is a person who takes part in [[experiments]].
 
 In this section, you will find the following information:
 * [[Searching Participant|Participants#searching-participant]]
