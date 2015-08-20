@@ -11,8 +11,3 @@ Questionnaires have to be answered by participants. They are either related to e
 Users can be included in different user groups in order to have specific [[permissions]] and access restricted functionalities of the system. 
 
 This version of NES was developed only in Portuguese, so the screens are presented in this language in this documentation. Future versions will be translated into English.
-
-
-====================== **TODO:** =========================
-
-- verificar necessidade de criar página com padrões da documentação (por exemplo: *itálico* para botões.
