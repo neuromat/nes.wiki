@@ -2,6 +2,7 @@
 
 1. [[Installation]]
     1. [[Script for creating initial data]]
+    1. [[Administration interface]]
 1. [[LimeSurvey]]
     1. [[Guidelines to Integrate NES and LimeSurvey]]
 1. [[User Guide]] 
