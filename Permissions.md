@@ -1,6 +1,6 @@
 NES determines what an authenticated user is allowed to do by looking at the permissions s/he has. This page is divided in 2 sections:
 * [[List of permissions used by NES | Permissions#list-of-permissions-used-by-nes]]
-* [[Group of Users / Roles | Permissions#group-of-users-roles]]
+* [[Group of Users / Roles | Permissions#group-of-users--roles]]
 
 #### List of permissions used by NES
 A permission is a binary (yes/no) flag designating whether a user may perform a certain task. Here is the list of permissions that NES checks while you use the system:
