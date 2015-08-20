@@ -54,7 +54,75 @@ The first data created by the script are the groups of users, each having specif
 * Same permissions from a junior researcher
 * _Change research project belonging to others_
 
-Then, the script creates 
+Then, the script creates options related to fields that describe a participant. This is done for 9 set of options:
+
+**Alcohol frequency**
+* Todos os dias
+* Todos os finais de semana
+* Esporadicamente
+
+**Alcohol period**
+* Mais de 10 anos
+* 5-10 anos
+* 1-5 anos
+* Menos de 1 ano
+
+**Amount cigarettes**
+* Mais de 3 maços
+* 1-2 maços
+* Menos de 1 maço
+
+**Flesh tone**
+* Amarelo
+* Branco
+* Indígena
+* Pardo
+* Preto
+
+**Gender**
+* Masculino
+* Feminino
+
+**Marital status**
+* Não informado
+* Viúvo
+* Separado/Divorciado
+* Casado/Convive junto
+* Solteiro
+
+**Payment**
+* Particular
+* Convênio
+* SUS
+
+**Religion**
+* Budismo
+* Candomblé
+* Católica
+* Espírita
+* Evangélica
+* Igreja de Jesus Cristo dos Santos dos Últimos Dias
+* Judaismo
+* Protestante
+* Religiões Orientais
+* Sem religião
+* Testemunha de Jeová
+* Umbanda
+
+**Schooling**
+* Superior completo
+* Médio completo
+* Fundamental completo
+* 5º Ano Fundamental
+* Analfabeto / até 4º Ano Fundamental
+
+Finally, the script create stimulus types:
+* Auditory
+* Gustative
+* Interoceptive
+* Olfactory
+* Somatosensory
+* Visual
 
 #### Running the script
 To run the script, you have to run the following commands.
