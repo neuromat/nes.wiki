@@ -1,11 +1,11 @@
-Social History is the tab where you can inform participant's information about frequency of use of some addiction.
+Social History is the tab where you can view or update participant's use history of alcohol, cigarets and other drugs.
 
 In this page you will see:
 * [[Social History Tab|Social-History#social-history-tab]]
 
 ####Social History Tab
 
-You can view the [[Participants]] to understand how to navigate the page.
+You can view the [[Participants]] page to understand how to navigate between tabs.
 
 ![Participant Social History](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_social_history.png)
 
