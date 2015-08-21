@@ -8,8 +8,8 @@ The following list contains prefix suggestions for the most frequent types of re
 * Typing text (type `Free text`) → `tex` prefix
 * Typing or selecting of dates (type `Date/Time`) → `dat` prefix
 * Selecting `yes` or `no` (type `Yes/No`) → `yn` prefix
-* Selecting a single option among many (type `List`) → `opc` prefix
+* Selecting a single option among many (type `List`) → `opt` prefix
 * Selecting one or more option among many (type `Multiple choice`) → `lis` prefix
-* Calculated value from responses given to other questions (type `Formule`) → `for` prefix
+* Calculated value from responses given to other questions (type `Equation`) → `equ` prefix
 
 There is a [[Portuguese version | Convenção de nomes para códigos de questão]] of this page.
