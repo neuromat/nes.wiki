@@ -8,7 +8,8 @@ In this page you will see:
 
 You can view the [[Participants]] page to understand how to navigate between tabs.
 
-![Participant data](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_personal_data.png)
+![Participant data]
+(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_personal_data.png)
 
 It is possible to view, update, and create new information.
 
@@ -24,15 +25,19 @@ Personal data tab is divided into 3 sections:
 
 In this section, you can visualize/edit participant's basic information:
 * Full name (obligatory)
-* CPF (this is not obligatory, but it is nice to have)
+* CPF (not obligatory, but recommended)
 * Origin
 * Medical record
 * Date of birth (obligatory)
 * Gender (obligatory)
-* RG
+* ID
 * Marital status
 
-CPF is going to be very important to verify [[homonyms|Personal-Data#participant-homonym]]. If you don't fill in this information, a confirmation message will show up, but you can just ignore if it is not an important information for you (click either the *Save* button if you want to continue the saving process without CPF or the *Cancel* button if you prefer go back and edit CPF).
+***
+The _Cadastro de Pessoas Físicas_ (CPF) is a number attributed by the Brazilian Federal Revenue to both Brazilians and resident aliens, which is widely used as an identification number in Brazil.
+***
+
+CPF is very important to verify [[homonyms|Personal-Data#participant-homonym]]. If you don't fill in this information, a confirmation message will show up, but you can just ignore if it is not an important information for you (click either the *Save* button if you want to continue the saving process without CPF or the *Cancel* button if you prefer go back and inform the CPF number).
 
 ![Participant cpf not filled](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_cpf_not_filled.png)
 
