@@ -6,8 +6,8 @@ Participants are people who take part in experiments.
 
 Studies are research projects with a collection of [[experiments]] developed by researchers.  
 
-Questionnaires have to be answered by participants. They might be or not be related to experiments. Questionnaires that are not related to experiments are called Entrance Evaluation.
+Questionnaires have to be answered by participants and might or not be related to experiments. Questionnaires that are not related to experiments are called Entrance Evaluation.
 
-Users can be included in different user groups in order to have specific [[permissions]] and access restricted functionalities of the system. 
+Users can be included in groups of users (roles) in order to have specific [[permissions]] and access restricted functionalities of the system. 
 
-This version of NES was developed only in Portuguese, so the screenshots in this documentation are presented in this language. Future versions of NES have multi-language support and all images of the documentation will be in English.
+The interfaces of this version of NES are only in Portuguese, so the screenshots in this documentation are presented in this language. Future versions of NES will have multi-language support and all images of the documentation will be in English.
