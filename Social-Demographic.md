@@ -1,13 +1,14 @@
-Social Demographic data is the tab where you can inform participant's possessions.
+Social Demographic data is the tab where you can view or update, among other things, participant's place of birth, profession, religion, race, and social class.
 
 In this page you will see:
 * [[Social Demographic Data Tab|Social-Demographic#social-demographic-data-tab]]
 
 ####Social Demographic Data Tab
 
-You can view the [[Participants]] to understand how to navigate the page.
+You can view the [[Participants]] page to understand how to navigate between tabs.
 
-![Participant data](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_socialdemographic_data.png)
+![Participant data]
+(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_socialdemographic_data.png)
 
 It is possible to view, update, and create new information.
 
