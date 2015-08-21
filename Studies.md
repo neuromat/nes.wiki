@@ -1,4 +1,4 @@
-NES offers to the users the possibility of creating studies. This page about studies is divided into 5 sections:
+NES offers the possibility of creating studies. This page about studies is divided into 5 sections:
 * [[List of Studies | Studies#list-of-studies]]
 * [[Creating and Editing a Study | Studies#creating-and-editing-a-study]]
 * [[Visualizing a Study | Studies#visualizing-a-study]]
@@ -6,7 +6,7 @@ NES offers to the users the possibility of creating studies. This page about stu
 * [[Experiments of a Study | Studies#experiments-of-a-study]]
 
 #### List of Studies
-To access the list of studies already registered in the system, click the _Study_ menu item. This screen allows the creation of a new study or the visualisation of an existing study.
+To access the list of studies already registered in the system, click the _Study_ menu item. This screen allows the creation of a new study or the visualization of an existing study.
 
 ![Screenshot of the screen that shows the list of existing studies](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/list_of_studies.png)
 
@@ -20,7 +20,7 @@ A study contains:
 * A list of experiments;
 * An owner (obligatory).
 
-However, while creating a new study, the screen asks only for the title, description, and term of a study. Those are also the fields that can be updated if you click the _Edit_ button in the visualization screen. Keywords and experiments can be added while visualizing a study. During creation, the logged user becomes the owner of the study. The owner cannot be changed. Only authorized users can update a study, which means the owner of the study or users included in the _Senior researcher_ group (See [[Permissions]] for more information).
+However, while creating a new study, the screen asks only for the title, description, and term of a study. Those are also the fields that can be updated if you click the _Edit_ button in the visualization screen. Keywords and experiments can be added while visualizing a study. During creation, the logged user becomes the owner of the study. The owner cannot be changed. Only authorized users can update a study, which means the owner of the study or users with permission to change the study (See [[Permissions]] for more information).
 
 ![Screenshot of the screen for creating a new study or updating an existing study](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_study.png)
 
