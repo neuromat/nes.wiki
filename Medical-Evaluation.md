@@ -15,7 +15,7 @@ You can view the [[Participants]] page to understand how to navigate between tab
 
 It is possible to view, update, and create new information.
 
-You may also delete the participant if you have  the right [[permission|Permissions]] . The *Delete* button will show up in this case (in red, at the bottom of the page), but won't appear if you are at the [[edition mode|Participants#creating-and-editing-participant]].
+You may also delete the participant if you have  the right [[permission | Permissions]]. The *Delete* button will appear in this case (in red, at the bottom of the page), but won't appear if you are at the [[edition mode | Participants#creating-and-editing-a-participant]].
 
 
 ####Viewing Medical Evaluation
