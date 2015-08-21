@@ -5,12 +5,9 @@ In this section, you will find the following information:
 * [[Viewing Participant|Participants#viewing-participant]]
 * [[Creating and Editing Participant|Participants#creating-and-editing-participant]]
 
-In order to access participants registered at NES, click the *Participants* menu item and the *Search Participant* screen will show up. 
-
 #### Searching Participant
 
-The best way to find a participant is either writing parts of the name or CPF number and choose one name/CPF from the list that appears:
-
+In order to access participants registered at NES, click the *Participants* menu item and the *Search Participant* screen will show up. The best way to find a participant is either writing part of the name or CPF number and choose a name/CPF from the list that appears.
 
 ![Participant list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_list.png)
 
