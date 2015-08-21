@@ -5,7 +5,7 @@ In this section, you will find the following information:
 * [[Viewing Participant|Participants#viewing-participant]]
 * [[Creating and Editing Participant|Participants#creating-and-editing-participant]]
 
-In order to access participants registered at NES, click *Participants* menu item and the *Search Participant* will show up. 
+In order to access participants registered at NES, click the *Participants* menu item and the *Search Participant* screen will show up. 
 
 #### Searching Participant
 
