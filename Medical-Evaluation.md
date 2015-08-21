@@ -1,4 +1,4 @@
-Medical Evaluation is the tab where you can view or update participant's diagnosis and exams.
+Medical Evaluation is the tab where you can view or add new participant's diagnosis and exams.
 
 In this page you will see:
 * [[Medical Evaluation Tab|Medical-Evaluation#medical-evaluation-tab]]
