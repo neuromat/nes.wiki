@@ -1,4 +1,4 @@
-Questionnaires is the tab where you can verify questionnaire answers (fills) from one specific participant.
+Questionnaires is the tab where you can view or add participant's answers to questionnaires (fills).
 
 In this page you will see:
 * [[Participant Questionnaires Tab|Participant-Questionnaires#participant-questionnaires-tab]]
@@ -13,9 +13,9 @@ In this page you will see:
      * [[Viewing a Questionnaire of Experiment|Participant-Questionnaires#viewing-a-questionnaire-of-experiment]]
      * [[Deleting a Questionnaire of Experiment|Participant-Questionnaires#deleting-a-questionnaire-of-experiment]]
 
-####Participant Questionnaires Tab
+#### Participant Questionnaires Tab
 
-You can view the [[Participants]] to understand how to navigate the page.
+You can view the [[Participants]] page to understand how to navigate between tabs.
 
 It is possible to view, update, and create new information.
 
