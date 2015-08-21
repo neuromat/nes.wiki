@@ -1,4 +1,4 @@
-Social History is the tab where you can view or update participant's use history of alcohol, cigarets and other drugs.
+Social History is the tab where you can view or update participant's history of use of alcohol, cigarets and other drugs.
 
 In this page you will see:
 * [[Social History Tab|Social-History#social-history-tab]]
