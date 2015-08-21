@@ -1,4 +1,4 @@
-Medical Evaluation data is the tab where you can inform participant's information.
+Medical Evaluation is the tab where you can view or update participant's diagnosis and exams.
 
 In this page you will see:
 * [[Medical Evaluation Tab|Medical-Evaluation#medical-evaluation-tab]]
@@ -9,9 +9,9 @@ In this page you will see:
 * [[Including Diagnosis Details|Medical-Evaluation#including-diagnosis-details]]
 * [[Including a New Exam|Medical-Evaluation#including-a-new exam]]
 
-####Medical Evaluation Tab
+#### Medical Evaluation Tab
 
-You can view the [[Participants]] to understand how to navigate the page.
+You can view the [[Participants]] page to understand how to navigate between tabs.
 
 It is possible to view, update, and create new information.
 
