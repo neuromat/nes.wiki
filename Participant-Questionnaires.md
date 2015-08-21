@@ -1,17 +1,17 @@
 Questionnaires is the tab where you can view or add participant's answers to questionnaires (fills).
 
 In this page you will see:
-* [[Participant Questionnaires Tab|Participant-Questionnaires#participant-questionnaires-tab]]
-  * [[Input Evaluation Questionnaires List|Participant-Questionnaires#input-evaluation-questionnaires-list]]
-     * [[Viewing a Questionnaire|Participant-Questionnaires#viewing-a-questionnaire]]
-     * [[Deleting a Questionnaire|Participant-Questionnaires#deleting-a-questionnaire]]
-     * [[Answering a Questionnaire|Participant-Questionnaires#answering-a-questionnaire]]
-     * [[Including a New Fill|Participant-Questionnaires#including-a-new-fill]]
-     * [[Editing a Questionnaire|Participant-Questionnaires#editing-a-questionnaire]]
-     * [[Finishing a Questionnaire|Participant-Questionnaires#Finishing-a-questionnaire]]
-  * [[Questionnaires of Experiments List|Participant-Questionnaires#questionnaires-of-experiments-list]]
-     * [[Viewing a Questionnaire of Experiment|Participant-Questionnaires#viewing-a-questionnaire-of-experiment]]
-     * [[Deleting a Questionnaire of Experiment|Participant-Questionnaires#deleting-a-questionnaire-of-experiment]]
+* [[Participant Questionnaires Tab | Participant-Questionnaires#participant-questionnaires-tab]]
+  * [[List of Entrance Evaluations | Participant-Questionnaires#list-of-entrance-evaluations]]
+     * [[Viewing a Questionnaire | Participant-Questionnaires#viewing-a-questionnaire]]
+     * [[Deleting a Questionnaire | Participant-Questionnaires#deleting-a-questionnaire]]
+     * [[Answering a Questionnaire | Participant-Questionnaires#answering-a-questionnaire]]
+     * [[Including a New Fill | Participant-Questionnaires#including-a-new-fill]]
+     * [[Editing a Questionnaire | Participant-Questionnaires#editing-a-questionnaire]]
+     * [[Finishing a Questionnaire | Participant-Questionnaires#Finishing-a-questionnaire]]
+  * [[List of Experiment Questionnaires | Participant-Questionnaires#list-of-experiment-questionnaires]]
+     * [[Viewing a Questionnaire of Experiment | Participant-Questionnaires#viewing-a-questionnaire-of-experiment]]
+     * [[Deleting a Questionnaire of Experiment | Participant-Questionnaires#deleting-a-questionnaire-of-experiment]]
 
 #### Participant Questionnaires Tab
 
@@ -25,22 +25,22 @@ You may also delete the participant if you have  the right [[permission|Permissi
 
 Participant Questionnaires tab is divided into 2 sections:
 
-* [[Input Evaluation Questionnaires List|Participant-Questionnaires#input-evaluation-questionnaires -list]]
-* [[Questionnaires of Experiments List|Participant-Questionnaires#questionnaires-of-experiments-list]]
+* [[List of Entrance Evaluations | Participant-Questionnaires#list-of-entrance-evaluations]]
+* [[List of Experiment Questionnaires | Participant-Questionnaires#list-of-experiment-questionnaires]]
 
 These are questionnaires types discussed in the [[Questionnaires]] page.
 
-#### Input Evaluation Questionnaires List
+#### List of Entrance Evaluations
 
-This section shows a list of all input evaluation questionnaires that must be answered by the participant. 
+This section shows a list of all entrance evaluations that must be answered by the participant. 
 
-![Questionnaires Input Evaluation list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation.png)
+![List of Entrance Evaluations]
+(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_entrance_evaluation.png)
 
 In this list you see 3 different fields per line:
-
-* Questionnaire - the name of the questionnaire
-* Fills - date that a questionnaire started to be filled
-* message - this is an indicator that informs if the participant filled the questionnaire. If the message is yellow, questionnaire is incomplete and must be filled, but if it is green, the questionnaire is completely filled. 
+* Questionnaire - the name of the questionnaire;
+* Fills - date that a questionnaire started to be filled;
+* Message - this is an indicator that informs if the participant filled the questionnaire. If the message is yellow, questionnaire is incomplete and must be filled, but if it is green, the questionnaire is completely filled. 
 
 As an example, in the picture above, you see 2 questionnaires: 
 
@@ -51,13 +51,13 @@ As an example, in the picture above, you see 2 questionnaires:
 
 If the questionnaire is completely filled (green message), a link on the Fills field is enabled and you can view the result of your answers to this questionnaire. You can also delete the questionnaire (*Delete* red button).
 
-![Questionnaires Input Evaluation view](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_view.png)
+![Entrance Evaluation view](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_entrance_evaluation_view.png)
 
 #### Deleting a Questionnaire
 
 If you have the right [[permissions]], you can delete the questionnaire:
 
-![Questionnaires Input Evaluation delete questionnaire](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_survey_del.png)
+![Deleting an Entrance Evaluation](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_entrance_evaluation_survey_del.png)
 
 
 Click either *Delete* button to confirm deletion of the questionnaire or *Cancel* button if you don't want to delete it.
@@ -78,9 +78,10 @@ You can include as many fills as you want to.
 
 A *New fill* button is made available (for users with the right [[permissions]]).
 
-![Questionnaires Input Evaluation list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_input_evaluation_edit.png)
+![Editing a Entrance Evaluation]
+(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_entrance_evaluation_edit.png)
 
-Please look at the special section on [[Managing a Questionnaire Fill|Managing-a-Questionnaire-Fill#including-a-new-fill]] to see procedures on including a new questionnaire fill.
+Please look at the special section on [[Managing a Questionnaire Fill | Managing-a-Questionnaire-Fill#including-a-new-fill]] to see procedures on including a new questionnaire fill.
 
 #### Editing a Questionnaire
 
@@ -94,19 +95,19 @@ You can now click *Save* button to leave the [[edition mode|Participants#creatin
 
 ***
 
-#### Questionnaires of Experiments List
+#### List of Experiment Questionnaires
 
 ![Questionnaires of Experiments list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_of_experiments.png)
 
-This list is a bit different from Evaluation Input list, because it shows specific information about questionnaires that are used with experiments.
+This list is a bit different from the list of Entrance Evaluations, because it shows specific information about questionnaires that are used with experiments.
 
 The questionnaire of experiments section lists the following fields (sorted by date):
-* [[Study|Studies]]
-* [[Experiment|Experiments]]
-* [[Group|Group of Participants]]
-* [[Questionnaire|Managing-Steps-for-Experimental-Protocol#questionnaire]]
+* [[Study | Studies]]
+* [[Experiment | Experiments]]
+* [[Group | Group of Participants]]
+* [[Questionnaire | Managing-Steps-for-Experimental-Protocol#questionnaire]]
 * Date (date that a questionnaire was filled)
-* message (indicator that informs if the participant filled the questionnaire, as explained [[here|Participant-Questionnaires#input-evaluation-questionnaires-list]])
+* message (indicator that informs if the participant filled the questionnaire, as explained [[here | Participant-Questionnaires#list-of-entrance-evaluations]])
 
 You can see details about the information above at the corresponding links.
 
@@ -133,4 +134,3 @@ You can delete a questionnaire of experiment if you have the right [[permissions
 ![Questionnaires of Experiments list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_of_experiments_questionnaire_del.png)
 
 Click either *Delete* button to confirm deletion of the questionnaire or *Cancel* button if you don't want to delete it. 
-
