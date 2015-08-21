@@ -1,23 +1,24 @@
-After installing NES, all you have in the database is a single user. However, there are some data that all NES databases should have, such as certain group of users, options related to fields that describe a participant, and stimulus types. To facilitate the process of writing these data into the database, the development team has created a script. This page is divided into 2 sections:
+After installing NES, all you have in the database is a single user. However, there are some data that all NES databases should have, such as certain group of users, options related to fields that describe a participant, and stimulus types. To facilitate the process of writing these data into the database, the development team has created a script. Current version of NES offers only a script that creates these data in Portuguese. An English version of the script will be available in the next version of NES. This page is divided into 2 sections:
 
 * [[Initial data created by the script | Script-for-creating-initial-data#initial-data-created-by-the-script]]
 * [[Running the script | Script-for-creating-initial-data#running-the-script]]
 
 #### Initial data created by the script
-The first data created by the script are the groups of users, each having specific [[permissions]]. 6 groups are created:
+The first data created by the script are the groups of users, each having specific [[permissions]]. 
+Six groups are created (translations of the names are shown between parenthesis):
 
-**Administrator**
+**Administrador** (Administrator):
 * _Add user_
 * _Change user_
 * _Delete user_
 
-**Attendant**
+**Atendente** (Attendant):
 * _Add participant_
 * _Change participant_
 * _View participant_
 * _Delete participant_
 
-**Physiotherapist**
+**Fisioterapeuta** (Physiotherapist):
 * Same permissions from an attendant
 * _View medical record data_
 * _View lists of questionnaires_
@@ -29,11 +30,11 @@ The first data created by the script are the groups of users, each having specif
 * _View entrance questionnaire response_
 * _Delete entrance questionnaire response_
 
-**Doctor**
+**Médico** (Doctor):
 * Same permissions from a physiotherapist
 * _Add medical record data_
 
-**Junior researcher**
+**Pesquisador júnior** (Junior researcher):
 * Same permissions from a physiotherapist
 * _Add research project_
 * _Change research project_
@@ -50,79 +51,79 @@ The first data created by the script are the groups of users, each having specif
 * _Change subject of a group_
 * _Delete participant from a group_
 
-**Senior researcher**
+**Pesquisador sênior** (Senior researcher):
 * Same permissions from a junior researcher
 * _Change research project belonging to others_
 
-Then, the script creates options related to fields that describe a participant. This is done for 9 set of options:
+Then, the script creates options related to fields that describe a participant. This is done for 9 set of options (translations of the options are shown between parenthesis):
 
-**Alcohol frequency**
-* Todos os dias
-* Todos os finais de semana
-* Esporadicamente
+**Alcohol frequency**:
+* Todos os dias (Every day)
+* Todos os finais de semana (Every weekend)
+* Esporadicamente (Sporadically)
 
 **Alcohol period**
-* Mais de 10 anos
-* 5-10 anos
-* 1-5 anos
-* Menos de 1 ano
+* Mais de 10 anos (More than 10 years)
+* 5-10 anos (5-10 years)
+* 1-5 anos (1-5 years)
+* Menos de 1 ano (Less than 1 year)
 
 **Amount cigarettes**
-* Mais de 3 maços
-* 1-2 maços
-* Menos de 1 maço
+* Mais de 3 maços (More than 3 packs)
+* 1-2 maços (1-2 packs)
+* Menos de 1 maço (Less than 1 pack)
 
 **Flesh tone**
-* Amarelo
-* Branco
-* Indígena
-* Pardo
-* Preto
+* Amarelo (Yellow)
+* Branco (White)
+* Indígena (Indigenous)
+* Pardo (Brown)
+* Preto (Black)
 
 **Gender**
-* Masculino
-* Feminino
+* Masculino (Male)
+* Feminino (Female)
 
 **Marital status**
-* Não informado
-* Viúvo
-* Separado/Divorciado
-* Casado/Convive junto
-* Solteiro
+* Não informado (Not informed)
+* Viúvo (Widower)
+* Separado/Divorciado (Separated/Divorced)
+* Casado/Convive junto (Married/Live together)
+* Solteiro (Single)
 
 **Payment**
-* Particular
-* Convênio
-* SUS
+* Particular (Private)
+* Convênio (Insurance)
+* SUS (Public system)
 
 **Religion**
-* Budismo
-* Candomblé
-* Católica
-* Espírita
-* Evangélica
-* Igreja de Jesus Cristo dos Santos dos Últimos Dias
-* Judaismo
-* Protestante
-* Religiões Orientais
-* Sem religião
-* Testemunha de Jeová
-* Umbanda
+* Budismo (Buddhism)
+* Candomblé (Candomblé)
+* Católica (Catholic)
+* Espírita (Spiritist)
+* Evangélica (Evangelical)
+* Igreja de Jesus Cristo dos Santos dos Últimos Dias (The Church of Jesus Christ of Latter-day Saints)
+* Judaismo (Judaism)
+* Protestante (Protestant)
+* Religiões Orientais (Oriental religions)
+* Sem religião (No religion)
+* Testemunha de Jeová (Jehovah's Witness)
+* Umbanda (Umbanda)
 
 **Schooling**
-* Superior completo
-* Médio completo
-* Fundamental completo
-* 5º Ano Fundamental
-* Analfabeto / até 4º Ano Fundamental
+* Superior completo (Graduated)
+* Médio completo (Finished high school)
+* Fundamental completo (Finished secondary school)
+* 5º Ano Fundamental (Finished primary school)
+* Analfabeto / até 4º Ano Fundamental (Illiterate / Did not finished primary school)
 
 Finally, the script create **stimulus types**:
-* Auditory
-* Gustative
-* Interoceptive
-* Olfactory
-* Somatosensory
-* Visual
+* Auditivo (Auditory)
+* Gustativo (Gustative)
+* Interoceptivo (Interoceptive)
+* Olfativo (Olfactory)
+* Somatosensorial (Somatosensory)
+* Visual (Visual)
 
 #### Running the script
 To run the script, you have to run the following commands.
