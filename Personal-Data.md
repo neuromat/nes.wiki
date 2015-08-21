@@ -1,4 +1,4 @@
-Personal data is the tab where you can inform participant's information.
+Personal data is the tab where you can view or update participant's basic information, address and telephone numbers.
 
 In this page you will see:
 * [[Personal Data Tab|Personal-Data#personal-data-tab]]
@@ -6,7 +6,7 @@ In this page you will see:
 
 ####Personal Data Tab
 
-You can view the [[Participants]] to understand how to navigate the page.
+You can view the [[Participants]] page to understand how to navigate between tabs.
 
 ![Participant data](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_personal_data.png)
 
