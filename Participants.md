@@ -1,11 +1,11 @@
 Participant is a person who takes part in [[experiments]].
 
 In this section, you will find the following information:
-* [[Searching Participant|Participants#searching-participant]]
-* [[Viewing Participant|Participants#viewing-participant]]
-* [[Creating and Editing Participant|Participants#creating-and-editing-participant]]
+* [[Searching a Participant|Participants#searching-a-participant]]
+* [[Viewing a Participant|Participants#viewing-a-participant]]
+* [[Creating and Editing a Participant|Participants#creating-and-editing-a-participant]]
 
-#### Searching Participant
+#### Searching a Participant
 
 In order to access participants registered at NES, click the *Participants* menu item and the *Search Participant* screen will show up. The best way to find a participant is either writing part of the name or CPF number and choose a name/CPF from the list that appears.
 
@@ -13,34 +13,31 @@ In order to access participants registered at NES, click the *Participants* menu
 
 You can also insert a new participant, if you have permission to it (see [[Permissions]] for more information), by clicking *Insert new* button. 
 
-### Viewing Participant
+### Viewing a Participant
 
-If the participant was found, details are presented, as shown below:
+After selecting a participant from the search result list, the participant's personal information is shown.
 
-![Participant data](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_personal_data.png)
+![Screenshot of the screen that shows a participant's personal information]
+(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_personal_data.png)
 
 Participant information contains the following tabs:
 
 * [[Personal Data]]
-
 * [[Social Demographic]]
-
 * [[Social History]]
-
 * [[Medical Evaluation]]
-
 * [[Questionnaires|Participant Questionnaires]]
 
 You can change from tab to tab in two different ways: either at the tab name or using the buttons at the bottom of the screen (on the right).
 
 With the right [[Permissions]], it is possible to delete the participant (red button).
 
-Click *Edit* button to change participant's information.
+Click the *Edit* button to change the participant's information.
 
 
-#### Creating and Editing Participant
+#### Creating and Editing a Participant
 
-If you clicked either *Insert new* (participant - [[Search Participant|Participants#searching-participant]] screen) or *Edit* button, NES enters the edition mode:
+If you clicked either *Insert new* (participant - [[Searching a Participant|Participants#searching-participant]] screen) or *Edit* button, NES enters the edition mode:
 
 ![Participant edit new](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_edit_new.png)
 
