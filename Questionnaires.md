@@ -6,7 +6,7 @@ In this section, you will find the following information:
 * [[Inserting a New Questionnaire|Questionnaires#inserting-a-new-questionnaire]]
 * [[Viewing a Questionnaire|Questionnaires#viewing-a-questionnaire]]
   * [[Questionnaire Information|Questionnaires#questionnaire-information]]
-  * [[Answered as Input Evaluation|Questionnaires#answered-as-input-evaluation]]
+  * [[Answered as Entrance Evaluation|Questionnaires#answered-as-entrance-evaluation]]
   * [[Use in Experiments|Questionnaires#use-in-experiments]] 
 * [[Deleting a Questionnaire|Questionnaires#deleting-a-questionnaire]]
 
@@ -16,7 +16,7 @@ In order to access participants registered at NES, click *Questionnaires* menu i
 
 A questionnaire can be of 2 types:
 
-* Input Evaluation Questionnaire
+* Entrance Evaluation Questionnaire
 * Questionnaire of Experiment
 
 The same questionnaire can have both functions.
@@ -36,7 +36,7 @@ Click *Insert new questionnaire* button and a new screen show up to include a ne
 
 From Questionnaire list, you select the questionnaire you want to. It is important to notice that these questionnaires were previously created in LimeSurvey (see [[LimeSurvey]] to learn how to create a new questionnaire).
 
-If this questionnaire is going to be an Input Evaluation Questionnaire, you have to check :ballot_box_with_check: the *Input Evaluation* button.
+If this questionnaire is going to be an Entrance Evaluation Questionnaire, you have to check :ballot_box_with_check: the *Entrance Evaluation* button.
 
 Click either *Save* button to include the questionnaire or *Cancel* to go back to previous page without saving.
 
@@ -49,7 +49,7 @@ Click Questionnaire link that you want to see questionnaire contents:
 You are seeing 3 sections:
 
 * [[Questionnaire Information|Questionnaires#questionnaire-information]]
-* [[Answered as Input Evaluation|Questionnaires#answered-as-input-evaluation]]
+* [[Answered as Entrance Evaluation|Questionnaires#answered-as-entrance-evaluation]]
 * [[Use in Experiments|Questionnaires#Use in Experiments]] 
 
 #### Questionnaire Information
@@ -60,15 +60,15 @@ If you click *Edit* button, you can change information, like you did with [[Inse
 
 ![Questionnaire view information](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_edit_information.png)
 
-You cannot change the questionnaire chosen, just toggle between input evaluation type.
+You cannot change the questionnaire chosen, just toggle between entrance evaluation type.
 
-#### Answered as Input Evaluation
+#### Answered as Entrance Evaluation
 
-If input evaluation is set :ballot_box_with_check: on the [[Questionnaire Information|Questionnaires#questionnaire-information]] section, here you will see all the participants who should answer this questionnaire, as you can see below.
+If entrance evaluation is set :ballot_box_with_check: on the [[Questionnaire Information|Questionnaires#questionnaire-information]] section, here you will see all the participants who should answer this questionnaire, as you can see below.
 
-![Questionnaire view input evaluation](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_view_input_evaluation.png)
+![Questionnaire view entrance evaluation](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_view_entrance_evaluation.png)
 
-Here it is not possible to fill input evaluation questionnaires. If you want to fill it, look at the [[Answering a Questionnaire|Participant-Questionnaires#answering-a-questionnaire]] section on Participant Questionnaires page.
+Here it is not possible to fill entrance evaluation questionnaires. If you want to fill it, look at the [[Answering a Questionnaire|Participant-Questionnaires#answering-a-questionnaire]] section on Participant Questionnaires page.
 
 #### Use in Experiments
 
