@@ -81,7 +81,7 @@ Open the configuration file as follows:
 
     nano /etc/apache2/sites-enabled/000-default
 
-And insert the configuration in the file similar to the following content, remembering that the paths provided should be changed according to the configuration used in the installation.
+After, insert the following content remembering that the paths provided should be changed according to the configuration used in the installation:
 
     <VirtualHost *:80>
            ServerName servername.test
