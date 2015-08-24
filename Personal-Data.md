@@ -25,14 +25,14 @@ Personal data tab is divided into 3 sections:
 #### Basic Information
 
 In this section, you can visualize/edit participant's basic information:
-* Full name (obligatory)
-* CPF (not obligatory, but recommended)
-* Origin
-* Medical record
-* Date of birth (obligatory)
-* Gender (obligatory)
-* ID
-* Marital status
+* Full name (obligatory);
+* CPF (not obligatory, but recommended);
+* Origin;
+* Medical record;
+* Date of birth (obligatory);
+* Gender (obligatory);
+* ID; and
+* Marital status.
 
 ***
 The _Cadastro de Pessoas Físicas_ (CPF) is a number attributed by the Brazilian Federal Revenue to both Brazilians and resident aliens, which is widely used as an identification number in Brazil.
@@ -46,15 +46,15 @@ CPF is very important to verify [[homonyms|Personal-Data#participant-homonym]]. 
 #### Address 
 
 The address section contains (all information is optional):
-* Country
-* Zip code
-* Address
-* Number
-* Complement
-* District
-* City
-* State
-* E-mail
+* Country;
+* Zip code;
+* Address;
+* Number;
+* Complement;
+* District;
+* City;
+* State; and
+* E-mail.
 
 ![Screenshot of part of the screen that shows the participants' address]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_address.png)
