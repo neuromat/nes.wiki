@@ -1,8 +1,9 @@
 Social Demographic data is the tab where you can view or update, among other things, participant's place of birth, profession, religion, race, and social class.
 
 In this page you will see:
-* [[Social Demographic Data Tab|Social-Demographic#social-demographic-data-tab]]
-
+* [[Social Demographic Data Tab|Social-Demographic-Data#social-demographic-data-tab]]
+    * [[Basic Information|Social-Demographic-Data#basic-information]]
+    * [[Social Class|Social-Demographic-Data#social-class]]
 ####Social Demographic Data Tab
 
 You can view the [[Participants]] page to understand how to navigate between tabs.
