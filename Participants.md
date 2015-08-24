@@ -21,6 +21,8 @@ After selecting a participant from the search result list, the participant's per
 ![Screenshot of the screen that shows a participant's personal information]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_personal_data.png)
 
+You may delete the participant if you have  the right [[permission | Permissions]]. The *Delete* button will appear in this case (in red, at the bottom of the page), but won't appear if you are at the [[edition mode | Participants#creating-and-editing-a-participant]].
+
 Participant information is divided in the following tabs:
 
 * [[Personal Data]]
