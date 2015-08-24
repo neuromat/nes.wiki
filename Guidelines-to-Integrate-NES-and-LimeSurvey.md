@@ -25,9 +25,9 @@ To assign these three properties to a questionnaire, follow the instructions pre
 #### Group of Hidden Questions Called `NESIdentification`
 
 This group must contain three questions with the same codes and the following defined types: 
-* Identification number from participant of the study → field code: `subjectid`
-* Identification number from responsible → field code: `responsibleid`
-* Fill date → field code: `acquisitiondate`
+* Participant Identification number → field code: `subjectid`
+* Responsible Identification number → field code: `responsibleid`
+* Acquisition date → field code: `acquisitiondate`
 
 You can easily include this group of questions in a questionnaire through the functionality of *Group Import* available in LimeSurvey. To import the `NESIdentification` group to a questionnaire, follow these steps:
 
