@@ -31,7 +31,7 @@ This group must contain three questions with the same codes and the following de
 
 You can easily include this group of questions in a questionnaire through the functionality of *Group Import* available in LimeSurvey. To import the `NESIdentification` group to a questionnaire, follow these steps:
 
-* Download the file `NESIdentification.lsg` available at [[https://github.com/neuromat/nes/|https://github.com/neuromat/nes/]]
+* Download the file [[`NESIdentification.lsg`|https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/NESIdentification.lsg]]
 
 * Open the questionnaire for editing in LimeSurvey (`Survey Properties|Edit text elements`)
 
