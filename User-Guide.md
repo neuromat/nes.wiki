@@ -11,3 +11,10 @@ Questionnaires have to be answered by participants and might or not be related t
 Users can be included in groups of users (roles) in order to have specific [[permissions]] and access restricted functionalities of the system. 
 
 The interfaces of this version of NES are only in Portuguese, so the screenshots in this documentation are presented in this language. Future versions of NES will have multi-language support and all images of the documentation will be in English.
+
+On the top of most of the pages of NES, you can see a breadcrumb, which allows you to keep track of your location within the system:
+
+![Screenshot showing an example of breadcrumb]
+(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_breadcrumb_diag_exam.png)
+
+Each link is a shortcut that allows you to go back to the specific screen. For example, if you want to go back to the Participants screen, you do not need to click *Back* button many times, but go directly to there through the Participants link.
