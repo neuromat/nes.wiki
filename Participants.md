@@ -24,7 +24,7 @@ After selecting a participant from the search result list, the participant's per
 Participant information is divided in the following tabs:
 
 * [[Personal Data]]
-* [[Social Demographic]]
+* [[Social Demographic Data]]
 * [[Social History]]
 * [[Medical Evaluation]]
 * [[Questionnaires|Participant Questionnaires]]
