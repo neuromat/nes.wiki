@@ -32,10 +32,10 @@ You can click each exam link in order to see exam details, that contains the fol
 * Doctor's name; and
 * Attachments - files with information about the exam (results).
 
-![Medical Evaluation breadcrumb diag exam]
+![Screenshot showing information about an exam]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_view_exam.png)
 
-Click the ![download_icon](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/download_icon.png) icon to download the attached file.
+Click the ![download](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/download_icon.png) icon to download the attached file.
 
 #### Creating and Editing Medical Evaluation
 
@@ -50,7 +50,7 @@ You have to have the right [[permissions | Permissions]] to add a new medical ev
 
 When you click *Add new medical evaluation* button, you'll see the following:
 
-![Screenshot showing details about an exam]
+![Screenshot of the screen that allows to include a new diagnosis]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit_diag_exam.png) 
 
 In order to include a diagnosis, you must type at least three characters of the word and will see a list of possible diagnosis, where you can click the correct link.
@@ -62,8 +62,10 @@ The more letters you type, the more specific the suggestion list will be.
 
 After selecting one of the suggestions, the diagnosis is shown.
 
-![Medical Evaluation diag exam edit]
+![Screenshot showing information about a medical evaluation with a diagnosis]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit_choose_diag.png) 
+
+You can include as many diagnoses as necessary.
 
 At this point, the screen provides a chance for:
 
@@ -84,59 +86,53 @@ If you choose to delete a diagnosis, a pop-up will be shown asking your confirma
 
 Clicking the Details link, a new pop-up window shows up, allowing you to include information in the optional Observation and Date text fields.
 
-![Medical Evaluation diag details]
+![Screenshot of the pop-up window that allows to include details about a diagnosis]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit_diag_details.png) 
 
 After saving, the provided information is shown in the left side of the diagnosis section.
 
-![Medical Evaluation diag details]
+![Screenshot showing information about a medical evaluation with a diagnosis with details]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_show_diag_details.png) 
-
-You can include as many diagnosis details as necessary.
 
 #### Including a New Exam
 
-Click *Add new Exam* to include the exam information about the selected diagnosis, and enter the following information: 
+Click the *Add new Exam* button to include exam information related to the selected diagnosis, and enter the following information: 
 
 * Date (obligatory);
-* Held in (Place where exam was held in);
+* Place where exam was made;
 * Description (obligatory);
-* CRM (doctor id);
+* Doctor id;
 * Doctor's name; and
 * Attachments - files with information about the exam (results) (obligatory).
 
-![Medical Evaluation new exam]
+![Screenshot of the screen that allows inclusion of a new exam]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_new_exam.png) 
 
+Click *Choose File* to choose the file with information about the exam. Click the *Open* button to select the file.
 
-Click *Choose File* to choose the file with information about the exam. Click *Open* button to select the file.
-
-![Medical Evaluation exam file]
+![Screenshot of the pop-up that allow to choose the exam file]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_exam_file.png) 
 
 You will see the name of file close to the button. 
-![Medical Evaluation exam file included]
+![Screenshot of the screen that allows inclusion of a new exam after selection of a file]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_exam_file_included.png) 
 
+Click the *Upload* button to include the file as an attachment. A message to confirm file attachment is presented (in green, on the top right of the screen) and file will be inserted into the attachment area. You can include as many files as necessary.
 
-Click *Upload* to include file as an attachment. A message to confirm file attachment is presented (in green, on the top right of the screen) and file will be inserted into the attachment area. You can include as many files as necessary.
+![Screenshot showing the success message after inclusion of a new exam file]
+(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_exam_file_attached.png) 
 
-![Medical Evaluation exam file attach](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_exam_file_attached.png) 
-
-Now you can either download the file (by clicking ![download_icon](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/download_icon.png) icon)  or delete it (by clicking :x: icon).
+Now you can either download the file (by clicking the ![download](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/download_icon.png) icon)  or delete it (by clicking the :x: icon).
 
 You can save exam information by clicking *Save* button.
 
-If you click *Go back* button, you will see the attached exam:
+If you click *Back* button, you will see the attached exam.
 
-![Medical Evaluation show exam]
+![Screenshot showing information about a medical evaluation with a diagnosis with details and a exam]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_show_exam.png)
 
 You can include more exams if necessary.
 
-
 ***
-
-It is important to note that, once you click *Finalize evaluation*, you won't to be able to edit information again. So, pay attention to this, and only click that button when you really sure about the diagnosis and exams you entered.
-
+It is important to note that, once you click *Finalize evaluation*, you will not to be able to edit information again. So, pay attention to this, and only click that button when you really sure about the diagnosis and exams you entered.
 ***
