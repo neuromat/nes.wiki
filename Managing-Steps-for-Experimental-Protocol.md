@@ -36,7 +36,7 @@ An _pause_ contains:
 #### Questionnaire
 An _questionnaire_ contains:
 * An identification (obligatory);
-* A description; and
+* A description;
 * A duration; and
 * The name of a questionnaire in LimeSurvey (obligatory).
 
