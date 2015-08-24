@@ -18,8 +18,8 @@ You may also delete the participant if you have  the right [[permission | Permis
 
 Personal data tab is divided into the following sections:
 
-* [[Basic Information|Social-Demographic#basic-information]]
-* [[Social Class|Social-Demographic#social-class]]
+* [[Basic Information|Social-Demographic-Data#basic-information]]
+* [[Social Class|Social-Demographic-Data#social-class]]
 
 ####Basic Information
 
