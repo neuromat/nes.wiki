@@ -51,11 +51,16 @@ You can easily include this group of questions in a questionnaire through the fu
 
 ![LimeSurvey Token management](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/limesurvey_token_management.png)
 
-* Entrar no menu “Token management” e depois clicar no botão **“Inicializar códigos de acesso”**
+* Enter the “Token management” menu and then click the `Initialise tokens` button
 
-TODO+++++++++++++++++++Confirmar caminho acima
-![LimeSurvey Create tokens](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/limesurvey_create_tokens.png)
+![LimeSurvey Initialise tokens](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/limesurvey_initialise_tokens.png)
 
+* On the next screen, click the `Continue` button
+
+![LimeSurvey continue](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/limesurvey_continue.png)
+
+
+***
 
 
 :eyeglasses: For a questionnaire that has not been activated, the use of access codes to control the fill permissions can be enabled at the time of questionnaire activation:
