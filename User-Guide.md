@@ -12,7 +12,7 @@ Users can be included in groups of users (roles) in order to have specific [[per
 
 The interfaces of this version of NES are only in Portuguese, so the screenshots in this documentation are presented in this language. Future versions of NES will have multi-language support and all images of the documentation will be in English.
 
-On the top of most of the pages of NES, you can see a breadcrumb, which allows you to keep track of your location within the system:
+On the top of most of the pages of NES, you can see a [breadcrumb](https://en.wikipedia.org/wiki/Breadcrumb_(navigation)).
 
 ![Screenshot showing an example of breadcrumb]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_breadcrumb_diag_exam.png)
