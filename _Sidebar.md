@@ -9,7 +9,7 @@
 1. [[User Guide]] 
     1. [[Participants]]
         1. [[Personal Data]]
-        1. [[Social Demographic]]
+        1. [[Social Demographic Data]]
         1. [[Social History]]
         1. [[Medical Evaluation]]
         1. [[Questionnaires|Participant Questionnaires]]
