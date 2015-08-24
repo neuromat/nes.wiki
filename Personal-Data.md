@@ -64,10 +64,10 @@ The zip code field has a mask that forces the field to accept only numbers with 
 #### Telephones
 
 The telephones section contains: 
-* Number
-* Type
-* Observation 
-* Delete - it is possible to delete specific telephones
+* Number;
+* Type;
+* Observation; and
+* Delete - it is possible to delete specific telephones.
 
 ![Screenshot of part of the screen that shows the participant's phone numbers]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_phone.png)
