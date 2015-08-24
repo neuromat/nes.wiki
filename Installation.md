@@ -9,7 +9,7 @@
 * Django 1.6.6
 * Psycopg – integração de Django com o PostgreSQL
 * Git
-* Additional modules - requirements.txt file from the NES project
+* Additional python packages - requirements.txt file from the NES project
 
 
 #### Django 1.6.5 installation
@@ -49,7 +49,7 @@ Now, install the Apache 2 using:
 
 The PostgreSQL can be installed by downloading the last version from [PostgreSQL web site](http://www.postgresql.org/) or via apt-get as follows:
 
-￼    wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | \ ￼sudo apt-key add -
+    wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | \ ￼sudo apt-key add -
     sudo apt-get update
     sudo add-apt-repository ppa:pitti/postgresql
     apt-get install postgresql-9.3
@@ -61,6 +61,94 @@ The PostgreSQL can be installed by downloading the last version from [PostgreSQL
     sudo apt-get install python-psycopg2
 
 
+#### NES source-code and additional modules
+
+Firstly, access the directory configured in the Apache as DocumentRoot (default is /var/www).
+
+Now, clone the NES project and checkout the current version:
+
+    git clone -b DEV-0.2.1 https://github.com/neuromat/nes.git
+
+After download the source-code, install the additional python packages using the requirements file:
+
+    cd nes/patientregistrationsystem/qdc/
+    pip install -r requirements.txt
 
 
+#### Configuration of the MOD_WSGI as a default virtual host
 
+Open the configuration file as follows:
+
+    nano /etc/apache2/sites-enabled/000-default
+
+And insert the configuration in the file similar to the following content, remembering that the paths provided should be changed according to the configuration used in the installation.
+
+    <VirtualHost *:80>
+           ServerName servername.test
+           ServerAdmin webmaster@servername.test
+           DocumentRoot /var/www/neuromat/patientregistrationsystem/qdc
+           WSGIDaemonProcess qdc python-path=/var/www/neuromat/patientregistrationsystem/qdc:/var/www/neuromat/env/lib/python2.7/site-packages
+           WSGIProcessGroup qdc
+           WSGIScriptAlias / /var/www/neuromat/patientregistrationsystem/qdc/qdc/wsgi.py
+           <Directory "/var/www/neuromat/patientregistrationsystem/qdc/quiz/static">
+                  Order allow,deny
+                  Allow from all
+           </Directory>
+           Alias /static/admin "/var/www/neuromat/patientregistrationsystem/qdc/quiz/admin"
+           <Directory "/usr/lib/python2.7/dist-packages/django/contrib/admin/static/admin">
+                   Order allow,deny
+                   Options Indexes
+                   Allow from all
+                   IndexOptions FancyIndexing
+           </Directory>
+           <Directory "/var/www/neuromat/patientregistrationsystem/qdc">
+                   Order allow,deny
+                   Options Indexes
+                   Allow from all
+                   IndexOptions FancyIndexing
+           </Directory>
+           <Directory "/var/www/neuromat/patientregistrationsystem/qdc/media">
+               Order allow,deny
+               Options Indexes
+               Allow from all
+               IndexOptions FancyIndexing
+           </Directory>
+           Alias /static/admin /var/www/neuromat/patientregistrationsystem/qdc/quiz/admin
+           Alias /static/ /var/www/neuromat/patientregistrationsystem/qdc/quiz/static/
+           ErrorLog /var/www/neuromat/logs/error.log
+           CustomLog /var/www/neuromat/logs/access.log combined
+    </VirtualHost>
+
+
+#### Finishing NES installation
+
+Access the project directory (/var/www/<<projeto>>) and run the following command to collect the static files
+
+    python manage.py collectstatic
+
+For the changes take effects, restart the Apache running the command:
+
+    service apache2 restart
+
+
+#### References:
+
+Apache2 and mod_wsgi:
+
+    https://www.digitalocean.com/community/tutorials/how-to-run-django-with- mod_wsgi-and-apache-with-a-virtualenv-python-environment-on-a-debian-vps
+
+Virtual Hosts configuration in the Apache:
+
+    http://httpd.apache.org/docs/trunk/pt- br/vhosts/examples.html
+
+Git:
+
+    https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-
+
+Python-PIP:
+
+    https://pip.pypa.io/en/latest/installing.html#using-the-installer
+
+Django installer:
+
+    https://www.djangoproject.com/download/#.html
