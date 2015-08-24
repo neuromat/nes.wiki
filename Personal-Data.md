@@ -2,6 +2,9 @@ Personal data is the tab where you can view or update participant's basic inform
 
 In this page you will see:
 * [[Personal Data Tab | Personal-Data#personal-data-tab]]
+    * [[Basic Information | Personal-Data#basic-information]]
+    * [[Address | Personal-Data#address]]
+    * [[Telephones | Personal-Data#telephones]]
 * [[Participant Homonym | Personal-Data#participant-homonym]]
 
 #### Personal Data Tab
