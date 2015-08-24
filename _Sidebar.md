@@ -1,8 +1,8 @@
 [[Home]]
 
 1. [[Installation]]
-    1. [[Script for creating initial data]]
-    1. [[Administration interface]]
+    1. [[Script for Creating Initial Data]]
+    1. [[Administration Interface]]
 1. [[LimeSurvey]]
     1. [[Guidelines to Integrate NES and LimeSurvey]]
     1. [[Naming Conventions for Question Codes]]
