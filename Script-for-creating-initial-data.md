@@ -1,9 +1,9 @@
 After installing NES, all you have in the database is a single user. However, there are some data that all NES databases should have, such as certain group of users, options related to fields that describe a participant, and stimulus types. To facilitate the process of writing these data into the database, the development team has created a script. Current version of NES offers only a script that creates these data in Portuguese. An English version of the script will be available in the next version of NES. This page is divided into 2 sections:
 
-* [[Initial data created by the script | Script-for-creating-initial-data#initial-data-created-by-the-script]]
-* [[Running the script | Script-for-creating-initial-data#running-the-script]]
+* [[Initial Data Created by the Script | Script-for-creating-initial-data#initial-data-created-by-the-script]]
+* [[Running the Script | Script-for-creating-initial-data#running-the-script]]
 
-#### Initial data created by the script
+#### Initial Data Created by the Script
 The first data created by the script are the groups of users, each having specific [[permissions]]. 
 Six groups are created (translations of the names are shown between parenthesis):
 
@@ -125,7 +125,7 @@ Finally, the script create **stimulus types**:
 * Somatosensorial (Somatosensory)
 * Visual (Visual)
 
-#### Running the script
+#### Running the Script
 To run the script, you have to run the following commands.
 
 Enter the folder where the script is located:
