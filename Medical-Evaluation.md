@@ -68,26 +68,26 @@ After selecting one of the suggestions, the diagnosis is shown.
 At this point, the screen provides a chance for:
 
 * [[Including a New Diagnosis | Medical-Evaluation#including-a-new-diagnosis]], as informed above;
-* [[Deleting the selected diagnosis | Medical-Evaluation#deleting-the-selected-diagnosis]], by clicking  :x: icon;
-* [[Including Diagnosis Details | Medical-Evaluation#including-diagnosis-details]], by clicking *Details* link; and
-* [[Including a New Exam | Medical-Evaluation#including-a-new exam]], by clicking *Insert exam* button.
+* [[Deleting the selected diagnosis | Medical-Evaluation#deleting-the-selected-diagnosis]], by clicking the :x: icon;
+* [[Including Diagnosis Details | Medical-Evaluation#including-diagnosis-details]], by clicking the *Details* link; and
+* [[Including a New Exam | Medical-Evaluation#including-a-new exam]], by clicking the *Insert exam* button.
 
 #### Deleting the Selected Diagnosis
 
-If you choose deleting the diagnosis, the selected diagnosis disappears from the screen and you'll have the chance of choosing another diagnosis.
+If you choose to delete a diagnosis, a pop-up will be shown asking your confirmation.
 
-![Medical Evaluation diag exam edit]
+![Screenshot of the pop-up that asks confirmation to exclude a diagnosis]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit_del_diag.png) 
 
 
 #### Including Diagnosis Details
 
-Clicking the Details link, a new widow shows up: 
+Clicking the Details link, a new pop-up window shows up, allowing you to include information in the optional Observation and Date text fields.
 
 ![Medical Evaluation diag details]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit_diag_details.png) 
 
-Fields Observation and Date are optional. After including new information, you can click either *Save* button, if you want to keep the information, or *Cancel* button to discard information.
+After saving, the provided information is shown in the left side of the diagnosis section.
 
 ![Medical Evaluation diag details]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_show_diag_details.png) 
