@@ -56,6 +56,8 @@ The address section contains (all information is optional):
 
 ![Participant Address](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_address.png)
 
+The zip code field has a mask that forces the field to accept only numbers with 8 digits. This is the format used in Brazil. Zip code of future versions will have this mask only if you choose Brazil as the country. If you type a valid Brazilian zip code, the Address, District, and City fields are automatically filled. The State field is automatically filled only if you have previously set Brazil as the country.
+
 #### Telephones
 
 The telephones section contains: 
