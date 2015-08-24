@@ -22,13 +22,13 @@ Personal data tab is divided into the following sections:
 #### Basic Information
 
 In this section, you can view or edit some social demographic data or the participant:
-* Natural of
-* Citizenship
-* Profession
-* Occupation
-* Indication if the participant receives a benefit from government
-* Payment method
-* Religion
+* Natural of;
+* Citizenship;
+* Profession;
+* Occupation;
+* Indication if the participant receives a benefit from government;
+* Payment method;
+* Religion; and
 * Flesh tone
 
 ![Screenshot of part of the screen showing, among other things, participant's place of birth, profession, religion, and race]
@@ -37,9 +37,11 @@ In this section, you can view or edit some social demographic data or the partic
 #### Social Class 
 
 The address section contains (all information is optional):
-* Schooling
+* Schooling;
+* Amount of comfort itens; and
+* Social class
 
-Besides that, this section calculates the social class of the participant according to the _Critério Brasil 2013_ classification. For that, you have to inform the amount comfort items that the participant's family has, like TV, DVD, Radio, number of bathrooms in the house, automobile, number of housekeeping employees, wash machine, refrigerator, and freezer. You can click the quantities for each item. The resulting social class is shown in the *calculated social class* field.
+This section calculates the social class of the participant according to the _Critério Brasil 2013_ classification. For that, you have to inform the amount comfort items that the participant's family has, like TV, DVD, Radio, number of bathrooms in the house, automobile, number of housekeeping employees, wash machine, refrigerator, and freezer. You can click the quantities for each item. The resulting social class is shown in the *calculated social class* field.
 
-![Screenshot of part of the screen that shows the calculated social class and the amount of comfort itens used in the calculus]
+![Screenshot of part of the screen that shows the schooling, the calculated social class and the amount of comfort itens used in the calculus]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_socialdemographic_social_class.png)
