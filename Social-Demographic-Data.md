@@ -41,7 +41,7 @@ The address section contains (all information is optional):
 * Amount of comfort itens; and
 * Social class
 
-This section calculates the social class of the participant according to the _Critério Brasil 2013_ classification. For that, you have to inform the amount comfort items that the participant's family has, like TV, DVD, Radio, number of bathrooms in the house, automobile, number of housekeeping employees, wash machine, refrigerator, and freezer. You can click the quantities for each item. The resulting social class is shown in the *calculated social class* field.
+This section calculates the social class of the participant according to the _Critério Brasil 2013_ classification. For that, you have to inform the amount comfort items that the participant's family has, like TV, DVD, Radio, number of bathrooms in the house, automobile, number of housekeeping employees, wash machine, refrigerator, and freezer. You can click the quantities for each item. The resulting social class is shown in the *Calculated social class* field.
 
 ![Screenshot of part of the screen that shows the schooling, the calculated social class and the amount of comfort itens used in the calculus]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_socialdemographic_social_class.png)
