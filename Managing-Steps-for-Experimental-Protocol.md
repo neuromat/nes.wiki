@@ -8,11 +8,11 @@ An experimental protocol is composed of steps. This page is about different type
 * [[Task for the Experimenter or Task for the Subject| Managing-Steps-for-Experimental-Protocol#task-for-the-experimenter-or-task-for-the-subject]]
 
 #### List of Steps
-All the steps already created for specifying the protocols of the experiments are listed when you click the _Manage_ button while visualizing an experiment. Steps that are still not in use anywhere in the experiment are also listed.
+All the steps already created for specifying the protocols of the experiments are listed when you click the _Manage_ button while visualizing an [[experiment | Experiments]]. Steps that are still not in use anywhere in the experiment are also listed.
 
 ![Screenshot of the screen for listing the steps available for use in the protocols of an experiment](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/list_of_steps.png)
 
-From this screen, you can create new steps by clicking the _Insert New Step_ button and choosing one of the available types. All types have at least an identification, and may have a description and a duration, which is composed of a value and an unit. Possible units are: millisecond, second, minute, hour, day, week, month and year. From this screen you can also see / edit information of a specific step by clicking the link that shows its identification. While viewing / editing a step, you can delete it by clicking the _Exclude_ button. However, this button is visible only for the users that have [[permission | permissions]] to update the experiment. If you remove a step, you are also removing all the uses of this step.
+From this screen, you can create new steps by clicking the _Insert New Step_ button and choosing one of the available types. All types have at least an identification, and may have a description and a duration, which is composed of a value and an unit. Possible units are: millisecond, second, minute, hour, day, week, month and year. From this screen you can also see / edit information of a specific step by clicking the link that shows its identification. While viewing / editing a step, you can delete it by clicking the *Delete* button. However, this button is visible only for the users that have [[permission | permissions]] to update the experiment. If you remove a step, you are also removing all the uses of this step.
 
 See the following sections for specificities of each type of step.
 
@@ -26,7 +26,7 @@ An _instruction_ contains:
 ![Screenshot of the screen for creating a new instruction or updating an existing instruction](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_instruction.png)
 
 #### Pause
-An _pause_ contains:
+A _pause_ contains:
 * An identification (obligatory);
 * A description; and
 * A duration (obligatory).
@@ -34,7 +34,7 @@ An _pause_ contains:
 ![Screenshot of the screen for creating a new pause or updating an existing pause](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/create_pause.png)
 
 #### Questionnaire
-An _questionnaire_ contains:
+A _questionnaire_ contains:
 * An identification (obligatory);
 * A description;
 * A duration; and
@@ -52,7 +52,7 @@ A _stimulus_ contains:
 * A duration; and
 * A type (obligatory).
 
-The type of a stimulus may be one of the types registered in the database of NES. The [[script for creating initial data]] includes the following types: Auditory, Gustative, Interoceptive, Olfactory, Somatosensory, Visual.
+The type of stimulus may be one of the types registered in the NES database. The [[script for creating initial data]] includes the following types: Auditory, Gustative, Interoceptive, Olfactory, Somatosensory, Visual.
 
 ![Screenshot of the screen for creating a new stimulus or updating an existing stimulus](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_stimulus.png)
 
