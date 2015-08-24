@@ -12,7 +12,7 @@ A group contains:
 * A title (obligatory);
 * A description (obligatory);
 * One or more diagnoses of diseases specified using the International Classification of Diseases (ICD) as inclusion criteria;
-* A list of participants;
+* A list of participants; and
 * An experimental protocol
 
 However, while creating a new group, the screen asks only for the title and description. Those are also the fields that can be updated if you click the _Edit_ button in the visualization screen. Inclusion criteria and experimental protocol can be added while visualizing a group. Only authorized users can update a group, which means the owner of the study of the experiment of this group or users with permission to change studies from others (See [[Permissions]] for more information).
