@@ -9,7 +9,7 @@ An experiment contains:
 * A study (obligatory);
 * A title (obligatory);
 * A description (obligatory);
-* A list of groups of participants;
+* A list of groups of participants; and
 * A list of steps for experimental protocol;
 
 However, while creating a new experiment, the screen asks only for the title and description. Groups and steps for the experimental protocol can be added while visualizing an experiment. The study of the experiment is inferred from the screen where the _Insert new_ button was clicked. You can update the study, title, and description fields by clicking the _Edit_ button in the visualization screen. Only authorized users can update an experiment, which means the owner of the study of this experiment or users with permission to change the study (See [[Permissions]] for more information).
