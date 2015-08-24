@@ -14,8 +14,6 @@ You can view the [[Participants]] page to understand how to navigate between tab
 ![Screenshot showing the participant's personal data]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_personal_data.png)
 
-You may delete the participant if you have  the right [[permission | Permissions]]. The *Delete* button will appear in this case (in red, at the bottom of the page), but won't appear if you are at the [[edition mode | Participants#creating-and-editing-a-participant]].
-
 Personal data tab is divided into 3 sections:
 
 * [[Basic Information | Personal-Data#basic-information]]
