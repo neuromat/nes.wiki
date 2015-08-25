@@ -34,8 +34,8 @@ If at some point you want to continue filling a questionnaire at LimeSurvey, cli
 When finished answering the questionnaire at LimeSurvey, you can go to [[After Leaving LimeSurvey | Managing-a-Questionnaire-Fill#after-leaving-limesurvey]].
 
 #### After Leaving LimeSurvey
+Once you closed the LimeSurvey tab, either because you finished answering the questionnaire or because you want to continue later, the NES tab will show a _Back_ button.
+
 ![Questionnaires Entrance Evaluation questionnaire end](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_entrance_evaluation_questionnaire_end.png)
 
-Once you changed or included a new fill and closed the LimeSurvey tab, you can click *Back* button in order to see the Entrance Evaluation Questionnaires List updated.
-
-![Questionnaires Entrance Evaluation questionnaire edit](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_entrance_evaluation_questionnaire_list_edit.png)
+Click the _Back_ button to see the screen where you came from.
