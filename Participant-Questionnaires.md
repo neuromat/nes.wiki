@@ -7,8 +7,6 @@ In this page you will see:
      * [[Deleting a Questionnaire | Participant-Questionnaires#deleting-a-questionnaire]]
      * [[Answering a Questionnaire | Participant-Questionnaires#answering-a-questionnaire]]
      * [[Including a New Fill | Participant-Questionnaires#including-a-new-fill]]
-     * [[Editing a Questionnaire | Participant-Questionnaires#editing-a-questionnaire]]
-     * [[Finishing a Questionnaire | Participant-Questionnaires#Finishing-a-questionnaire]]
   * [[List of Experiment Questionnaires | Participant-Questionnaires#list-of-experiment-questionnaires]]
      * [[Viewing a Questionnaire of Experiment | Participant-Questionnaires#viewing-a-questionnaire-of-experiment]]
      * [[Deleting a Questionnaire of Experiment | Participant-Questionnaires#deleting-a-questionnaire-of-experiment]]
@@ -75,15 +73,7 @@ A *New fill* button is available for users with the right [[permissions]]. You c
 ![Screenshot of the screen that allows to edit an entrance evaluation fill]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_entrance_evaluation_edit.png)
 
-Please look at the special section on [[Managing a Questionnaire Fill | Managing-a-Questionnaire-Fill#including-a-new-fill]] to see procedures on including a new questionnaire fill.
-
-#### Editing a Questionnaire
-
-Please look at the special section on [[Managing a Questionnaire Fill|Managing-a-Questionnaire-Fill#editing-a-questionnaire]] to see procedures on editing a questionnaire fill.
-
-#### Finishing a Questionnaire
-
-Please look at the special section on [[Managing a Questionnaire Fill|Managing-a-Questionnaire-Fill#Finishing-a-questionnaire]] to see procedures on finishing a questionnaire fill.
+Please look at [[Managing a Questionnaire Fill]] to see procedures on starting and continuing a questionnaire fill or what to do after closing the LimeSurvey tab.
 
 ***
 
