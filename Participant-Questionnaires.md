@@ -17,39 +17,35 @@ In this page you will see:
 
 You can view the [[Participants]] page to understand how to navigate between tabs.
 
-It is possible to view, update, and create new information.
-
-You may also delete the participant if you have  the right [[permission | Permissions]]. The *Delete* button will appear in this case (in red, at the bottom of the page), but won't appear if you are at the [[edition mode | Participants#creating-and-editing-a-participant]].
-
-![Questionnaires list](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_data.png)
+![Screenshot of the screen that shows the questionnaire fills of a participant]
+(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_data.png)
 
 Participant Questionnaires tab is divided into 2 sections:
 
 * [[List of Entrance Evaluations | Participant-Questionnaires#list-of-entrance-evaluations]]
 * [[List of Experiment Questionnaires | Participant-Questionnaires#list-of-experiment-questionnaires]]
 
-These are questionnaires types discussed in the [[Questionnaires]] page.
+These questionnaires types are discussed in the [[Questionnaires]] page.
 
 #### List of Entrance Evaluations
 
-This section shows a list of all entrance evaluations that must be answered by the participant. 
+This section shows a list of all entrance evaluations, indicating the ones that the participant has already answered and the ones that the participant still must answer. 
 
-![List of Entrance Evaluations]
+![Screenshot showing the list of entrance evaluations]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_entrance_evaluation.png)
 
 In this list you see 3 different fields per line:
 * Questionnaire - the name of the questionnaire;
-* Fills - date that a questionnaire started to be filled;
-* Message - this is an indicator that informs if the participant filled the questionnaire. If the message is yellow, questionnaire is incomplete and must be filled, but if it is green, the questionnaire is completely filled. 
+* Fills - the date that the participant filled the questionnaire (default value is the date you started giving the answers);
+* Message - this is an indicator that informs if the participant filled the questionnaire. The message is yellow if the questionnaire is incomplete and must be filled, and it is green if the participant completely filled the questionnaire at least once. 
 
-As an example, in the picture above, you see 2 questionnaires: 
-
-* the first has 3 fills, 2 of them completely filled and the third is incomplete
+As an example, in the image above, you see 2 questionnaires: 
+* the first questionnaire has 3 fills, the first two fills are completed and the third is incomplete
 * the second questionnaire has not been filled before, so there is no information of fills, but the message that informs a lack of fill (in yellow).  
 
 #### Viewing a Questionnaire
 
-If the questionnaire is completely filled (green message), a link on the Fills field is enabled and you can view the result of your answers to this questionnaire. You can also delete the questionnaire (*Delete* red button).
+If the questionnaire is completely filled (green message), the _Fills_ field becomes a link that takes you to the screen that shows the answers given by the participant. You can also delete the questionnaire (*Delete* red button).
 
 ![Entrance Evaluation view](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_entrance_evaluation_view.png)
 
