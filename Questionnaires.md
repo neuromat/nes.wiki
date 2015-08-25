@@ -1,85 +1,82 @@
-<inform what Questionnaire is>
-Questionnaire is an entity that =>>> **insert information here** 
+Questionnaires are a very flexible way to collect data from a participant. In NES, a questionnaire may be part of an experiment or may be completely independent of an experiment. Experiment questionnaires are configured as a step in the experimental protocol of a [[group | Group-of-Participants]. Questionnaires that are independent of an experiment are called Entrance Evaluation and are useful to collect data that are not foreseen in the [participant's section | Participants]. The same questionnaire can have both functions.
 
 In this section, you will find the following information:
-* [[Questionnaires List|Questionnaires#questionnaires-list]]
-* [[Inserting a New Questionnaire|Questionnaires#inserting-a-new-questionnaire]]
-* [[Viewing a Questionnaire|Questionnaires#viewing-a-questionnaire]]
-  * [[Questionnaire Information|Questionnaires#questionnaire-information]]
-  * [[Answered as Entrance Evaluation|Questionnaires#answered-as-entrance-evaluation]]
-  * [[Use in Experiments|Questionnaires#use-in-experiments]] 
-* [[Deleting a Questionnaire|Questionnaires#deleting-a-questionnaire]]
-
-In order to access participants registered at NES, click *Questionnaires* menu item and the *Questionnaire List* will show up. 
-
-![Questionnaire List](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_list.png)
-
-A questionnaire can be of 2 types:
-
-* Entrance Evaluation Questionnaire
-* Questionnaire of Experiment
-
-The same questionnaire can have both functions.
+* [[Questionnaires List | Questionnaires#questionnaires-list]]
+* [[Inserting a New Questionnaire | Questionnaires#inserting-a-new-questionnaire]]
+* [[Viewing a Questionnaire | Questionnaires#viewing-a-questionnaire]]
+    * [[Questionnaire title and type | Questionnaires#questionnaire-title-and-type]]
+    * [[Answered as Entrance Evaluation | Questionnaires#answered-as-entrance-evaluation]]
+    * [[Use in Experiments | Questionnaires#use-in-experiments]] 
+* [[Deleting a Questionnaire | Questionnaires#deleting-a-questionnaire]]
 
 #### Questionnaires List
 
-In this screen, you will be capable of:
+In order to access all questionnaires registered at NES, click *Questionnaires* menu item and the *Questionnaire List* will show up. 
 
-* [[Inserting a New Questionnaire|Questionnaires#inserting-a-new-questionnaire]]
-* [[Viewing a Questionnaire|Questionnaires#viewing-a-questionnaire]]
+![Screenshot showing the list of all questionnaires registered at NES]
+(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_list.png)
+
+This screen allows you to:
+* [[Insert a New Questionnaire|Questionnaires#inserting-a-new-questionnaire]]
+* [[View a Questionnaire|Questionnaires#viewing-a-questionnaire]]
 
 #### Inserting a New Questionnaire
 
-Click *Insert new questionnaire* button and a new screen show up to include a new questionnaire:
+Click the *Insert new questionnaire* button to include a new questionnaire.
 
-![Questionnaire new](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_insert.png)
+![Screenshot of the screen that allows you to register a new questionnaire ate NES]
+(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_insert.png)
 
-From Questionnaire list, you select the questionnaire you want to. It is important to notice that these questionnaires were previously created in LimeSurvey (see [[LimeSurvey]] to learn how to create a new questionnaire).
+From the questionnaire list, you select the questionnaire you want to register. Questionnaires in this list were previously created in LimeSurvey (see [[LimeSurvey]] to learn how to create a new questionnaire).
 
-If this questionnaire is going to be an Entrance Evaluation Questionnaire, you have to check :ballot_box_with_check: the *Entrance Evaluation* button.
+If this questionnaire is an Entrance Evaluation, you have to click the *Entrance Evaluation* checkbox (:ballot_box_with_check:).
 
-Click either *Save* button to include the questionnaire or *Cancel* to go back to previous page without saving.
+Click either *Save* button to include the questionnaire, or *Cancel* to go back to previous page without saving.
 
 #### Viewing a Questionnaire
 
-Click Questionnaire link that you want to see questionnaire contents:
+To see more information about a specific questionnaire, click the questionnaire link.
 
-![Questionnaire view](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_view_experiment.png)
+![Screenshot of the screen that shows information about a questionnaire]
+(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_view_experiment.png)
 
 You are seeing 3 sections:
+* [[Questionnaire title and type | Questionnaires#questionnaire-title-and-type]]
+* [[Answered as Entrance Evaluation | Questionnaires#answered-as-entrance-evaluation]]
+* [[Use in Experiments | Questionnaires#Use in Experiments]] 
 
-* [[Questionnaire Information|Questionnaires#questionnaire-information]]
-* [[Answered as Entrance Evaluation|Questionnaires#answered-as-entrance-evaluation]]
-* [[Use in Experiments|Questionnaires#Use in Experiments]] 
+#### Questionnaire Title and Type
 
-#### Questionnaire Information
+![Screenshot of the part of the screen that shows the title and type of a questionnaire]
+(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_view_information.png)
 
-![Questionnaire view information](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_view_information.png)
+If you click the *Edit* button, you can change the questionnaire type. Mark the checkbox to indicate that this questionnaire should be answered by all participants registered at NES. Unmark the checkbox if this questionnaire can only be answered from inside an experiment. Questionnaires that are entrance evaluations can also be used inside an experiment.
 
-If you click *Edit* button, you can change information, like you did with [[Inserting a New Questionnaire|Questionnaires#inserting-a-new-questionnaire]], but now you you won't create a new one, only change information. 
+![Screenshot of the screen that allows to change the type of a questionnaire]
+(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_edit_information.png)
 
-![Questionnaire view information](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_edit_information.png)
-
-You cannot change the questionnaire chosen, just toggle between entrance evaluation type.
 
 #### Answered as Entrance Evaluation
+This section shows all the participants that have filled the questionnaire as an entrance evaluation. Even if the questionnaire is no longer an entrance evaluation, the fill made while it was an entrance evaluation are also listed here. If it is an entrance evaluation, you will also see all the participants who should answer this questionnaire.
 
-If entrance evaluation is set :ballot_box_with_check: on the [[Questionnaire Information|Questionnaires#questionnaire-information]] section, here you will see all the participants who should answer this questionnaire, as you can see below.
+![Screenshot of part of the screen that shows answers to this questionnaire as an entrance evaluation]
+(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_view_entrance_evaluation.png)
 
-![Questionnaire view entrance evaluation](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_view_entrance_evaluation.png)
-
-Here it is not possible to fill entrance evaluation questionnaires. If you want to fill it, look at the [[Answering a Questionnaire|Participant-Questionnaires#answering-a-questionnaire]] section on Participant Questionnaires page.
+You cannot start or continue a fill here. If you want to fill it, look at the [[Answering a Questionnaire | Participant-Questionnaires#answering-a-questionnaire]] section on Participant Questionnaires page.
 
 #### Use in Experiments
+This section shows in which experimental protocols this questionnaire is used.
 
-![Questionnaire view use in experiments](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_view_use_in_experiments.png)
+![Screenshot of the part of the screen that shows the uses of the questionnaire in experiments]
+(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_view_use_in_experiments.png)
 
-This is only an informative section; you won't be able to edit information or get further information. If you want details about the fields, verify 
+This is only an informative section. To be able to start o continue a fill or to get more information about the fields see [Questionnaires of the Experimental Protocol | Group-of-Participants#questionnaires-of-the-experimental-protocol].
 
 #### Deleting a Questionnaire
 
-If you have the right [[permissions]], you can delete the questionnaire in NES.
+If you have the right [[permissions]], you can stop using this questionnaire in NES by clicking the _Delete_ button.
 
-![Questionnaire delete](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_delete.png)
+![Screenshot of the pop-up asking confirmation to delete a questionnaire]
+(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_delete.png)
 
-Click either *Delete* button to confirm deletion of the questionnaire or *Cancel* button if you don't want to delete it.
+A confirmation pop-up will be shown. Click either the *Delete* button to confirm deletion or *Cancel* button if you do not want to delete the questionnaire.
