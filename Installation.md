@@ -155,6 +155,6 @@ Django installer:
 
 
 ### Next steps 
-    1. [[Script for Creating Initial Data]]
-    1. [[Administration Interface]]
+1. [[Script for Creating Initial Data]]
+1. [[Administration Interface]]
 
