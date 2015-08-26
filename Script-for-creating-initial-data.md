@@ -7,7 +7,7 @@ This page is divided into 2 sections:
 
 #### Initial Data Created by the Script
 The first data created by the script are the groups of users, each having specific [[permissions]]. 
-Six groups are created (translations of the names are shown between parenthesis):
+Six groups are created (translations of the group names are shown in parentheses):
 
 **Administrador** (Administrator):
 * _Add user_
@@ -132,15 +132,15 @@ To run the script, you have to run the following commands.
 
 1. Enter the folder where the script is located:
 
-    cd [folder where NES is installed]/patientregistrationsystem/qdc
+    `cd [folder where NES is installed]/patientregistrationsystem/qdc`
 
 1. Give execution permission to the script:
 
-    chmod +x add_initial_data.py
+    `chmod +x add_initial_data.py`
 
 1. Execute the script:
 
-    ./add_initial_data.py
+    `./add_initial_data.py`
 
 ### Next step
    [[Administration Interface]]
