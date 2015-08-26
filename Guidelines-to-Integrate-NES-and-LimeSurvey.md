@@ -1,8 +1,8 @@
 For a questionnaire created in LimeSurvey can be used on the NES system, it is necessary that this questionnaire has certain properties defined at the time of creation and activation of the questionnaire. These properties are:
 
-* Have persistence answers based on access codes
-* Have a group of hidden questions called `NESIdentification`
-* Use access codes to control the fill permissions
+* Have [[persistence answers based on access codes | Guidelines-to-Integrate-NES-and-LimeSurvey#persistence-answers-based-on-access-codes]]
+* Have a [[group of hidden questions called NESIdentification | Guidelines-to-Integrate-NES-and-LimeSurvey#group-of-hidden-questions-called-nesidentification]]
+* Use [[access codes to control the fill permissions | Guidelines-to-Integrate-NES-and-LimeSurvey#access-codes-to-control-the-fill-permissions]]
 
 To assign these three properties to a questionnaire, follow the instructions presented in the following sections.
 
