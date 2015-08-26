@@ -1,4 +1,6 @@
-After installing NES, all you have in the database is a single user. However, there are some data that all NES databases should have, such as certain group of users, options related to fields that describe a participant, and stimulus types. To facilitate the process of writing these data into the database, the development team has created a script. Current version of NES offers only a script that creates these data in Portuguese. An English version of the script will be available in the next version of NES. This page is divided into 2 sections:
+After installing NES, all you have in the database is a single user. However, there are some data that all NES databases should have, such as certain groups of users, options related to fields that describe  participants, and stimulus types. To facilitate the process of writing these data into the database, the development team has created a script. Current version of NES offers only a script that creates these data in Portuguese. An English version of the script will be available in the next version of NES. 
+
+This page is divided into 2 sections:
 
 * [[Initial Data Created by the Script | Script-for-creating-initial-data#initial-data-created-by-the-script]]
 * [[Running the Script | Script-for-creating-initial-data#running-the-script]]
@@ -32,7 +34,7 @@ Six groups are created (translations of the names are shown between parenthesis)
 
 **Médico** (Doctor):
 * Same permissions from a physiotherapist
-* _Add medical record data_
+* _Add clinical record data_
 
 **Pesquisador júnior** (Junior researcher):
 * Same permissions from a physiotherapist
@@ -55,25 +57,25 @@ Six groups are created (translations of the names are shown between parenthesis)
 * Same permissions from a junior researcher
 * _Change research project belonging to others_
 
-Then, the script creates options related to fields that describe a participant. This is done for 9 set of options (translations of the options are shown between parenthesis):
+Then, the script creates options related to fields that describe a participant. This is done for 9 sets of options (translations of the options are shown between parenthesis):
 
-**Alcohol frequency**:
+**Alcohol consumption frequency**:
 * Todos os dias (Every day)
 * Todos os finais de semana (Every weekend)
 * Esporadicamente (Sporadically)
 
-**Alcohol period**
+**Alcohol consumption period**
 * Mais de 10 anos (More than 10 years)
 * 5-10 anos (5-10 years)
 * 1-5 anos (1-5 years)
 * Menos de 1 ano (Less than 1 year)
 
-**Amount cigarettes**
+**Amount of cigarettes**
 * Mais de 3 maços (More than 3 packs)
 * 1-2 maços (1-2 packs)
 * Menos de 1 maço (Less than 1 pack)
 
-**Flesh tone**
+**Skin color**
 * Amarelo (Yellow)
 * Branco (White)
 * Indígena (Indigenous)
