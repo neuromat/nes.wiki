@@ -95,8 +95,8 @@ Then, the script creates options related to fields that describe a participant. 
 
 **Payment**
 * Particular (Private)
-* Convênio (Insurance)
-* SUS (Public system)
+* Convênio (Health insurance)
+* SUS (Brazilian public health care system)
 
 **Religion**
 * Budismo (Buddhism)
