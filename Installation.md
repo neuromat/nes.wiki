@@ -7,9 +7,9 @@
 * PostgreSQL 9.1.13
 * Python 2.7.6
 * Django 1.6.6
-* Psycopg – integração de Django com o PostgreSQL
+* Psycopg (to integrate Django and PostgreSQL)
 * Git
-* Additional python packages - requirements.txt file from the NES project
+* Additional python packages - listed in "requirements.txt" file from the NES project
 
 
 #### Django 1.6.5 installation
