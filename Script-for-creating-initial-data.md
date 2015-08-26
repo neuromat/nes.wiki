@@ -112,7 +112,7 @@ Then, the script creates options related to fields that describe a participant. 
 * Testemunha de Jeová (Jehovah's Witness)
 * Umbanda (Umbanda)
 
-**Schooling**
+**Education**
 * Superior completo (Graduated)
 * Médio completo (Finished high school)
 * Fundamental completo (Finished secondary school)
@@ -130,14 +130,14 @@ Finally, the script create **stimulus types**:
 #### Running the Script
 To run the script, you have to run the following commands.
 
-Enter the folder where the script is located:
+1. Enter the folder where the script is located:
 
     cd [folder where NES is installed]/patientregistrationsystem/qdc
 
-Give execution permission to the script
+1. Give execution permission to the script:
 
     chmod +x add_initial_data.py
 
-Execute the script:
+1. Execute the script:
 
     ./add_initial_data.py
