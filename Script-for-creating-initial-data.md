@@ -22,7 +22,7 @@ Six groups are created (translations of the names are shown between parenthesis)
 
 **Fisioterapeuta** (Physiotherapist):
 * Same permissions from an attendant
-* _View medical record data_
+* _View clinical record data_
 * _View lists of questionnaires_
 * _Add questionnaires_
 * _Change questionnaires_
@@ -141,3 +141,6 @@ To run the script, you have to run the following commands.
 1. Execute the script:
 
     ./add_initial_data.py
+
+### Next step
+   [[Administration Interface]]
