@@ -1,12 +1,12 @@
-For a questionnaire created in LimeSurvey can be used on the NES system, it is necessary that this questionnaire has certain properties defined at the time of creation and activation of the questionnaire. These properties are:
+A questionnaire created in LimeSurvey can only be used on the NES system if it has certain properties, defined at the creation and activation time of the questionnaire. These properties are:
 
-* Have [[persistence answers based on access codes | Guidelines-to-Integrate-NES-and-LimeSurvey#persistence-answers-based-on-access-codes]]
-* Have a [[group of hidden questions called NESIdentification | Guidelines-to-Integrate-NES-and-LimeSurvey#group-of-hidden-questions-called-nesidentification]]
-* Use [[access codes to control the fill permissions | Guidelines-to-Integrate-NES-and-LimeSurvey#access-codes-to-control-the-fill-permissions]]
+* The questionnaire must have [[token-based response persitence | Guidelines-to-Integrate-NES-and-LimeSurvey#persistence-answers-based-on-access-codes]]
+* The questionnaire must have a [[group of hidden questions called NESIdentification | Guidelines-to-Integrate-NES-and-LimeSurvey#group-of-hidden-questions-called-nesidentification]]
+* The questionnaire uses [[token-based access control | Guidelines-to-Integrate-NES-and-LimeSurvey#access-codes-to-control-the-fill-permissions]]
 
 To assign these three properties to a questionnaire, follow the instructions presented in the following sections.
 
-#### Persistence Answers based on Access Codes
+#### Token-based response persistence
 
 ![LimeSurvey Edit text elements](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/limesurvey_edit.png)
 
@@ -44,7 +44,7 @@ You can easily include this group of questions in a questionnaire through the fu
 * At the `Select question group file (*.lsg):` field, select `NESIdentification.lsg` file downloaded before
 * Click the `Import question group` button at the bottom of the page
 
-#### Access Codes to Control the Fill Permissions
+#### Token-based access control
 
 :eyeglasses: For a questionnaire that has been activated:
 * Open the questionnaire for editing in LimeSurvey (`Survey Properties|Edit text elements`)
@@ -63,7 +63,7 @@ You can easily include this group of questions in a questionnaire through the fu
 ***
 
 
-:eyeglasses: For a questionnaire that has not been activated, the use of access codes to control the fill permissions can be enabled at the time of questionnaire activation:
+:eyeglasses: For a questionnaire that has not been activated yet, the use of tokens to control the access to the questionnaire can be enabled when the questionnaire is activated:
 
 ![LimeSurvey Activate Survey](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/limesurvey_activate_survey.png)
 
