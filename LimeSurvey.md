@@ -6,6 +6,6 @@ The LimeSurvey application can be downloaded from www.limesurvey.org. A [compreh
 
 2. [Section Creating surveys - Introduction](https://manual.limesurvey.org/Creating_surveys_-_Introduction) gives the main concepts and some instructions about how to create surveys using LimeSurvey.
 
-We have produced a video tutorial explaining [[how to create a LimeSurvey questionnaire | https://vimeo.com/137290143]] (in Portuguese only).
+We have produced a video tutorial explaining [[how to create a LimeSurvey questionnaire | https://vimeo.com/137290143]] (Portuguese only).
 
 In order to integrate NES and LimeSurvey, it is necessary to follow some guidelines that are presented in [[Guidelines to Integrate NES and LimeSurvey]] page.
