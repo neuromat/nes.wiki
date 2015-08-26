@@ -9,7 +9,7 @@
 * Django 1.6.6
 * Psycopg (to integrate Django and PostgreSQL)
 * Git
-* Additional python packages - listed in "requirements.txt" file from the NES project
+* Additional python packages - listed in 'requirements.txt' file available at NES source-code
 
 
 #### Django 1.6.5 installation
@@ -28,9 +28,9 @@ Now, Django can be installed:
 Before installing Apache, update the operational system (make sure you are using a 'super' user or using sudo):
 
     apt-get update
-    ￼apt-get upgrade
+    apt-get upgrade
 
-Now, install the Apache 2 using:
+Now, install Apache 2 using:
 
     apt-get install apache2
 
@@ -122,18 +122,18 @@ After, insert the following content remembering that the paths provided should b
 
 #### Finishing NES installation
 
-Access the project directory (/var/www/<<projeto>>) and run the following command to collect the static files
+Access the project directory (/var/www/<<projeto>>) and run the following command to collect the static files:
 
     python manage.py collectstatic
 
-For the changes take effects, restart the Apache running the command:
+For the changes take effects, restart Apache running the command:
 
     service apache2 restart
 
 
 #### References:
 
-Apache2 and mod_wsgi:
+Apache2 and MOD_WSGI:
 
     https://www.digitalocean.com/community/tutorials/how-to-run-django-with- mod_wsgi-and-apache-with-a-virtualenv-python-environment-on-a-debian-vps
 
