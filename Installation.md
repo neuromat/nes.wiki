@@ -152,3 +152,9 @@ Python-PIP:
 Django installer:
 
     https://www.djangoproject.com/download/#.html
+
+
+### Next steps 
+    1. [[Script for Creating Initial Data]]
+    1. [[Administration Interface]]
+
