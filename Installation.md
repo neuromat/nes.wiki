@@ -131,7 +131,7 @@ For the changes take effects, restart Apache running the command:
     service apache2 restart
 
 
-#### References:
+#### References
 
 Apache2 and MOD_WSGI:
 
