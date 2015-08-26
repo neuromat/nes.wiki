@@ -1,8 +1,8 @@
-A questionnaire created in LimeSurvey can only be used on the NES system if it has certain properties, defined at the creation and activation time of the questionnaire. These properties are:
+A questionnaire created in LimeSurvey can only be used on the NES system if it has certain properties, defined at the creation and activation times of the questionnaire. These properties are:
 
 * The questionnaire must have [[token-based response persitence | Guidelines-to-Integrate-NES-and-LimeSurvey#persistence-answers-based-on-access-codes]]
 * The questionnaire must have a [[group of hidden questions called NESIdentification | Guidelines-to-Integrate-NES-and-LimeSurvey#group-of-hidden-questions-called-nesidentification]]
-* The questionnaire uses [[token-based access control | Guidelines-to-Integrate-NES-and-LimeSurvey#access-codes-to-control-the-fill-permissions]]
+* The questionnaire must use [[token-based access control | Guidelines-to-Integrate-NES-and-LimeSurvey#access-codes-to-control-the-fill-permissions]]
 
 To assign these three properties to a questionnaire, follow the instructions presented in the following sections.
 
@@ -24,10 +24,10 @@ To assign these three properties to a questionnaire, follow the instructions pre
 
 #### Group of Hidden Questions Called `NESIdentification`
 
-This group must contain three questions with the same codes and the following defined types: 
-* Participant Identification number → field code: `subjectid`
-* Responsible Identification number → field code: `responsibleid`
-* Acquisition date → field code: `acquisitiondate`
+This group must contain three questions with the codes and types defined in the following: 
+* Participant Identification number → question code: `subjectid`; question type: `numerical input`
+* Responsible Identification number → question code: `responsibleid`; question type: `numerical input`
+* Acquisition date → question code: `acquisitiondate`; question type: `date/time`
 
 You can easily include this group of questions in a questionnaire through the functionality of *Group Import* available in LimeSurvey. To import the `NESIdentification` group to a questionnaire, follow these steps:
 
