@@ -124,7 +124,7 @@ After, insert the following content remembering that the paths provided should b
 
 Now, it is necessary to configure local settings, e.g. database configuration. For this, NES will looking for a file named `settings_local.py` in the `qdc\qdc\` folder (same directory that is located `settings.py`).
 
-[Here](www.google.com) you can find a template file (remembering to rename it to `settings_local.py`), where you can configure these constants:
+[Here](https://raw.githubusercontent.com/neuromat/nes/DEV-0.3.0/resources/settings/settings_local_template.py) you can find a template file (remembering to rename it to `settings_local.py`), where you can configure these constants:
 
 * `DATABASES` settings: 
 
