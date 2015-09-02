@@ -126,7 +126,35 @@ Now, it is necessary to configure local settings, e.g. database configuration. F
 
 [Here](www.google.com) you can find a template file (remembering to rename it to `settings_local.py`), where you can configure these constants:
 
+{|
+! Item
+! Amount
+! Cost
+|-
+|Orange
+|10
+|7.00
+|-
+|Bread
+|4
+|3.00
+|-
+|Butter
+|1
+|5.00
+|-
+!Total
+|
+|15.00
+|}
 
+{|
+|  Orange    ||   Apple   ||   more
+|-
+|   Bread    ||   Pie     ||   more
+|-
+|   Butter   || Ice cream ||  and more
+|}
 
 
 
