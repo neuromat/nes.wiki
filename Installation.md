@@ -120,9 +120,20 @@ After, insert the following content remembering that the paths provided should b
     </VirtualHost>
 
 
+#### Local settings
+
+Now, it is necessary to configure local settings, e.g. database configuration. For this, NES will looking for a file named `settings_local.py` in the `qdc\qdc\` folder (same directory that is located `settings.py`).
+
+[Here](www.google.com) you can find a template file (remembering to rename it to `settings_local.py`), where you can configure these constants:
+
+
+
+
+
+
 #### Finishing NES installation
 
-Access the project directory (/var/www/<<projeto>>) and run the following command to collect the static files:
+Access the project directory (/var/www/`project_name`) and run the following command to collect the static files:
 
     python manage.py collectstatic
 
@@ -157,4 +168,3 @@ Django installer:
 ### Next steps 
 1. [[Script for Creating Initial Data]]
 1. [[Administration Interface]]
-
