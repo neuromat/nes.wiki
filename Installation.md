@@ -126,38 +126,37 @@ Now, it is necessary to configure local settings, e.g. database configuration. F
 
 [Here](www.google.com) you can find a template file (remembering to rename it to `settings_local.py`), where you can configure these constants:
 
-{|
-! Item
-! Amount
-! Cost
-|-
-|Orange
-|10
-|7.00
-|-
-|Bread
-|4
-|3.00
-|-
-|Butter
-|1
-|5.00
-|-
-!Total
-|
-|15.00
-|}
+* `DATABASES` settings: 
 
-{|
-|  Orange    ||   Apple   ||   more
-|-
-|   Bread    ||   Pie     ||   more
-|-
-|   Butter   || Ice cream ||  and more
-|}
+ | Fields    | Description                  | Example               |
+ | --------- | ---------------------------- | --------------------- |
+ | NAME      | Database name                | nes                   |
+ | USER      | Database user name           | user_nes              |
+ | PASSWORD  | Password database user name  | ne$                   |
+ | HOST      | Database host name or IP     | example.server.name   |
 
+* `LIMESURVEY` settings:
 
+ | Fields       | Description                              | Example                                 |
+ | ------------ | ---------------------------------------- | --------------------------------------- |
+ | URL_API      | LimeSurvey local URL for API using       | http://example.limesurvey.server.com    |
+ | URL_WEB      | LimeSurvey local URL for Browser using   | http://example.limesurvey.server.com    |
+ | USER         | LimeSurvey user name                     | lime_user                               |
+ | PASSWORD     | LimeSurvey user password                 | lime_u$er                               |
 
+* `E-MAIL` settings:
+
+ Definitions of these fields can be found [here](https://docs.djangoproject.com/en/1.6/ref/settings/).
+
+ | Fields              | Example                 |
+ | ------------------- | ----------------------- |
+ | EMAIL_USE_TLS       | True                    |
+ | EMAIL_HOST          | smtp.example.com        |
+ | EMAIL_PORT          | 587                     |
+ | EMAIL_HOST_USER     | smtp.user@example.com   |
+ | EMAIL_HOST_PASSWORD | smtp.user_pwd           |
+ | DEFAULT_FROM_EMAIL  | smtp.user@example.com   |
+ | SERVER_EMAIL        | EMAIL_HOST_USER         |
 
 #### Finishing NES installation
 
