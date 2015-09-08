@@ -12,7 +12,7 @@
 * Additional python packages - listed in 'requirements.txt' file available at NES source-code
 
 
-#### Django 1.6.5 installation
+#### Django 1.6.6 installation
 
 Firstly, it is necessary to install PIP, the Python packages installer:
 
@@ -20,7 +20,7 @@ Firstly, it is necessary to install PIP, the Python packages installer:
 
 Now, Django can be installed:
 
-    pip install Django==1.6.5
+    pip install Django==1.6.6
 
 
 #### Apache 2 installation
@@ -52,7 +52,7 @@ The PostgreSQL can be installed by downloading the last version from [PostgreSQL
     wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | \ ￼sudo apt-key add -
     sudo apt-get update
     sudo add-apt-repository ppa:pitti/postgresql
-    apt-get install postgresql-9.3
+    apt-get install postgresql-9.1
 
 
 #### Psycopg2 installation
