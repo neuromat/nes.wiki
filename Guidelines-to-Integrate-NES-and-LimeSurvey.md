@@ -47,7 +47,7 @@ You can easily include this group of questions in a questionnaire through the fu
 #### Token-based access control
 
 :eyeglasses: For a questionnaire that has been activated:
-* Open the questionnaire for editing in LimeSurvey (`Survey Properties|Edit text elements`)
+* Open the questionnaire for editing in LimeSurvey (`Survey Properties|General Settings`)
 
 ![LimeSurvey Token management](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/limesurvey_token_management.png)
 
