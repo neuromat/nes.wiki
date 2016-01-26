@@ -119,31 +119,6 @@ After, insert the following content remembering that the paths provided should b
            CustomLog /var/www/nes/logs/access.log combined
     </VirtualHost>
 
-#### Creating database and database tables
-
-After installing NES, it is necessary to create tables in database.
-
-To create the database, enter PostgreSQL shell:
-
-    createdb <database_name> --owner=<database_superuser>
-
-
-Leave PostgreSQL shell and go to terminal:
-
-
-    python manage.py syncdb
-
-It is going to ask to create a superuser. Answer 'yes' when asked if you want to create one. Enter username or accept the suggestion, and write the password. (maybe it appears an error about creating custom_user, but this is something that won't interrupt your installation. Continue steps below.) 
-
-    python manage.py migrate
-
-
-To guarantee everything is ok, type again the command below:
-
-    python manage.py syncdb
-
-Next step is [[Script for Creating Initial Data]] and then load ICD data.
-
 
 #### Local settings
 
@@ -182,6 +157,31 @@ Now, it is necessary to configure local settings, e.g. database configuration. F
  | EMAIL_HOST_PASSWORD | smtp.user_pwd           |
  | DEFAULT_FROM_EMAIL  | smtp.user@example.com   |
  | SERVER_EMAIL        | EMAIL_HOST_USER         |
+
+#### Creating database and database tables
+
+After installing NES, it is necessary to create tables in database.
+
+To create the database, enter PostgreSQL shell:
+
+    createdb <database_name> --owner=<database_superuser>
+
+
+Leave PostgreSQL shell and go to terminal:
+
+    python manage.py syncdb
+
+It is going to ask to create a superuser. Answer 'yes' when asked if you want to create one. Enter username or accept the suggestion, and write the password. (maybe it appears an error about creating custom_user, but this is something that won't interrupt your installation. Continue steps below.) 
+
+    python manage.py migrate
+
+
+To guarantee everything is ok, type again the command below:
+
+    python manage.py syncdb
+
+Next step is [[Script for Creating Initial Data]] and then load ICD data.
+
 
 #### Finishing NES installation
 
