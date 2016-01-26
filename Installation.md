@@ -79,7 +79,7 @@ After download the source-code, install the additional python packages using the
 
 Open the configuration file as follows:
 
-    nano /etc/apache2/sites-enabled/000-default
+    nano /etc/apache2/sites-enabled/nes.conf
 
 After, insert the following content remembering that the paths provided should be changed according to the configuration used in the installation:
 
