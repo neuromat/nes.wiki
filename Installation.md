@@ -128,14 +128,21 @@ To create the database, enter PostgreSQL shell:
     createdb <database_name> --owner=<database_superuser>
 
 
-Leave PostgreSQL shell 
+Leave PostgreSQL shell and go to terminal:
 
 
     python manage.py syncdb
 
-It is going to ask to create a superuser. Answer 'yes' when asked if you want to create one. Enter username or accept the suggestion, and write the password.
+It is going to ask to create a superuser. Answer 'yes' when asked if you want to create one. Enter username or accept the suggestion, and write the password. (maybe it appears an error about creating custom_user, but this is something that won't interrupt your installation. Continue steps below.) 
 
     python manage.py migrate
+
+
+To guarantee everything is ok, type again the command below:
+
+    python manage.py syncdb
+
+Next step is 
 
 
 #### Local settings
