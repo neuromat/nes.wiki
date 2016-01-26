@@ -119,6 +119,24 @@ After, insert the following content remembering that the paths provided should b
            CustomLog /var/www/neuromat/logs/access.log combined
     </VirtualHost>
 
+#### Creating database and database tables
+
+After installing NES, it is necessary to create tables in database.
+
+To create the database, enter PostgreSQL shell:
+
+    createdb <database_name> --owner=<database_superuser>
+
+
+Leave PostgreSQL shell 
+
+
+    python manage.py syncdb
+
+It is going to ask to create a superuser. Answer 'yes' when asked if you want to create one. Enter username or accept the suggestion, and write the password.
+
+    python manage.py migrate
+
 
 #### Local settings
 
@@ -190,6 +208,8 @@ Python-PIP:
 Django installer:
 
     https://www.djangoproject.com/download/#.html
+
+
 
 
 ### Next steps 
