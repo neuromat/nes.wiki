@@ -86,37 +86,37 @@ After, insert the following content remembering that the paths provided should b
     <VirtualHost *:80>
            ServerName servername.test
            ServerAdmin webmaster@servername.test
-           DocumentRoot /var/www/neuromat/patientregistrationsystem/qdc
-           WSGIDaemonProcess qdc python-path=/var/www/neuromat/patientregistrationsystem/qdc:/var/www/neuromat/env/lib/python2.7/site-packages
+           DocumentRoot /var/www/nes/patientregistrationsystem/qdc
+           WSGIDaemonProcess qdc python-path=/var/www/neuromat/patientregistrationsystem/qdc:/var/www/nes/env/lib/python2.7/site-packages
            WSGIProcessGroup qdc
-           WSGIScriptAlias / /var/www/neuromat/patientregistrationsystem/qdc/qdc/wsgi.py
-           <Directory "/var/www/neuromat/patientregistrationsystem/qdc/quiz/static">
+           WSGIScriptAlias / /var/www/nes/patientregistrationsystem/qdc/qdc/wsgi.py
+           <Directory "/var/www/nes/patientregistrationsystem/qdc/quiz/static">
                   Order allow,deny
                   Allow from all
            </Directory>
-           Alias /static/admin "/var/www/neuromat/patientregistrationsystem/qdc/quiz/admin"
+           Alias /static/admin "/var/www/nes/patientregistrationsystem/qdc/quiz/admin"
            <Directory "/usr/lib/python2.7/dist-packages/django/contrib/admin/static/admin">
                    Order allow,deny
                    Options Indexes
                    Allow from all
                    IndexOptions FancyIndexing
            </Directory>
-           <Directory "/var/www/neuromat/patientregistrationsystem/qdc">
+           <Directory "/var/www/nes/patientregistrationsystem/qdc">
                    Order allow,deny
                    Options Indexes
                    Allow from all
                    IndexOptions FancyIndexing
            </Directory>
-           <Directory "/var/www/neuromat/patientregistrationsystem/qdc/media">
+           <Directory "/var/www/nes/patientregistrationsystem/qdc/media">
                Order allow,deny
                Options Indexes
                Allow from all
                IndexOptions FancyIndexing
            </Directory>
-           Alias /static/admin /var/www/neuromat/patientregistrationsystem/qdc/quiz/admin
-           Alias /static/ /var/www/neuromat/patientregistrationsystem/qdc/quiz/static/
-           ErrorLog /var/www/neuromat/logs/error.log
-           CustomLog /var/www/neuromat/logs/access.log combined
+           Alias /static/admin /var/www/nes/patientregistrationsystem/qdc/quiz/admin
+           Alias /static/ /var/www/nes/patientregistrationsystem/qdc/quiz/static/
+           ErrorLog /var/www/nes/logs/error.log
+           CustomLog /var/www/nes/logs/access.log combined
     </VirtualHost>
 
 #### Creating database and database tables
@@ -142,7 +142,7 @@ To guarantee everything is ok, type again the command below:
 
     python manage.py syncdb
 
-Next step is 
+Next step is [[Script for Creating Initial Data]] and then load ICD data.
 
 
 #### Local settings
