@@ -87,7 +87,7 @@ After, insert the following content remembering that the paths provided should b
            ServerName servername.test
            ServerAdmin webmaster@servername.test
            DocumentRoot /var/www/nes/patientregistrationsystem/qdc
-           WSGIDaemonProcess qdc python-path=/var/www/neuromat/patientregistrationsystem/qdc:/var/www/nes/env/lib/python2.7/site-packages
+           WSGIDaemonProcess qdc python-path=/var/www/nes/patientregistrationsystem/qdc:/var/www/nes/env/lib/python2.7/site-packages
            WSGIProcessGroup qdc
            WSGIScriptAlias / /var/www/nes/patientregistrationsystem/qdc/qdc/wsgi.py
            <Directory "/var/www/nes/patientregistrationsystem/qdc/quiz/static">
