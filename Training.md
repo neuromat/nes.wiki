@@ -5,14 +5,27 @@ For the moment, these materials are available only in Brazilian portuguese.
 ---
 
 ## Treinamento no IPUB-UFRJ, Janeiro de 2016 
-* Material de Introdução
+### Introdução ao Armazenamento de Dados de Experimentos em Neurociência Utilizando NES e LimeSurvey
+
+* Material do Dia 1: Introdução
   * [[Slides | ]]  
 
-* Material sobre o LimeSurvey
+* Material do Dia 2: LimeSurvey
+   * Ambiente de Treinamento: [[ http://curso-survey.numec.prp.usp.br/admin | http://curso-survey.numec.prp.usp.br/admin]]
    * [[Tutorial | http://www.ime.usp.br/~kellyrb/nes/treinamento/tutorialLimeSurvey.pdf]]  
    * [[Exercício Proposto | http://www.ime.usp.br/~kellyrb/nes/treinamento/cenarioTarefaLimeSurvey.pdf]]  
-
-* Material sobre o NES
+   * Questionários Eletrônicos de Exemplo:
+      * [[Questionário Exemplo para Psiquiatria | ]] 
+      * [[  | ]] 
+      * [[PCL-5 | ]] 
+      * [[TIS Rígida | ]]
+   * Questionários para o Estudo de Usabilidade do LimeSurvey
+      * [[Informações sobre o Participante | http://curso-survey.numec.prp.usp.br/index.php/584583?lang=pt-BR ]]
+      * [[Avaliação do LimeSurvey | http://curso-survey.numec.prp.usp.br/index.php/854479?lang=pt-BR]]
+* Material do Dia 3: NES
+   * Ambiente de Treinamento: [[ http://curso-nes.numec.prp.usp.br | http://curso-nes.numec.prp.usp.br]]
    * [[Tutorial | http://www.ime.usp.br/~kellyrb/nes/treinamento/tutorialNES.pdf]]  
-   * [[Exercício Proposto | http://www.ime.usp.br/~kellyrb/nes/treinamento/cenarioTarefaNES.pdf]]  
-    
+   * [[Exercício Proposto | http://www.ime.usp.br/~kellyrb/nes/treinamento/cenarioTarefaNES.pdf]]
+   * Questionários para o Estudo de Usabilidade do NES
+      *[[ Informações sobre o Participante | http://curso-survey.numec.prp.usp.br/index.php/584583?lang=pt-BR ]]
+      *[[ Avaliação do NES | http://curso-survey.numec.prp.usp.br/index.php/629517?lang=pt-BR]]
