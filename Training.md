@@ -19,6 +19,7 @@ For the moment, these materials are available only in Brazilian portuguese.
       * [[THQ - Questionário de História de Trauma | http://curso-survey.numec.prp.usp.br/index.php/158943?lang=pt-BR]] 
       * [[PCL-5 - Escala de Avaliação de Psicopatia | http://curso-survey.numec.prp.usp.br/index.php/944977?lang=pt-BR]] 
       * [[TIS Rígida - Escala de Imobilidade Tônica | http://curso-survey.numec.prp.usp.br/index.php/739619?lang=pt-BR]]
+
    * Questionários para o Estudo de Usabilidade do LimeSurvey
       * [[Informações sobre o Participante | http://curso-survey.numec.prp.usp.br/index.php/584583?lang=pt-BR ]]
       * [[Avaliação do LimeSurvey | http://curso-survey.numec.prp.usp.br/index.php/854479?lang=pt-BR]]
@@ -27,6 +28,7 @@ For the moment, these materials are available only in Brazilian portuguese.
    * Ambiente de Treinamento: [[ http://curso-nes.numec.prp.usp.br | http://curso-nes.numec.prp.usp.br]]
    * [[Tutorial | http://www.ime.usp.br/~kellyrb/nes/treinamento/tutorialNES.pdf]]  
    * [[Exercício Proposto | http://www.ime.usp.br/~kellyrb/nes/treinamento/cenarioTarefaNES.pdf]]
+
    * Questionários para o Estudo de Usabilidade do NES
       * [[ Informações sobre o Participante | http://curso-survey.numec.prp.usp.br/index.php/584583?lang=pt-BR ]]
       * [[ Avaliação do NES | http://curso-survey.numec.prp.usp.br/index.php/629517?lang=pt-BR]]
