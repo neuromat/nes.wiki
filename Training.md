@@ -7,21 +7,22 @@ For the moment, these materials are available only in Brazilian portuguese.
 ## Treinamento no IPUB-UFRJ, Janeiro de 2016 
 ### Introdução ao Armazenamento de Dados de Experimentos em Neurociência Utilizando NES e LimeSurvey
 
-* Material do Dia 1: Introdução
+* **Material do Dia 1: Introdução**
   * [[Slides | ]]  
 
-* Material do Dia 2: LimeSurvey
+* **Material do Dia 2: LimeSurvey**
    * Ambiente de Treinamento: [[ http://curso-survey.numec.prp.usp.br/admin | http://curso-survey.numec.prp.usp.br/admin]]
    * [[Tutorial | http://www.ime.usp.br/~kellyrb/nes/treinamento/tutorialLimeSurvey.pdf]]  
    * [[Exercício Proposto | http://www.ime.usp.br/~kellyrb/nes/treinamento/cenarioTarefaLimeSurvey.pdf]]  
-   * Questionários Eletrônicos de Exemplo:
-      * [[Questionário Exemplo para Psiquiatria | ]] 
-      * [[  | ]] 
-      * [[PCL-5 | ]] 
-      * [[TIS Rígida | ]]
+   * Questionários Eletrônicos de Exemplo ([[ lista completa | http://curso-survey.numec.prp.usp.br/]]):
+      * [[Questionário Exemplo para Psiquiatria | http://curso-survey.numec.prp.usp.br/index.php/186352?lang=pt-BR]] 
+      * [[THQ - Questionário de História de Trauma | http://curso-survey.numec.prp.usp.br/index.php/158943?lang=pt-BR]] 
+      * [[PCL-5 - Escala de Avaliação de Psicopatia | http://curso-survey.numec.prp.usp.br/index.php/944977?lang=pt-BR]] 
+      * [[TIS Rígida - Escala de Imobilidade Tônica | http://curso-survey.numec.prp.usp.br/index.php/739619?lang=pt-BR]]
    * Questionários para o Estudo de Usabilidade do LimeSurvey
       * [[Informações sobre o Participante | http://curso-survey.numec.prp.usp.br/index.php/584583?lang=pt-BR ]]
       * [[Avaliação do LimeSurvey | http://curso-survey.numec.prp.usp.br/index.php/854479?lang=pt-BR]]
+
 * **Material do Dia 3: NES**
    * Ambiente de Treinamento: [[ http://curso-nes.numec.prp.usp.br | http://curso-nes.numec.prp.usp.br]]
    * [[Tutorial | http://www.ime.usp.br/~kellyrb/nes/treinamento/tutorialNES.pdf]]  
