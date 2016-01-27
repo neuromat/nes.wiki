@@ -24,3 +24,4 @@
         1. [[Answering a LimeSurvey Questionnaire]]
     1. [[Permissions]]
 1. [[Videos]]
+1. [[Training]]
