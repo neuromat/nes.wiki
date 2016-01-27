@@ -22,10 +22,10 @@ For the moment, these materials are available only in Brazilian portuguese.
    * Questionários para o Estudo de Usabilidade do LimeSurvey
       * [[Informações sobre o Participante | http://curso-survey.numec.prp.usp.br/index.php/584583?lang=pt-BR ]]
       * [[Avaliação do LimeSurvey | http://curso-survey.numec.prp.usp.br/index.php/854479?lang=pt-BR]]
-* Material do Dia 3: NES
+* **Material do Dia 3: NES**
    * Ambiente de Treinamento: [[ http://curso-nes.numec.prp.usp.br | http://curso-nes.numec.prp.usp.br]]
    * [[Tutorial | http://www.ime.usp.br/~kellyrb/nes/treinamento/tutorialNES.pdf]]  
    * [[Exercício Proposto | http://www.ime.usp.br/~kellyrb/nes/treinamento/cenarioTarefaNES.pdf]]
    * Questionários para o Estudo de Usabilidade do NES
-      *[[ Informações sobre o Participante | http://curso-survey.numec.prp.usp.br/index.php/584583?lang=pt-BR ]]
-      *[[ Avaliação do NES | http://curso-survey.numec.prp.usp.br/index.php/629517?lang=pt-BR]]
+      * [[ Informações sobre o Participante | http://curso-survey.numec.prp.usp.br/index.php/584583?lang=pt-BR ]]
+      * [[ Avaliação do NES | http://curso-survey.numec.prp.usp.br/index.php/629517?lang=pt-BR]]
