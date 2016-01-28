@@ -8,7 +8,7 @@ For the moment, these materials are available only in Brazilian portuguese.
 ### Introdução ao Armazenamento de Dados de Experimentos em Neurociência Utilizando NES e LimeSurvey
 
 * **Material do Dia 1: Introdução**
-  * [[Slides | ]]  
+  * [[Slides | http://www.ime.usp.br/~kellyrb/nes/treinamento/introTreinamentoNESLimeSurvey.pdf]]  
 
 * **Material do Dia 2: LimeSurvey**
    * Ambiente de Treinamento: [[ http://curso-survey.numec.prp.usp.br/admin | http://curso-survey.numec.prp.usp.br/admin]]
