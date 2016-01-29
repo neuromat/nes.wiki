@@ -193,7 +193,7 @@ load-icd-table directory: how to load icd (International classification of disea
 
 See the command:
 
-    psql -d <database-name> -a -f cid10_etl.sql
+    psql -d <database_name> -a -f <directory_where_file_is_located>/cid10_etl.sql
 
 
 Next step is [[Script for Creating Initial Data]] 
