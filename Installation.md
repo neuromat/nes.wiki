@@ -196,6 +196,13 @@ See the command:
     psql -d <database_name> -a -f <directory_where_file_is_located>/cid10_etl.sql
 
 
+If everything ran correctly, you should see the following information:
+
+![Screenshot showing the result of running cid10_etl.sql]
+(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/cid10_etl_sql_result.png)
+
+
+
 Next step is [[Script for Creating Initial Data]] 
 
 
