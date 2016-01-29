@@ -164,7 +164,7 @@ After installing NES, it is necessary to create tables in database.
 
 To create the database, enter PostgreSQL shell:
 
-    createdb <database_name> --owner=<database_superuser>
+    createdb <database_name> --owner=<database_user_name>
 
 
 Leave PostgreSQL shell and go to terminal:
