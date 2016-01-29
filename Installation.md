@@ -10,6 +10,7 @@
 * Psycopg (to integrate Django and PostgreSQL)
 * Git
 * Additional python packages - listed in 'requirements.txt' file available at NES source-code
+* LimeSurvey 
 
 
 #### Django 1.6.6 installation
