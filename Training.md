@@ -22,7 +22,8 @@ For the moment, these materials are available only in Brazilian portuguese.
    * Questionários para o Estudo de Usabilidade do LimeSurvey
       * [[Informações sobre o Participante | http://curso-survey.numec.prp.usp.br/index.php/584583?lang=pt-BR ]]
       * [[Avaliação do LimeSurvey | http://curso-survey.numec.prp.usp.br/index.php/854479?lang=pt-BR]]
-
+   * Grupo oculto de questões que deve ser inserido nos questionários para o NES:  [[NESIdentification.lsg|https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/NESIdentification.lsg]]
+ 
 * **Material do Dia 3: NES**
    * Ambiente de Treinamento: [[ http://curso-nes.numec.prp.usp.br | http://curso-nes.numec.prp.usp.br]]
    * [[Tutorial | http://www.ime.usp.br/~kellyrb/nes/treinamento/tutorialNES.pdf]]  
