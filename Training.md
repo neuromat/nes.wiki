@@ -7,7 +7,7 @@ For the moment, these materials are available only in Brazilian portuguese.
 ## Treinamento no IPUB-UFRJ, Janeiro de 2016 
 ### Introdução ao Armazenamento de Dados de Experimentos em Neurociência Utilizando NES e LimeSurvey
 
-#### Amanda S. Nascimento (anascimento@iceb.ufop.br) e Kelly R. Braghetto (kellyrb@ime.usp.br)
+##### Amanda S. Nascimento (anascimento@iceb.ufop.br) e Kelly R. Braghetto (kellyrb@ime.usp.br)
 
 * **Material do Dia 1: Introdução**
   * [[Slides | http://www.ime.usp.br/~kellyrb/nes/treinamento/introTreinamentoNESLimeSurvey.pdf]]  
