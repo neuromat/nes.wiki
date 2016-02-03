@@ -168,7 +168,7 @@ Now, it is necessary to configure local settings, e.g. database configuration. F
  | CONTACT_URL         | https://institution_site.com    |
  | LOGO_INSTITUTION    | logo-institution.png            |
 
-You have to insert the logo-institution.png file into .../nes/quiz/nes/patientregistrationsystem/qdc/quiz/static/quiz/imgs folder of NES.
+You have to insert the logo-institution.png file into ...nes/patientregistrationsystem/qdc/static/quiz/imgs folder of NES.
 
 #### Creating database and database tables
 
