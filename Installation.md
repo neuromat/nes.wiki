@@ -7,7 +7,7 @@
 * PostgreSQL 9.1.13
 * Python 2.7.6
 * Django 1.6.6
-* Psycopg (to integrate Django and PostgreSQL)
+* Psycopg2 (to integrate Django and PostgreSQL)
 * Git
 * Additional python packages - listed in 'requirements.txt' file available at NES source-code
 * LimeSurvey 
@@ -158,6 +158,17 @@ Now, it is necessary to configure local settings, e.g. database configuration. F
  | EMAIL_HOST_PASSWORD | smtp.user_pwd           |
  | DEFAULT_FROM_EMAIL  | smtp.user@example.com   |
  | SERVER_EMAIL        | EMAIL_HOST_USER         |
+
+* `INSTITUTION` settings:
+
+ | Fields              | Example                         |
+ | ------------------- | -----------------------         |
+ | CONTACT_INSTITUTION | Institution name                |
+ | CONTACT_EMAIL       | contact at example dot com      |
+ | CONTACT_URL         | https://institution_site.com    |
+ | LOGO_INSTITUTION    | logo-institution.png            |
+
+You have to insert the logo-institution.png file into .../nes/quiz/nes/patientregistrationsystem/qdc/quiz/static/quiz/imgs folder of NES.
 
 #### Creating database and database tables
 
