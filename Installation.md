@@ -10,25 +10,24 @@
 * Psycopg2 (to integrate Django and PostgreSQL)
 * Git
 * Additional python packages - listed in 'requirements.txt' file available at NES source-code
-* LimeSurvey 
+* LimeSurvey 2.06
 
 #### Important technical information
 
 Before you start, you have to consider some settings that are assumed to install this version. These are suggestions only, and you can change to your specific installation.
 
-NES root directory: /var/www/
+NES root directory: `/var/www/`
 We think it is important to include a virtualenv () in order to isolate the environment for NES and ensure that it will not interfere in other configurations that the machine already has.
 
-virtualenv name: nes-system
+virtualenv name:`nes-system`
 
 We are going to indicate when the action has to be done inside the virtualenv.
  
-user for installation: nes
+user for installation: `nes`
 
-database name: nes
-database user: user_nes
-password for database user: ne$
-
+database name: `nes`
+database user: `user_nes`
+password for database user: `ne$`
 
 
 #### Apache 2 installation
@@ -416,27 +415,19 @@ For the changes to take effects, restart Apache running the command:
 
 #### References
 
-Apache2 and MOD_WSGI:
 
-    https://www.digitalocean.com/community/tutorials/how-to-run-django-with- mod_wsgi-and-apache-with-a-virtualenv-python-environment-on-a-debian-vps
-
-Virtual Hosts configuration in the Apache:
-
-    [http://httpd.apache.org/docs/trunk/pt- br/vhosts/examples.html](http://httpd.apache.org/docs/trunk/pt- br/vhosts/examples.html)
-
-Git:
-
-    [https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-04](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-04)
-
-Python-PIP:
-
-    [https://pip.pypa.io/en/latest/installing.html#using-the-installer](https://pip.pypa.io/en/latest/installing.html#using-the-installer)
-
-Django installer:
-
-    [https://www.djangoproject.com/download/#.html](https://www.djangoproject.com/download/#.html)
+-  [Apache2 and MOD_WSGI](https://www.digitalocean.com/community/tutorials/how-to-run-django-with-mod_wsgi-and-apache-with-a-virtualenv-python-environment-on-a-debian-vps)
 
 
+-  [Virtual Hosts configuration in the Apache](https://www.digitalocean.com/community/tutorials/how-to-run-django-with-mod_wsgi-and-apache-with-a-virtualenv-python-environment-on-a-debian-vps)
+
+
+-  [Git](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-04)
+
+
+-  [Python-PIP](https://pip.pypa.io/en/latest/installing.html#using-the-installer)
+
+-  [Django installer](https://www.djangoproject.com/download/#.html)
 
 
 ### Next steps 
