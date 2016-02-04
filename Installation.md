@@ -2,9 +2,9 @@
 
 #### Prerequisites
 
-* Operational System: Ubuntu 13.10 or higher
-* Apache 2 with mod_WSGI
-* PostgreSQL 9.1.13
+* Operational System: Ubuntu 14 or higher
+* Apache 2 with mod_WSGI (version 2.4)
+* PostgreSQL 9.3
 * Python 2.7.6
 * Django 1.6.6
 * Psycopg2 (to integrate Django and PostgreSQL)
@@ -12,16 +12,23 @@
 * Additional python packages - listed in 'requirements.txt' file available at NES source-code
 * LimeSurvey 
 
+#### Important technical information
 
-#### Django 1.6.6 installation
+Before you start, you have to consider some settings that are assumed to install this version. These are suggestions only, and you can change to your specific installation.
 
-Firstly, it is necessary to install PIP, the Python packages installer:
+NES root directory: /var/www/
+We think it is important to include a virtualenv () in order to isolate the environment for NES and ensure that it will not interfere in other configurations that the machine already has.
 
-    sudo apt-get install python-pip
+virtualenv name: nes-system
 
-Now, Django can be installed:
+We are going to indicate when the action has to be done inside the virtualenv.
+ 
+user for installation: nes
 
-    pip install Django==1.6.6
+database name: nes
+database user: user_nes
+password for database user: ne$
+
 
 
 #### Apache 2 installation
@@ -31,7 +38,7 @@ Before installing Apache, update the operational system (make sure you are using
     apt-get update
     apt-get upgrade
 
-Now, install Apache 2 using:
+Firstly, install Apache 2 using:
 
     apt-get install apache2
 
@@ -41,11 +48,6 @@ Now, install Apache 2 using:
     apt-get install libapache2-mod-wsgi
 
 
-#### Git installation 
-
-    apt-get install git
-
-
 #### PostgreSQL installation
 
 The PostgreSQL can be installed by downloading the last version from [PostgreSQL web site](http://www.postgresql.org/) or via apt-get as follows:
@@ -53,28 +55,149 @@ The PostgreSQL can be installed by downloading the last version from [PostgreSQL
     wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | \ ￼sudo apt-key add -
     sudo apt-get update
     sudo add-apt-repository ppa:pitti/postgresql
-    apt-get install postgresql-9.1
+    apt-get install postgresql-9.3
+    sudo apt-get install postgresql-server-dev-9.3
 
+#### Preparation for Psycopg2 installation
 
-#### Psycopg2 installation
-
+    sudo apt-get build-dep python-psycopg2
     sudo apt-get install libpq-dev python-dev
+
+Don't do this now (it is updated at requirements.txt, below):
     sudo apt-get install python-psycopg2
+
+
+#### Pip installation
+
+Now, it is necessary to install PIP, the Python packages installer:
+
+    sudo apt-get install python-pip
+
+
+#### Git installation 
+
+    apt-get install git
+
+
+#### Virtualenv installation
+
+     sudo pip install virtualenv
+
+     cd /var/www
+
+The virtualenv must be created with the correct python version:
+
+     sudo virtualenv nes-system -p /usr/bin/python2.7
 
 
 #### NES source-code and additional modules
 
 Firstly, access the directory configured in the Apache as DocumentRoot (default is /var/www).
 
-Now, clone the NES project and checkout the current version:
+    cd nes-system/
 
-    git clone -b DEV-0.2.1 https://github.com/neuromat/nes.git
+Now activate virtualenv:
 
+    source bin/activate
+
+Next steps will be executed inside virtualenv.
+
+And clone the NES project and checkout the current version:
+
+    git clone -b DEV-0.2.2 https://github.com/neuromat/nes.git
+
+
+Change user owner in order to complete installation:
+
+    sudo chown -R nes /var/www/nes-system/
+
+    
 After download the source-code, install the additional python packages using the requirements file:
 
     cd nes/patientregistrationsystem/qdc/
     pip install -r requirements.txt
 
+Create a new directory, called media, and change its ownership:
+
+    mkdir media
+
+    sudo chown -R www-data media
+
+
+### Update apache
+
+Edit wsgi.py:
+
+    nano /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc/wsgi.py
+
+
+The file must contain:
+
+
+    # -*- coding: utf-8 -*-
+
+
+    """
+
+    WSGI config for qdc project.
+
+    It exposes the WSGI callable as a module-level variable named ``application``.
+
+    For more information on this file, see
+
+    https://docs.djangoproject.com/en/1.6/howto/deployment/wsgi/
+
+    """
+    
+    # import os
+    
+    # os.environ.setdefault("DJANGO_SETTINGS_MODULE", "qdc.settings")
+
+    # from django.core.wsgi import os
+
+    # os.environ.setdefault("DJANGO_SETTINGS_MODULE", "qdc.settings")
+
+    # from django.core.wsgi import get_wsgi_application
+
+    # application = get_wsgi_application()
+
+    import os
+
+    import sys
+
+    import site
+
+
+    # Add the site-packages of the chosen virtualenv to work with
+
+    site.addsitedir('/var/www/nes-system/lib/python2.7/site-packages')
+
+
+
+    paths = ['/var/www', '/var/www/nes-system', '/var/www/nes-system/nes', '/var/www/nes-system/nes/patientregistrationsystem', '/var/www/nes-system/nes/patientregistrationsystem/qdc',]
+
+
+    for path in paths:
+
+        if path not in sys.path:
+
+            sys.path.append(path)
+
+
+
+    os.environ.setdefault("DJANGO_SETTINGS_MODULE", "qdc.settings")
+
+
+
+    # Activate virtual env
+
+    activate_env=os.path.expanduser("/var/www/nes-system/bin/activate_this.py")
+
+
+Create apache's log directory for NES:
+
+    cd /var/log/apache2
+    sudo mkdir nes
 
 #### Configuration of the MOD_WSGI as a default virtual host
 
@@ -87,41 +210,50 @@ After, insert the following content remembering that the paths provided should b
     <VirtualHost *:80>
            ServerName servername.test
            ServerAdmin webmaster@servername.test
-           DocumentRoot /var/www/nes/patientregistrationsystem/qdc
-           WSGIDaemonProcess qdc python-path=/var/www/nes/patientregistrationsystem/qdc:/var/www/nes/env/lib/python2.7/site-packages
+           DocumentRoot /var/www/nes-system/nes/patientregistrationsystem/qdc
+           WSGIDaemonProcess qdc python-path=/var/www/nes-system/nes/patientregistrationsystem/qdc:/var/www/nes-system/nes/env/lib/python2.7/site-packages
            WSGIProcessGroup qdc
-           WSGIScriptAlias / /var/www/nes/patientregistrationsystem/qdc/qdc/wsgi.py
-           <Directory "/var/www/nes/patientregistrationsystem/qdc/quiz/static">
+           WSGIScriptAlias / /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc/wsgi.py
+           <Directory "/var/www/nes-system/nes/patientregistrationsystem/qdc/quiz/static">
                   Order allow,deny
                   Allow from all
            </Directory>
-           Alias /static/admin "/var/www/nes/patientregistrationsystem/qdc/quiz/admin"
+           Alias /static/admin "/var/www/nes-system/nes/patientregistrationsystem/qdc/quiz/admin"
            <Directory "/usr/lib/python2.7/dist-packages/django/contrib/admin/static/admin">
                    Order allow,deny
                    Options Indexes
                    Allow from all
                    IndexOptions FancyIndexing
            </Directory>
-           <Directory "/var/www/nes/patientregistrationsystem/qdc">
+           <Directory "/var/www/nes-system/nes/patientregistrationsystem/qdc">
                    Order allow,deny
                    Options Indexes
                    Allow from all
                    IndexOptions FancyIndexing
            </Directory>
-           <Directory "/var/www/nes/patientregistrationsystem/qdc/media">
+           <Directory "/var/www/nes-system/nes/patientregistrationsystem/qdc/media">
                Order allow,deny
                Options Indexes
                Allow from all
                IndexOptions FancyIndexing
            </Directory>
-           Alias /static/admin /var/www/nes/patientregistrationsystem/qdc/quiz/admin
-           Alias /static/ /var/www/nes/patientregistrationsystem/qdc/quiz/static/
-           ErrorLog /var/www/nes/logs/error.log
-           CustomLog /var/www/nes/logs/access.log combined
+           Alias /static/admin /var/www/nes-system/nes/patientregistrationsystem/qdc/quiz/admin
+           Alias /static/ /var/www/nes-system/patientregistrationsystem/qdc/quiz/static/
+           ErrorLog ${APACHE_LOG_DIR}/nes/ssl_error.log
+           CustomLog ${APACHE_LOG_DIR}/nes/ssl_access.log combined
     </VirtualHost>
 
 
-#### Local settings
+Enable nes.conf:
+
+    cd /etc/apache2/sites-available
+
+    sudo a2ensite nes
+
+    sudo service apache2 reload
+
+
+#### Local settings file
 
 Now, it is necessary to configure local settings, e.g. database configuration. For this, NES will looking for a file named `settings_local.py` in the `qdc\qdc\` folder (same directory that is located `settings.py`).
 
@@ -168,18 +300,43 @@ Now, it is necessary to configure local settings, e.g. database configuration. F
  | CONTACT_URL         | https://institution_site.com    |
  | LOGO_INSTITUTION    | logo-institution.png            |
 
-You have to insert the logo-institution.png file into ...nes/patientregistrationsystem/qdc/static/quiz/imgs folder of NES.
+Edit settings_local.py and change your settings:
+
+    nano /var/www/sistema-nes/nes/patientregistrationsystem/qdc/qdc/settings_local.py
+
+Insert the logo-institution.png file into /var/www/nes-system/nes/patientregistrationsystem/qdc/static/quiz/imgs folder of NES:
+
+   cp <your_logo_institution> /var/www/nes-system/nes/patientregistrationsystem/qdc/static/quiz/imgs/
 
 #### Creating database and database tables
 
 After installing NES, it is necessary to create tables in database.
 
-To create the database, enter PostgreSQL shell:
+Enter PostgreSQL shell:
 
-    createdb <database_name> --owner=<database_user_name>
+    sudo su - postgres
+
+
+Create database user (don't forget to include the correct password and include this same information to settings_local.py, explained above:
+
+    psql -c "CREATE USER user_nes WITH PASSWORD 'ne$’;"
+
+
+Create the database, using database user (again, remember to change database name and owner in the settings_local.py, if it is different from the below):
+
+    createdb nes --owner=user_nes
 
 
 Leave PostgreSQL shell and go to terminal:
+
+Activate virtualenv:
+
+    cd /var/www/sistema-nes/nes/patientregistrationsystem/qdc
+    
+    source bin/activate
+
+
+Create tables:
 
     python manage.py syncdb
 
@@ -193,6 +350,16 @@ To guarantee everything is ok, type again the command below:
     python manage.py syncdb
 
 
+#### Loading initial data to NES database
+
+    cd /var/www/nes-system/nes/patientregistrationsystem/qdc
+
+    chmod +x add_initial_data.py
+
+    python add_initial_data.py
+
+
+
 #### Loading ICD data
 
 Go to Github nes/resources/load-idc-table/ directory and see the instructions to load ICD data:
@@ -203,9 +370,9 @@ load-icd-table directory: how to load icd (International classification of disea
 1.  Copy CID-10-CATEGORIAS.CSV and CID-10-SUBCATEGORIAS.CSV to /tmp directory.
 1.  Run the postgres script inside the file cid10_etl.sql in NES database.
 
-See the command:
+Inside postgres shell:
 
-    psql -d <database_name> -a -f <directory_where_file_is_located>/cid10_etl.sql
+    psql -d <database_name> -a -f /var/www/nes-system/nes/resources/load-idc-table/cid10_etl.sql
 
 
 If everything ran correctly, you should see the following information:
@@ -217,16 +384,34 @@ If everything ran correctly, you should see the following information:
 
 Next step is [[Script for Creating Initial Data]] 
 
+#### Managing static directory
 
-#### Finishing NES installation
+    cd /var/www/nes-system/nes/patientregistrationsystem/qdc
 
-Access the project directory (/var/www/`project_name`) and run the following command to collect the static files:
+    mkdir static
+
+    sudo chown -R root static
+
+    cd /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc
+
+    nano settings.py
+
+
+Edit the following line from file:
+
+    STATIC_ROOT = '/var/www/nes-system/nes/patientregistrationsystem/qdc/static'
+
+
+Access the project directory (/var/www/nes-system/nes/patientregistrationsystem/qdc/) and run the following command to collect the static files:
 
     python manage.py collectstatic
 
-For the changes take effects, restart Apache running the command:
 
-    service apache2 restart
+#### Finishing NES installation
+
+For the changes to take effects, restart Apache running the command:
+
+    sudo service apache2 restart
 
 
 #### References
@@ -237,19 +422,19 @@ Apache2 and MOD_WSGI:
 
 Virtual Hosts configuration in the Apache:
 
-    http://httpd.apache.org/docs/trunk/pt- br/vhosts/examples.html
+    [http://httpd.apache.org/docs/trunk/pt- br/vhosts/examples.html](http://httpd.apache.org/docs/trunk/pt- br/vhosts/examples.html)
 
 Git:
 
-    https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-
+    [https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-04](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-04)
 
 Python-PIP:
 
-    https://pip.pypa.io/en/latest/installing.html#using-the-installer
+    [https://pip.pypa.io/en/latest/installing.html#using-the-installer](https://pip.pypa.io/en/latest/installing.html#using-the-installer)
 
 Django installer:
 
-    https://www.djangoproject.com/download/#.html
+    [https://www.djangoproject.com/download/#.html](https://www.djangoproject.com/download/#.html)
 
 
 
