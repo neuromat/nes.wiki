@@ -302,6 +302,9 @@ Now, it is necessary to configure local settings, e.g. database configuration. F
  | CONTACT_URL         | https://institution_site.com    |
  | LOGO_INSTITUTION    | logo-institution.png            |
 
+
+Commands to upload file and rename it to settings_local.py are:
+
     cd /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc/
 
     sudo wget https://raw.githubusercontent.com/neuromat/nes/DEV-0.3.0/resources/settings/settings_local_template.py
