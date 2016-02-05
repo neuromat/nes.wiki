@@ -52,9 +52,10 @@ If some questions asking to continue, type `yes`.
 
 The PostgreSQL can be installed by downloading the last version from [PostgreSQL web site](http://www.postgresql.org/) or via apt-get as follows:
 
-    
+    sudo apt-get install wget ca-certificates
     wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | \ ￼sudo apt-key add -
     sudo apt-get update
+    sudo apt-get upgrade
     sudo add-apt-repository ppa:pitti/postgresql
     apt-get install postgresql-9.3
     sudo apt-get install postgresql-server-dev-9.3
