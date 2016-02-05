@@ -340,7 +340,7 @@ Create the database, using database user (again, remember to change database nam
     createdb nes --owner=user_nes
 
 
-Leave PostgreSQL shell and go to terminal:
+Leave PostgreSQL shell and go back to terminal:
 
     exit
 
@@ -387,6 +387,16 @@ load-icd-table directory: how to load icd (International classification of disea
 1.  Unzip CID10CSV.zip. It contains the international classification of diseases provided by Brazilian government (http://www.datasus.gov.br/cid10/V2008/cid10.htm).
 1.  Copy CID-10-CATEGORIAS.CSV and CID-10-SUBCATEGORIAS.CSV to /tmp directory.
 1.  Run the postgres script inside the file cid10_etl.sql in NES database.
+
+
+    cd /var/www/nes-system/nes/resources/load-idc-table/
+
+    cp CID10CSV.zip /tmp/
+
+    unzip CID10CSV.zip
+
+    sudo su - postgres
+
 
 Inside postgres shell:
 
