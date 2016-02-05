@@ -317,7 +317,7 @@ Edit settings_local.py and change your settings:
 
 Insert the logo-institution.png file into /var/www/nes-system/nes/patientregistrationsystem/qdc/static/quiz/imgs folder of NES:
 
-   cp <your_logo_institution> /var/www/nes-system/nes/patientregistrationsystem/qdc/static/quiz/imgs/
+    cp <your_logo_institution> /var/www/nes-system/nes/patientregistrationsystem/qdc/static/quiz/imgs/
 
 #### Creating database and database tables
 
@@ -330,7 +330,7 @@ Enter PostgreSQL shell:
 
 Create database user (don't forget to include the correct password and include this same information to settings_local.py, explained above:
 
-    psql -c "CREATE USER user_nes WITH PASSWORD 'ne$’;"
+    psql -c "CREATE USER user_nes WITH PASSWORD ’ne$’;"
 
 
 Create the database, using database user (again, remember to change database name and owner in the settings_local.py, if it is different from the below):
@@ -342,10 +342,12 @@ Leave PostgreSQL shell and go to terminal:
 
 Activate virtualenv:
 
-    cd /var/www/sistema-nes/nes/patientregistrationsystem/qdc
+    cd /var/www/nes-system/
     
     source bin/activate
 
+
+    cd /var/www/nes-system/nes/patientregistrationsystem/qdc
 
 Create tables:
 
