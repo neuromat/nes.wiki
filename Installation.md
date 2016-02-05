@@ -34,18 +34,18 @@ password for database user: `ne$`
 
 Before installing Apache, update the operational system (make sure you are using a 'super' user or using sudo):
 
-    apt-get update
-    apt-get upgrade
+    sudo apt-get update
+    sudo apt-get upgrade
 
 Firstly, install Apache 2 using:
 
-    apt-get install apache2
+    sudo apt-get install apache2
 
 If some questions asking to continue, type `yes`.
 
 #### Apache 2 with MOD_WSGI installation
 
-    apt-get install libapache2-mod-wsgi
+    sudo apt-get install libapache2-mod-wsgi
 
 
 #### PostgreSQL installation
@@ -78,7 +78,7 @@ Now, it is necessary to install PIP, the Python packages installer:
 
 #### Git installation 
 
-    apt-get install git
+    sudo apt-get install git
 
 
 #### Virtualenv installation
@@ -106,7 +106,7 @@ Next steps will be executed inside virtualenv.
 
 And clone the NES project and checkout the current version:
 
-    git clone -b DEV-0.2.2 https://github.com/neuromat/nes.git
+    sudo git clone -b DEV-0.2.2 https://github.com/neuromat/nes.git
 
 
 Change user owner in order to complete installation:
@@ -130,7 +130,7 @@ Create a new directory, called media, and change its ownership:
 
 Edit wsgi.py:
 
-    nano /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc/wsgi.py
+    sudo nano /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc/wsgi.py
 
 
 The file must contain:
@@ -205,7 +205,7 @@ Create apache's log directory for NES:
 
 Open the configuration file as follows:
 
-    nano /etc/apache2/sites-available/nes.conf
+    sudo nano /etc/apache2/sites-available/nes.conf
 
 After, insert the following content remembering that the paths provided should be changed according to the configuration used in the installation:
 
@@ -302,9 +302,15 @@ Now, it is necessary to configure local settings, e.g. database configuration. F
  | CONTACT_URL         | https://institution_site.com    |
  | LOGO_INSTITUTION    | logo-institution.png            |
 
+    cd /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc/
+
+    sudo wget https://raw.githubusercontent.com/neuromat/nes/DEV-0.3.0/resources/settings/settings_local_template.py
+    
+    sudo cp settings_local_template.py settings_local.py
+
 Edit settings_local.py and change your settings:
 
-    nano /var/www/sistema-nes/nes/patientregistrationsystem/qdc/qdc/settings_local.py
+    sudo nano /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc/settings_local.py
 
 Insert the logo-institution.png file into /var/www/nes-system/nes/patientregistrationsystem/qdc/static/quiz/imgs folder of NES:
 
