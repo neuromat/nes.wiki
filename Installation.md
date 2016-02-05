@@ -270,7 +270,7 @@ Now, it is necessary to configure local settings, e.g. database configuration. F
  | PASSWORD  | Password database user name  | ne$                   |
  | HOST      | Database host name or IP     | example.server.name   |
 
-For our example, we are going to change the field HOST = "localhost" for testing purposes only.
+For our example, we are going to change the field HOST :: "localhost" for testing purposes only.
 
 * `LIMESURVEY` settings:
 
