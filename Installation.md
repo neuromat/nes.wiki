@@ -357,7 +357,7 @@ To guarantee everything is ok, type again the command below:
 
     python add_initial_data.py
 
-
+Look at [[Script for Creating Initial Data]] to see more details.
 
 #### Loading ICD data
 
@@ -418,12 +418,9 @@ For the changes to take effects, restart Apache running the command:
 
 -  [Apache2 and MOD_WSGI](https://www.digitalocean.com/community/tutorials/how-to-run-django-with-mod_wsgi-and-apache-with-a-virtualenv-python-environment-on-a-debian-vps)
 
-
 -  [Virtual Hosts configuration in the Apache](https://www.digitalocean.com/community/tutorials/how-to-run-django-with-mod_wsgi-and-apache-with-a-virtualenv-python-environment-on-a-debian-vps)
 
-
 -  [Git](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-04)
-
 
 -  [Python-PIP](https://pip.pypa.io/en/latest/installing.html#using-the-installer)
 
@@ -431,5 +428,6 @@ For the changes to take effects, restart Apache running the command:
 
 
 ### Next steps 
-1. [[Script for Creating Initial Data]]
 1. [[Administration Interface]]
+1. [[LimeSurvey Installation| LimeSurvey]]
+1. [[Guidelines to Integrate NES and LimeSurvey]]
