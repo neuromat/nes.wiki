@@ -186,14 +186,16 @@ The file must contain:
             sys.path.append(path)
 
 
-
     os.environ.setdefault("DJANGO_SETTINGS_MODULE", "qdc.settings")
-
 
 
     # Activate virtual env
 
     activate_env=os.path.expanduser("/var/www/nes-system/bin/activate_this.py")
+
+    from django.core.wsgi import get_wsgi_application
+    application = get_wsgi_application()
+
 
 
 Create apache's log directory for NES:
@@ -436,6 +438,8 @@ Edit the following line from file:
 
 Access the project directory (/var/www/nes-system/nes/patientregistrationsystem/qdc/) and run the following command to collect the static files:
 
+    cd /var/www/nes-system/nes/patientregistrationsystem/qdc/
+
     python manage.py collectstatic
 
 
@@ -444,6 +448,8 @@ Access the project directory (/var/www/nes-system/nes/patientregistrationsystem/
 For the changes to take effects, restart Apache running the command:
 
     sudo service apache2 restart
+
+Verify the 
 
 
 #### References
