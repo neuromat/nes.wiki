@@ -270,6 +270,8 @@ Now, it is necessary to configure local settings, e.g. database configuration. F
  | PASSWORD  | Password database user name  | ne$                   |
  | HOST      | Database host name or IP     | example.server.name   |
 
+For our example, we are going to change the field HOST = "localhost" for testing purposes only.
+
 * `LIMESURVEY` settings:
 
  | Fields       | Description                              | Example                                 |
@@ -346,7 +348,8 @@ Activate virtualenv:
     
     source bin/activate
 
-
+Change path to:
+ 
     cd /var/www/nes-system/nes/patientregistrationsystem/qdc
 
 Create tables:
