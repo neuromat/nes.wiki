@@ -358,9 +358,15 @@ Change path to:
 
 Create tables:
 
-    python manage.py syncdb
+    python manage.py syncdb --all
 
-It is going to ask to create a superuser. Answer 'yes' when asked if you want to create one. Enter username or accept the suggestion, and write the password. (maybe it appears an error about creating custom_user, but this is something that won't interrupt your installation. Continue steps below.) 
+It is going to ask to create a superuser. Answer 'yes' when asked if you want to create one. Enter username or accept the suggestion, and write the password. 
+
+    
+    It is important to keep this username and password, because it is going to be the first user of NES.
+    
+
+(maybe it appears an error about creating custom_user, but this is something that won't interrupt your installation. Continue steps below.) 
 
     python manage.py migrate
 
@@ -449,7 +455,24 @@ For the changes to take effects, restart Apache running the command:
 
     sudo service apache2 restart
 
-Verify the 
+Verify NES is working:
+
+    cd /var/www/nes-system/nes/patientregistrationsystem/qdc$
+
+    python manage.py runserver
+
+
+It will appear the following messages, if it is running correctly:
+
+   Validating models...
+
+    0 errors found
+    February 05, 2016 - 18:07:22
+    Django version 1.6.6, using settings 'qdc.settings'
+    Starting development server at http://127.0.0.1:8000/
+    Quit the server with CONTROL-C.
+
+Type CONTROL-C to leave the test.
 
 
 #### References
