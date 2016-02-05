@@ -464,8 +464,7 @@ Verify NES is working:
 
 It will appear the following messages, if it is running correctly:
 
-   Validating models...
-
+    Validating models...
     0 errors found
     February 05, 2016 - 18:07:22
     Django version 1.6.6, using settings 'qdc.settings'
