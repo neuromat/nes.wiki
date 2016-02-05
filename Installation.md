@@ -57,7 +57,7 @@ The PostgreSQL can be installed by downloading the last version from [PostgreSQL
     sudo apt-get update
     sudo apt-get upgrade
     sudo add-apt-repository ppa:pitti/postgresql
-    apt-get install postgresql-9.3
+    sudo apt-get install postgresql-9.3
     sudo apt-get install postgresql-server-dev-9.3
 
 #### Preparation for Psycopg2 installation
