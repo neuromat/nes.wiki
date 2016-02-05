@@ -388,6 +388,7 @@ load-icd-table directory: how to load icd (International classification of disea
 1.  Copy CID-10-CATEGORIAS.CSV and CID-10-SUBCATEGORIAS.CSV to /tmp directory.
 1.  Run the postgres script inside the file cid10_etl.sql in NES database.
 
+Commands to execute steps defined above are:
 
     cd /var/www/nes-system/nes/resources/load-idc-table/
 
@@ -397,10 +398,9 @@ load-icd-table directory: how to load icd (International classification of disea
 
     sudo su - postgres
 
-
 Inside postgres shell:
 
-    psql -d <database_name> -a -f /var/www/nes-system/nes/resources/load-idc-table/cid10_etl.sql
+    psql -d nes -a -f /var/www/nes-system/nes/resources/load-idc-table/cid10_etl.sql
 
 
 If everything ran correctly, you should see the following information:
@@ -408,7 +408,9 @@ If everything ran correctly, you should see the following information:
 ![Screenshot showing the result of running cid10_etl.sql]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/cid10_etl_sql_result.png)
 
+Leave PostgreSQL:
 
+    exit
 
 Next step is [[Script for Creating Initial Data]] 
 
