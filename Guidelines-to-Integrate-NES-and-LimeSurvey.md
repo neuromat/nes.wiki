@@ -11,7 +11,7 @@ Log in as administrator at LimeSurvey/admin page.
 
 Go to LimeSurvey and in `Global Settings` and then `Interfaces` tab:
 
-![LimeSurvey Global Setting](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/global_settings.png)
+![LimeSurvey Global Settings](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/global_settings.png)
 
 At the `RPC interface enabled` option, change to `JSON-RPC` and click the `save settings` button.
 
