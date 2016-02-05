@@ -342,6 +342,8 @@ Create the database, using database user (again, remember to change database nam
 
 Leave PostgreSQL shell and go to terminal:
 
+    exit
+
 Activate virtualenv:
 
     cd /var/www/nes-system/
