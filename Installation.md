@@ -471,7 +471,15 @@ It will appear the following messages, if it is running correctly:
     Starting development server at http://127.0.0.1:8000/
     Quit the server with CONTROL-C.
 
-Type CONTROL-C to leave the test.
+Go to web browser and type:
+
+    http://127.0.0.1:8000/home
+
+And you should see NES login screen.
+
+You can use NES for a while, without changing questionnaires, because LimeSurvey is not installed yet.
+
+Type `CONTROL-C` at the terminal to leave the test.
 
 
 #### References
