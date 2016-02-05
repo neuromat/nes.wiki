@@ -396,6 +396,8 @@ Commands to execute steps defined above are:
 
     unzip CID10CSV.zip
 
+Enter PostgreSQL:
+
     sudo su - postgres
 
 Inside postgres shell:
