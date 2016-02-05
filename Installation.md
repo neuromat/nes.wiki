@@ -41,6 +41,7 @@ Firstly, install Apache 2 using:
 
     apt-get install apache2
 
+If some questions asking to continue, type `yes`.
 
 #### Apache 2 with MOD_WSGI installation
 
@@ -51,6 +52,7 @@ Firstly, install Apache 2 using:
 
 The PostgreSQL can be installed by downloading the last version from [PostgreSQL web site](http://www.postgresql.org/) or via apt-get as follows:
 
+    
     wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | \ ￼sudo apt-key add -
     sudo apt-get update
     sudo add-apt-repository ppa:pitti/postgresql
