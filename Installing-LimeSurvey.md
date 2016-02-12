@@ -1,47 +1,48 @@
 1. Instalação dos pacotes necessários:
 
+    apt-get install apache2 postgresql php5 php5-pgsql php5-gd php5-imap
 
-# apt-get install apache2 postgresql php5 php5-pgsql php5-gd php5-imap
-# sudo php5enmod imap 
-# sudo service apache2 restart 
+    sudo php5enmod imap 
 
-2. Baixar e descompactar o Lime Survey. Verificar a última versão estável em: https://www.limesurvey.org/en/download
+    sudo service apache2 restart 
+
+1. Baixar e descompactar o Lime Survey. Verificar a última versão estável em: https://www.limesurvey.org/en/download
 
 
-# cd /var/www
+    cd /var/www
 
-# wget http://ver_link_da_ultima_versão! 
+    wget http://ver_link_da_ultima_versão! 
 
-# tar xzvf limesurvey_última_versão.tar.gz
+    tar xzvf limesurvey_última_versão.tar.gz
 
-# rm limesurvey_última_versão.tar.gz
+    rm limesurvey_última_versão.tar.gz
 
 
 3. Alterar dono e grupo do diretório limesurvey
 
 
-# chown -R www-data.www-data limesurvey/
+    chown -R www-data.www-data limesurvey/
 
  
 
 4. Alterar permissões de diretórios
 
 
-# chmod -R o-rwx limesurvey/
+    chmod -R o-rwx limesurvey/
 
-# chmod -R 770 limesurvey/application/config/
+    chmod -R 770 limesurvey/application/config/
 
-# chmod -R 770 limesurvey/upload/
+    chmod -R 770 limesurvey/upload/
 
-# chmod -R 770 limesurvey/tmp/
+    chmod -R 770 limesurvey/tmp/
 
 
 5. Criar o usuário que irá administrar a base de dados (este usuário é diferente de um usuário do sistema operacional). Na criação do usuário, após digitar a senha, aparecerão algumas perguntas referentes a permissão deste novo usuário. Você pode responder não (n) para todas.
 
 
-# su - postgres
+    su - postgres
 
-$ createuser nome_usuario --pwprompt --encrypted
+    $ createuser nome_usuario --pwprompt --encrypted
 
 Digite a senha para a nova role: 
 
@@ -57,22 +58,23 @@ A nova role poderá criar novas roles? (s/n) n
 6. Criar o banco de dados que será utilizado pelo limesurvey. Utilizar o usuário criado na etapa anterior como dono deste novo banco (destaque em azul para o nome do usuário).
 
 
-$ createdb nome_do_baco_de_dados --owner=nome_usuario
+    $ createdb nome_do_baco_de_dados --owner=nome_usuario
 
-$ exit
+    $ exit
 
 7. Configuração do apache
 
 
-# cd /etc/apache2/sites-available/
+    cd /etc/apache2/sites-available/
 
-# cp default limesurvey
+    cp default limesurvey.conf
 
+    nano limesurvey.conf
 
 Edite o arquivo limesurvey para que fique da seguinte forma:
 
 
-<VirtualHost *:80>
+    <VirtualHost *:80>
 
 	ServerAdmin seu_email@example.br
 
@@ -137,11 +139,11 @@ Edite o arquivo limesurvey para que fique da seguinte forma:
 8. Ativar a nova página, desativar a página default e recarregar o Apache.
 
 
-# a2ensite limesurvey
+    a2ensite limesurvey
 
-# a2dissite default
+    a2dissite default
 
-# service apache2 reload
+    sudo service apache2 reload
 
 
 9. Configuração via web
