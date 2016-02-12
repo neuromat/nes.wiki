@@ -157,6 +157,11 @@ Usando um navegador, acesse o servidor usando o endereço IP da máquina ou o no
 http://manual.limesurvey.org/Installation_procedure_for_limesurvey_2.0 
 
 
+10. Integração entre LimeSurvey e NES
+
+Neste momento, o LimeSurvey deve estar funcionando. A última etapa da instalação deve ser a configuração do LimeSurvey para funcionar com o NES. Veja a seção [[Guidelines to Integrate NES and LimeSurvey]]] para detalhes.
+
+
 ##############
 
 Etapas para a realização da migração de um servidor para outro:
