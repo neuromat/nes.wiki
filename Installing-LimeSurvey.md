@@ -13,7 +13,7 @@
 
     sudo wget http://ver_link_da_ultima_versão! 
 
-    sudo mv <nomelimesurveytargz>  <nomesurvey.tar.gz>
+    sudo mv `nomelimesurveytargz`  `nomesurvey.tar.gz`
 
     sudo tar xzvf limesurvey_última_versão.tar.gz
 
