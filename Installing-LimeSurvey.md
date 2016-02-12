@@ -6,7 +6,7 @@
 
     sudo service apache2 restart 
 
-1. Baixar e descompactar o Lime Survey. Verificar a última versão estável em: https://www.limesurvey.org/downloads/category/25-latest-stable-release
+1. Baixar e descompactar o LimeSurvey. Verificar a última versão estável em: https://www.limesurvey.org/downloads/category/25-latest-stable-release
 
 
     cd /var/www
@@ -46,15 +46,15 @@
 
     $ createuser nome_usuario --pwprompt --encrypted
 
-Digite a senha para a nova role: 
+    $Digite a senha para a nova role: 
 
-Digite-a novamente: 
+    $Digite-a novamente: 
 
-A nova role poderá criar um super-usuário? (s/n) n
+    $A nova role poderá criar um super-usuário? (s/n) n
 
-A nova role poderá criar bancos de dados? (s/n) n
+    $A nova role poderá criar bancos de dados? (s/n) n
 
-A nova role poderá criar novas roles? (s/n) n
+    $A nova role poderá criar novas roles? (s/n) n
 
 
 6. Criar o banco de dados que será utilizado pelo limesurvey. Utilizar o usuário criado na etapa anterior como dono deste novo banco (destaque em azul para o nome do usuário).
@@ -66,7 +66,7 @@ A nova role poderá criar novas roles? (s/n) n
 
 7. Atualizar settings_local.py
 
-Editar o arquivo settings_local.py e atualizar os settings relativos a LimeSurvey, conforme [[Local Settings File|Installation#local-settings-file]], com as informações de usuário e senha criados acima.
+    Editar o arquivo settings_local.py e atualizar os settings relativos a LimeSurvey, conforme [[Local Settings File|Installation#local-settings-file]], com as informações de usuário e senha criados acima.
 
 
 7. Configuração do apache
@@ -74,11 +74,10 @@ Editar o arquivo settings_local.py e atualizar os settings relativos a LimeSurve
 
     cd /etc/apache2/sites-available/
 
-    cp default limesurvey.conf
-
-    nano limesurvey.conf
+    sudo nano limesurvey.conf
 
 Edite o arquivo limesurvey para que fique da seguinte forma:
+
 
 
     <VirtualHost *:80>
@@ -110,7 +109,6 @@ Edite o arquivo limesurvey para que fique da seguinte forma:
 
 	</Directory>
 
-
 	ScriptAlias /cgi-bin/ /usr/lib/cgi-bin/
 
 	<Directory "/usr/lib/cgi-bin">
@@ -125,9 +123,7 @@ Edite o arquivo limesurvey para que fique da seguinte forma:
 
 	</Directory>
 
-
 	ErrorLog ${APACHE_LOG_DIR}/limesurvey-error.log
-
 
 	# Possible values include: debug, info, notice, warn, error, crit,
 
@@ -135,10 +131,9 @@ Edite o arquivo limesurvey para que fique da seguinte forma:
 
 	LogLevel warn
 
-
 	CustomLog ${APACHE_LOG_DIR}/limesurvey-access.log combined
 
-</VirtualHost>
+    </VirtualHost>
 
 
 
@@ -146,9 +141,9 @@ Edite o arquivo limesurvey para que fique da seguinte forma:
 8. Ativar a nova página, desativar a página default e recarregar o Apache.
 
 
-    a2ensite limesurvey
+    sudo a2ensite limesurvey
 
-    a2dissite default
+    sudo a2dissite default
 
     sudo service apache2 reload
 
