@@ -159,7 +159,7 @@ Edite o arquivo limesurvey para que fique da seguinte forma:
 
 10. Integração entre LimeSurvey e NES
 
-    Neste momento, o LimeSurvey deve estar funcionando. A última etapa da instalação deve ser a configuração do LimeSurvey para funcionar com o NES. Veja a seção [[Guidelines to Integrate NES and LimeSurvey]]] para detalhes.
+    Neste momento, o LimeSurvey deve estar funcionando. A última etapa da instalação deve ser a configuração do LimeSurvey para funcionar com o NES. Veja a seção [[Guidelines to Integrate NES and LimeSurvey]] para detalhes.
 
 
 ##############
