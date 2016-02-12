@@ -1,27 +1,29 @@
 1. Instalação dos pacotes necessários:
 
-    apt-get install apache2 postgresql php5 php5-pgsql php5-gd php5-imap
+    sudo apt-get install apache2 postgresql php5 php5-pgsql php5-gd php5-imap
 
     sudo php5enmod imap 
 
     sudo service apache2 restart 
 
-1. Baixar e descompactar o Lime Survey. Verificar a última versão estável em: https://www.limesurvey.org/en/download
+1. Baixar e descompactar o Lime Survey. Verificar a última versão estável em: https://www.limesurvey.org/downloads/category/25-latest-stable-release
 
 
     cd /var/www
 
-    wget http://ver_link_da_ultima_versão! 
+    sudo wget http://ver_link_da_ultima_versão! 
 
-    tar xzvf limesurvey_última_versão.tar.gz
+    sudo mv <nomelimesurveytargz>  <nomesurvey.tar.gz>
 
-    rm limesurvey_última_versão.tar.gz
+    sudo tar xzvf limesurvey_última_versão.tar.gz
+
+    sudo rm limesurvey_última_versão.tar.gz
 
 
 3. Alterar dono e grupo do diretório limesurvey
 
 
-    chown -R www-data.www-data limesurvey/
+    chown -R www-data:www-data limesurvey/
 
  
 
