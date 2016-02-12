@@ -151,15 +151,15 @@ Edite o arquivo limesurvey para que fique da seguinte forma:
 9. Configuração via web
 
 
-Usando um navegador, acesse o servidor usando o endereço IP da máquina ou o nome dela e complete a instalação conforme mostra a seguinte página: 
+    Usando um navegador, acesse o servidor usando o endereço IP da máquina ou o nome dela e complete a instalação conforme mostra a seguinte página: 
 
 
-http://manual.limesurvey.org/Installation_procedure_for_limesurvey_2.0 
+    http://manual.limesurvey.org/Installation_procedure_for_limesurvey_2.0 
 
 
 10. Integração entre LimeSurvey e NES
 
-Neste momento, o LimeSurvey deve estar funcionando. A última etapa da instalação deve ser a configuração do LimeSurvey para funcionar com o NES. Veja a seção [[Guidelines to Integrate NES and LimeSurvey]]] para detalhes.
+    Neste momento, o LimeSurvey deve estar funcionando. A última etapa da instalação deve ser a configuração do LimeSurvey para funcionar com o NES. Veja a seção [[Guidelines to Integrate NES and LimeSurvey]]] para detalhes.
 
 
 ##############
