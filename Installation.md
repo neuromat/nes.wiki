@@ -358,7 +358,7 @@ Change path to:
 
 ##### IMPORTANT Information:
 
-`Next step is going to ask for username and password. You have to pay attention to this information, because you will use it as the first user of NES.`
+> Next step is going to ask for username and password. You have to pay attention to this information, because you will use it as the first user of NES.
 
 
 Create tables:
@@ -480,7 +480,7 @@ Go to web browser and type:
 
     http://127.0.0.1:8000/home
 
-And you should see NES login screen. Login using information from [[Important Information| Installation#important-information]] section
+And you should see NES login screen. Login using information from [[Important Information| Installation#important-information]] section.
 
 You can use NES for a while, without changing questionnaires, because LimeSurvey is not installed yet.
 
