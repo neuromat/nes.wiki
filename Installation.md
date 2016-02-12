@@ -480,11 +480,11 @@ Go to web browser and type:
 
     http://127.0.0.1:8000/home
 
-And you should see NES login screen. Login using information from [[IMPORTANT-Information]]
+And you should see NES login screen. Login using information from [[Important Information| Installation#important-information]] section
 
 You can use NES for a while, without changing questionnaires, because LimeSurvey is not installed yet.
 
-Type `CONTROL-C` at the terminal to leave the test.
+Type `CONTROL-C` at the terminal to leave the test environment.
 
 
 #### References
