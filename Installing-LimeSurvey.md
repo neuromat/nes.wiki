@@ -23,26 +23,26 @@
 3. Alterar dono e grupo do diretório limesurvey
 
 
-    chown -R www-data:www-data limesurvey/
+    sudo chown -R www-data:www-data limesurvey/
 
  
 
 4. Alterar permissões de diretórios
 
 
-    chmod -R o-rwx limesurvey/
+    sudo chmod -R o-rwx limesurvey/
 
-    chmod -R 770 limesurvey/application/config/
+    sudo chmod -R 770 limesurvey/application/config/
 
-    chmod -R 770 limesurvey/upload/
+    sudo chmod -R 770 limesurvey/upload/
 
-    chmod -R 770 limesurvey/tmp/
+    sudo chmod -R 770 limesurvey/tmp/
 
 
 5. Criar o usuário que irá administrar a base de dados (este usuário é diferente de um usuário do sistema operacional). Na criação do usuário, após digitar a senha, aparecerão algumas perguntas referentes a permissão deste novo usuário. Você pode responder não (n) para todas.
 
 
-    su - postgres
+    sudo su - postgres
 
     $ createuser nome_usuario --pwprompt --encrypted
 
