@@ -356,11 +356,16 @@ Change path to:
  
     cd /var/www/nes-system/nes/patientregistrationsystem/qdc
 
+##### IMPORTANT Information:
+
+`Next step is going to ask for username and password. You have to pay attention to this information, because you will use it as the first user of NES.`
+
+
 Create tables:
 
     python manage.py syncdb --all
 
-It is going to ask to create a superuser. Answer 'yes' when asked if you want to create one. Enter username or accept the suggestion, and write the password. 
+It is going to ask to create a superuser. Answer 'yes' when asked if you want to create one. Enter username or accept the suggestion, write the password and e-mail. 
 
     
     It is important to keep this username and password, because it is going to be the first user of NES.
@@ -434,7 +439,7 @@ Next step is [[Script for Creating Initial Data]]
 
     cd /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc
 
-    nano settings.py
+    nano settings_local.py
 
 
 Edit the following line from file:
@@ -475,7 +480,7 @@ Go to web browser and type:
 
     http://127.0.0.1:8000/home
 
-And you should see NES login screen.
+And you should see NES login screen. Login using information from [[IMPORTANT-Information]]
 
 You can use NES for a while, without changing questionnaires, because LimeSurvey is not installed yet.
 
