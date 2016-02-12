@@ -62,6 +62,11 @@ A nova role poderá criar novas roles? (s/n) n
 
     $ exit
 
+7. Atualizar settings_local.py
+
+Editar o arquivo settings_local.py e atualizar os settings relativos a LimeSurvey, conforme [[Local Settings File|Installation#local-settings-file]], com as informações de usuário e senha criados acima.
+
+
 7. Configuração do apache
 
 
