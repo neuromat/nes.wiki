@@ -7,7 +7,6 @@
     1. [[Guidelines to Integrate NES and LimeSurvey]]
     1. [[How to Integrate NES and LimeSurvey Questionnaire]]
     1. [[Naming Conventions for Question Codes]]
-    1. [[Installing LimeSurvey]]
 1. [[User Guide]] 
     1. [[Participants]]
         1. [[Personal Data]]
