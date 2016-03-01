@@ -126,7 +126,7 @@ Create a new directory, called media, and change its ownership:
     sudo chown -R www-data media
 
 
-### Update apache (development environment)
+### Create wsgi.py file (development environment)
 
 If you are creating a development environment, you have to create the `wsgi.py` file in the sub-directory `qdc` (qdc/wsgi.py) using the code below or downloading [here](https://raw.githubusercontent.com/neuromat/nes/DEV-0.3.0/resources/wsgi/wsgi_dev_template.py) (remembering to rename it to `wsgi.py` on qdc sub-directory):
 
@@ -146,7 +146,7 @@ If you are creating a development environment, you have to create the `wsgi.py` 
     application = get_wsgi_application()
 
 
-### Update apache (production environment)
+### Create wsgi.py file (production environment)
 
 If you are installing in the production environment, you have to create the `wsgi.py` file in the sub-directory `qdc` (qdc/wsgi.py) using the code below or downloading [here](https://raw.githubusercontent.com/neuromat/nes/DEV-0.3.0/resources/wsgi/wsgi_prod_template.py) (remembering to rename it to `wsgi.py` on qdc sub-directory).
 
@@ -194,7 +194,7 @@ The file must contain:
     application = get_wsgi_application()
 
 
-Create apache's log directory for NES:
+#### Create apache's log directory for NES:
 
     cd /var/log/apache2
     sudo mkdir nes
