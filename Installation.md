@@ -128,7 +128,7 @@ Create a new directory, called media, and change its ownership:
 
 ### Update apache (development environment)
 
-If you are creating a development environment, you have to create the `wsgi.file` file in the sub-directory `qdc` (<project_directory>/qdc/wsgi.py) using the code below or downloading [here](https://raw.githubusercontent.com/neuromat/nes/DEV-0.3.0/resources/wsgi/wsgi_dev_template.py)(remembering to rename it to `wsgi.py` on qdc sub-directory):
+If you are creating a development environment, you have to create the `wsgi.py` file in the sub-directory `qdc` (qdc/wsgi.py) using the code below or downloading [here](https://raw.githubusercontent.com/neuromat/nes/DEV-0.3.0/resources/wsgi/wsgi_dev_template.py) (remembering to rename it to `wsgi.py` on qdc sub-directory):
 
     """
     WSGI config for qdc project.
