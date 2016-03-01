@@ -148,7 +148,9 @@ If you are creating a development environment, you have to create the `wsgi.py` 
 
 ### Update apache (production environment)
 
-Edit wsgi.py:
+If you are installing in the production environment, you have to create the `wsgi.py` file in the sub-directory `qdc` (qdc/wsgi.py) using the code below or downloading [here](https://raw.githubusercontent.com/neuromat/nes/DEV-0.3.0/resources/wsgi/wsgi_prod_template.py) (remembering to rename it to `wsgi.py` on qdc sub-directory).
+
+Create/Edit wsgi.py:
 
     sudo nano /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc/wsgi.py
 
