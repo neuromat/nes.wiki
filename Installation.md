@@ -326,7 +326,7 @@ Enter PostgreSQL shell:
 
 Create database user (don't forget to include the correct password and include this same information to settings_local.py, explained above:
 
-    psql -c "CREATE USER user_nes WITH PASSWORD ’ne$’;"
+    psql -c "CREATE USER user_nes WITH PASSWORD 'ne$';"
 
 
 Create the database, using database user (again, remember to change database name and owner in the settings_local.py, if it is different from the below):
