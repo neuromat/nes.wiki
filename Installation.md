@@ -431,7 +431,7 @@ Next step is [[Script for Creating Initial Data]]
 
     cd /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc
 
-    nano settings_local.py
+    sudo nano settings_local.py
 
 
 Edit the following line from file:
