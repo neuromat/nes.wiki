@@ -379,7 +379,7 @@ To guarantee everything is ok, type again the command below:
 
     chmod +x add_initial_data.py
 
-    python add_initial_data.py
+    python manage.py shell < add_initial_data.py
 
 Look at [[Script for Creating Initial Data]] to see more details.
 
