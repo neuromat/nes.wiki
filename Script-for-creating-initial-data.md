@@ -140,7 +140,7 @@ To run the script, you have to run the following commands.
 
 1. Execute the script:
 
-    `python add_initial_data.py`
+    `python manage.py shell < add_initial_data.py`
 
 ### Next step
    [[Administration Interface]]
