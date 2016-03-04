@@ -65,10 +65,6 @@ The PostgreSQL can be installed by downloading the last version from [PostgreSQL
     sudo apt-get build-dep python-psycopg2
     sudo apt-get install libpq-dev python-dev
 
-Don't do this now (it is updated at requirements.txt, below):
-    sudo apt-get install python-psycopg2
-
-
 #### Pip installation
 
 Now, it is necessary to install PIP, the Python packages installer:
