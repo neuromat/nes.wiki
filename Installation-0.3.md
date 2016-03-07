@@ -429,9 +429,7 @@ Next step is [[Script for Creating Initial Data]]
 
     sudo chown -R root static
 
-    cd /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc
-
-    sudo nano settings_local.py
+    sudo nano qdc/settings_local.py
 
 
 Edit the following line from file:
@@ -439,9 +437,7 @@ Edit the following line from file:
     STATIC_ROOT = '/var/www/nes-system/nes/patientregistrationsystem/qdc/static'
 
 
-Access the project directory (/var/www/nes-system/nes/patientregistrationsystem/qdc/) and run the following command to collect the static files:
-
-    cd /var/www/nes-system/nes/patientregistrationsystem/qdc/
+From the project directory, run the following command to collect the static files:
 
     python manage.py collectstatic
 
