@@ -450,7 +450,7 @@ For the changes to take effects, restart Apache running the command:
 
 Verify NES is working:
 
-    cd /var/www/nes-system/nes/patientregistrationsystem/qdc$
+    cd /var/www/nes-system/nes/patientregistrationsystem/qdc
 
     python manage.py runserver
 
