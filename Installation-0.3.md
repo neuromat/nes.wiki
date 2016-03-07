@@ -96,7 +96,7 @@ Next steps will be executed inside virtualenv.
 
 And clone the NES project and checkout the current version:
 
-    sudo git clone -b DEV-0.2.2 https://github.com/neuromat/nes.git
+    sudo git clone -b DEV-0.3.0 https://github.com/neuromat/nes.git
 
 
 Change user owner in order to complete installation:
