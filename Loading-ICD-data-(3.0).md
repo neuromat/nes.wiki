@@ -91,6 +91,7 @@ Deactivate virtualenv:
 1. Update version in English:
 
 
+
 ##### Update for translation
 
 Activate virtualenv:
@@ -105,9 +106,7 @@ Change path to:
 
 Update translation data:
 
-    python manage.py shell
-     > from initial_ICD import import_classification_of_diseases
-     > import_classification_of_diseases("< directory_from_file >/icdClaML2016ens/icdClaML2016ens.xml")
+    python manage.py import_icd --en <directory_from_file>/icdClaML2016ens/icdClaML2016ens.xml
 
 
 Deactivate virtualenv:
