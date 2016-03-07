@@ -49,7 +49,7 @@ Enter PostgreSQL:
 
 Inside postgres shell:
 
-    psql -d nes -a -f /var/www/nes-system/nes/resources/load-idc-table/cid10_etl.sql
+    psql -d nes -a -f /var/www/nes-system/nes/resources/load-idc-table/cid10_etl.txt
 
 
 If everything ran correctly, you should see the following information:
