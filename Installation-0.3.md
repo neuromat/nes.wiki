@@ -309,7 +309,7 @@ Commands to upload file and rename it to settings_local.py are:
 
 Edit settings_local.py and change your settings:
 
-    sudo nano /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc/settings_local.py
+    sudo nano settings_local.py
 
 Insert the logo-institution.png file into /var/www/nes-system/nes/patientregistrationsystem/qdc/static/quiz/imgs folder of NES:
 
