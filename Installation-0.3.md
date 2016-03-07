@@ -85,7 +85,7 @@ Now, it is necessary to install PIP, the Python packages installer:
 
 The virtualenv must be created with the correct python version:
 
-     sudo virtualenv nes-system -p /usr/bin/python2.7
+     sudo virtualenv nes-system -p /usr/bin/python3.4
 
 
 #### NES source-code and additional modules
@@ -148,7 +148,7 @@ If you are installing in the production environment, you have to create the `wsg
 
 Create/Edit wsgi.py:
 
-    sudo nano /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc/wsgi.py
+    sudo nano qdc/wsgi.py
 
 
 The file must contain:
