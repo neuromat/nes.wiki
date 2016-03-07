@@ -21,6 +21,10 @@ Update migrations:
     python manage.py migrate
 
 
+Deactivate virtualenv:
+
+    deactivate
+
 #### Loading ICD data in Portuguese
 
 Go to Github nes/resources/load-idc-table/ directory and see the instructions to load ICD data:
@@ -57,9 +61,27 @@ Leave PostgreSQL:
 
     exit
 
-Update for translation:
+##### Update for translation
+
+Activate virtualenv:
+
+    cd /var/www/nes-system/
+    
+    source bin/activate
+
+Change path to:
+ 
+    cd /var/www/nes-system/nes/patientregistrationsystem/qdc
+
+Update translation data:
 
     python manage.py update_translation_fields
+
+
+Deactivate virtualenv:
+
+    deactivate
+    
 
 #### Loading ICD data in English
 
@@ -68,8 +90,31 @@ Update for translation:
 1. Download the "ICD-10 2016 version" file and unzip it (icdClaML2016ens.xml).
 1. Update version in English:
 
-     python manage.py shell
+
+##### Update for translation
+
+Activate virtualenv:
+
+    cd /var/www/nes-system/
+    
+    source bin/activate
+
+Change path to:
+ 
+    cd /var/www/nes-system/nes/patientregistrationsystem/qdc
+
+Update translation data:
+
+    python manage.py shell
      > from initial_ICD import import_classification_of_diseases
      > import_classification_of_diseases("< directory_from_file >/icdClaML2016ens/icdClaML2016ens.xml")
 
+
+Deactivate virtualenv:
+
+    deactivate
+ 
+
+
+     
 
