@@ -45,8 +45,7 @@ If some questions asking to continue, type `yes`.
 
 #### Apache 2 with MOD_WSGI installation
 
-    sudo apt-get install libapache2-mod-wsgi
-
+    sudo apt-get install libapache2-mod-wsgi-py3
 
 #### PostgreSQL installation
 
@@ -461,6 +460,18 @@ And you should see NES login screen. Login using information from [[Important In
 You can use NES for a while, without changing questionnaires, because LimeSurvey is not installed yet.
 
 Type `CONTROL-C` at the terminal to leave the test environment.
+
+
+#### Configuring Apache Virtual Host
+
+If you want to configure Apache to manage the NES application, you could configure nes.conf as follow:
+
+    sudo nano /etc/apache2/sites-available/nes.conf
+
+Change the ServerName to, e.g.:
+
+    ServerName nes.app
+
 
 
 #### References
