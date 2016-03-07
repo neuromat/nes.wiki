@@ -52,11 +52,6 @@ If some questions asking to continue, type `yes`.
 
 The PostgreSQL can be installed by downloading the last version from [PostgreSQL web site](http://www.postgresql.org/) or via apt-get as follows:
 
-    sudo apt-get install wget ca-certificates
-    wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | \ ￼sudo apt-key add -
-    sudo apt-get update
-    sudo apt-get upgrade
-    sudo add-apt-repository ppa:pitti/postgresql
     sudo apt-get install postgresql-9.3
     sudo apt-get install postgresql-server-dev-9.3
 
@@ -348,32 +343,19 @@ Change path to:
  
     cd /var/www/nes-system/nes/patientregistrationsystem/qdc
 
-##### IMPORTANT Information:
-
-> Next step is going to ask for username and password. You have to pay attention to this information, because you will use it as the first user of NES.
-
-
-Create tables:
-
-    python manage.py syncdb --all
-
-It is going to ask to create a superuser. Answer 'yes' when asked if you want to create one. Enter username or accept the suggestion, write the password and e-mail. 
-
-    
-    It is important to keep this username and password, because it is going to be the first user of NES.
-    
-
-(maybe it appears an error about creating custom_user, but this is something that won't interrupt your installation. Continue steps below.) 
+##### Create tables:
 
     python manage.py migrate
 
 
-To guarantee everything is ok, type again the command below:
+> Next step will ask for username and password. You have to pay attention to this information, because you will use it as the first user of NES. It will be asked the e-mail and password. 
 
-    python manage.py syncdb
+##### Create superuser:
+
+    python manage.py createsuperuser
 
 
-#### Loading initial data to NES database
+#### Loading permissions initial data
 
     cd /var/www/nes-system/nes/patientregistrationsystem/qdc
 
@@ -382,6 +364,12 @@ To guarantee everything is ok, type again the command below:
     python manage.py shell < add_initial_data.py
 
 Look at [[Script for Creating Initial Data]] to see more details.
+
+
+#### Loading NES initial data
+
+    python manage.py loaddata load_initial_data.json
+
 
 #### Loading ICD data
 
