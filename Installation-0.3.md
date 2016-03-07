@@ -167,7 +167,7 @@ The file must contain:
     import site
 
     # Add the site-packages of the chosen virtualenv to work with
-    site.addsitedir('/var/www/nes-system/lib/python2.7/site-packages')
+    site.addsitedir('/var/www/nes-system/lib/python3.4/site-packages')
 
     paths = ['/var/www', '/var/www/nes-system', '/var/www/nes-system/nes', '/var/www/nes-system/nes/patientregistrationsystem', '/var/www/nes-system/nes/patientregistrationsystem/qdc',]
 
@@ -198,10 +198,10 @@ Open the configuration file as follows:
 After, insert the following content remembering that the paths provided should be changed according to the configuration used in the installation:
 
     <VirtualHost *:80>
-           ServerName servername.test
+           ServerName nes.app
            ServerAdmin webmaster@servername.test
            DocumentRoot /var/www/nes-system/nes/patientregistrationsystem/qdc
-           WSGIDaemonProcess qdc python-path=/var/www/nes-system/nes/patientregistrationsystem/qdc:/var/www/nes-system/nes/env/lib/python2.7/site-packages
+           WSGIDaemonProcess qdc python-path=/var/www/nes-system/nes/patientregistrationsystem/qdc:/var/www/nes-system/nes/env/lib/python3.4/site-packages
            WSGIProcessGroup qdc
            WSGIScriptAlias / /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc/wsgi.py
            <Directory "/var/www/nes-system/nes/patientregistrationsystem/qdc/quiz/static">
@@ -209,7 +209,7 @@ After, insert the following content remembering that the paths provided should b
                   Allow from all
            </Directory>
            Alias /static/admin "/var/www/nes-system/nes/patientregistrationsystem/qdc/quiz/admin"
-           <Directory "/usr/lib/python2.7/dist-packages/django/contrib/admin/static/admin">
+           <Directory "/usr/lib/python3.4/dist-packages/django/contrib/admin/static/admin">
                    Order allow,deny
                    Options Indexes
                    Allow from all
@@ -472,6 +472,9 @@ Change the ServerName to, e.g.:
 
     ServerName nes.app
 
+And reload Apache:
+
+    sudo service apache2 reload
 
 
 #### References
