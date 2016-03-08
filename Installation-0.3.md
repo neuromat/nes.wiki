@@ -457,22 +457,6 @@ You can use NES for a while, without changing questionnaires, because LimeSurvey
 
 Type `CONTROL-C` at the terminal to leave the test environment.
 
-
-#### Configuring Apache Virtual Host
-
-If you want to configure Apache to manage the NES application, you could configure nes.conf as follow:
-
-    sudo nano /etc/apache2/sites-available/nes.conf
-
-Change the ServerName to, e.g.:
-
-    ServerName nes.app
-
-And reload Apache:
-
-    sudo service apache2 reload
-
-
 #### References
 
 
