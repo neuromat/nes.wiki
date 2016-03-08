@@ -356,8 +356,6 @@ Change path to:
 
 #### Loading permissions initial data
 
-    cd /var/www/nes-system/nes/patientregistrationsystem/qdc
-
     chmod +x add_initial_data.py
 
     python manage.py shell < add_initial_data.py
