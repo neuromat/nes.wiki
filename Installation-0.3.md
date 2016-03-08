@@ -471,6 +471,21 @@ Type `CONTROL-C` at the terminal to leave the test environment.
 -  [Django installer](https://www.djangoproject.com/download/#.html)
 
 
+#### Configuring hosts files
+
+If you want to configure your server to find NES application, you could configure hosts file as follow:
+
+    sudo nano /etc/hosts
+
+Add a line to map the server to the NES application configured in Apache:
+
+    <IP_server_or_server_name> nes.app
+
+And reload Apache:
+
+    sudo service apache2 reload
+
+
 ### Next steps 
 1. [[Administration Interface]]
 1. [[LimeSurvey Installation| LimeSurvey]]
