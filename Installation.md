@@ -365,7 +365,7 @@ It is going to ask to create a superuser. Answer 'yes' when asked if you want to
 
 (maybe it appears an error about creating custom_user, but this is something that won't interrupt your installation. Continue steps below.) 
 
-    python manage.py migrate
+    python manage.py migrate --all --fake
 
 
 To guarantee everything is ok, type again the command below:
