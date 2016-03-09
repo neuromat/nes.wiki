@@ -198,39 +198,29 @@ Open the configuration file as follows:
 After, insert the following content remembering that the paths provided should be changed according to the configuration used in the installation:
 
     <VirtualHost *:80>
-           ServerName nes.app
-           ServerAdmin webmaster@servername.test
-           DocumentRoot /var/www/nes-system/nes/patientregistrationsystem/qdc
-           WSGIDaemonProcess qdc python-path=/var/www/nes-system/nes/patientregistrationsystem/qdc:/var/www/nes-system/nes/env/lib/python3.4/site-packages
-           WSGIProcessGroup qdc
-           WSGIScriptAlias / /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc/wsgi.py
-           <Directory "/var/www/nes-system/nes/patientregistrationsystem/qdc/quiz/static">
-                  Order allow,deny
-                  Allow from all
-           </Directory>
-           Alias /static/admin "/var/www/nes-system/nes/patientregistrationsystem/qdc/quiz/admin"
-           <Directory "/usr/lib/python3.4/dist-packages/django/contrib/admin/static/admin">
-                   Order allow,deny
-                   Options Indexes
-                   Allow from all
-                   IndexOptions FancyIndexing
-           </Directory>
-           <Directory "/var/www/nes-system/nes/patientregistrationsystem/qdc">
-                   Order allow,deny
-                   Options Indexes
-                   Allow from all
-                   IndexOptions FancyIndexing
-           </Directory>
-           <Directory "/var/www/nes-system/nes/patientregistrationsystem/qdc/media">
-               Order allow,deny
-               Options Indexes
-               Allow from all
-               IndexOptions FancyIndexing
-           </Directory>
-           Alias /static/admin /var/www/nes-system/nes/patientregistrationsystem/qdc/quiz/admin
-           Alias /static/ /var/www/nes-system/patientregistrationsystem/qdc/quiz/static/
-           ErrorLog ${APACHE_LOG_DIR}/nes/ssl_error.log
-           CustomLog ${APACHE_LOG_DIR}/nes/ssl_access.log combined
+    	ServerName nes.app
+    
+    	DocumentRoot /var/www/nes-system/nes/patientregistrationsystem/qdc
+    
+    	<Directory />
+    		Options FollowSymLinks
+    		AllowOverride None
+    	</Directory>
+    
+    	Alias /media/ /var/www/nes-system/nes/patientregistrationsystem/qdc/media/ 
+    
+    	<Directory "/var/www/nes-system/nes/patientregistrationsystem/qdc">
+    		Require all granted
+    	</Directory>
+    
+    	WSGIScriptAlias / /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc/wsgi.py
+    
+    	Alias /static/ /var/www/nes-system/nes/patientregistrationsystem/qdc/static/ 
+    
+    	ErrorLog ${APACHE_LOG_DIR}/nes/ssl_error.log
+    	LogLevel warn
+    	CustomLog ${APACHE_LOG_DIR}/nes/ssl_access.log combined
+    
     </VirtualHost>
 
 
