@@ -1,0 +1,85 @@
+NES offers the possibility of exporting data. This page about export is divided into 5 sections:
+* [[Introduction | Export#introduction]]
+* [[General Information | Export#general-information]]
+* [[Questionnaire Information | Export#questionnaire-information]]
+* [[Participants | Export#participants]]
+* [[Diagnosis | Export#diagnosis]]
+* [[Executing a export | Export#executing-a-export]]
+
+### Introduction
+Export is a way to transfer data from NES and LimeSurvey questionnaires (connected to NES) to files in "csv" (comma separated values) format. A zipped file is created with various types of data, like questionnaire, participant and diagnosis. 
+
+Only users that have [[permission | permissions]] to run export can see this option in the menu. 
+
+![Screenshot showing menu with export option](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/export_menu.png)
+
+Before export runs, it is necessary to select data from participants that will be exported. You see more details on participation selection here.
+
+Data from questionnaire evaluation, participants and diagnosis are offered to export.
+
+### General Information
+In this section, you configure the structure of the directory where questionnaire will be stored, the questionnaire evaluation headings and responses format that will be exported from information at LimeSurvey.
+This options only make sense if you set up at least one questionnaire for exporting.
+
+![Screenshot showing general information for export](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/general_information_export.png)
+
+Directory structure for evaluation questionnaire. You can choose either one or both options checked. You should not leave all the options unchecked.  
+
+A questionnaire evaluation data contains 2 types of information: headings, that are presented in the first line of export, and responses, that contains the lines with the selected fields from questionnaire evaluation. 
+
+There are 3 types of headings:
+* Question code; 
+* Full question text;
+* Abbreviated question text (partial quest text is presented);
+
+Only one choice should be checked.
+
+Responses types for export are:
+* Answer codes;
+* Full answers;
+
+Either one or both options can be checked. You should not leave all the options unchecked.  
+
+### Questionnaire Information
+A list of questionnaires evaluation that contain the information selected from filters (first pages, as shown [[here | Export#introduction]]) that select them is presented. 
+A circle in blue (blue counter) presents the quantity of fields selected in each questionnaire. At the beginning, as there are no elements selected, zero is presented.
+
+![Screenshot showing questionnaire information section](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/questionnaire_information_export.png)
+
+In order to select the fields for specific questionnaire, click the link and a double list with fields appears in the _Fields available_ list. There are many ways to select the fields:
+* double click a specific field from _Fields available_ list;
+* click one field and drag up or down in order to select many continuous fields and proceed with next procedure (item below); 
+* choose field(s) from _Fields available_ list and use the button with left arrow icon () to transfer them to the _Fields chosen_ list. You can choose more than one field by clicking and holding the control(Windows/Linux)/command(Mac) key many times;
+* click the left double arrow () to transfer all fields from _Fields available_ list to _Fields chosen_ list; 
+
+At the same way, you can use right arrow () and right double arrow () to transfer fields from _Fields chosen_ list to  _Fields available_ list. You can also select fields from _Fields chosen_ list using the same mechanism presented above. 
+
+As soon as a new element is inserted/deleted from the _Fields chosen_ list, the blue counter () updates the value. 
+
+
+### Participants
+![Screenshot showing participants section](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/participants_export.png)
+
+At the _Participants_ section, you can select one or more participants fields to be exported. You can use the following procedures to select the fields:
+
+* click one field and drag up or down in order to select many continuous fields;
+* choose more than one field by holding the control(Windows/Linux)/command(Mac) key and clicking each field. You can also unselect the field by clicking a selected field once more.
+
+Please pay attention to not to press and release keys because they are going to be unselected fields.
+
+Not all participant fields are available, because there is worry about data anonymization. 
+
+### Diagnosis
+
+![Screenshot showing diagnosis section](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/diagnosis_export.png)
+
+The same procedure used with Participants list should be used in the Diagnosis list.
+
+
+### Executing a export
+After selecting fields to be exported, click _Run_ button in order to start the process. A zipped file is generated and download to user's machine. This zipped file can contain one or more csv format files.
+
+You can also click _Cancel_ to cancel the export process (only if process has not been started yet).
+
+![Screenshot showing run and cancel buttons to export](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/run_cancel_export.png)
+
