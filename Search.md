@@ -5,19 +5,19 @@ This page about search is divided into the following sections:
 * [[Filtering Gender | Search#filtering-gender]]
 * [[Filtering Marital Status | Search#filtering-marital-status]]
 * [[Filtering Age | Search#filtering-age]]
-* [[Concluding the filtering process | Search#concluding=-the-filtering-process]]
+* [[Concluding the Filtering Process | Search#concluding=-the-filtering-process]]
 
 ### Introduction
 
 With Search, it is possible to filter participant information, such as gender, marital status, and age.
 
-In this version, only export uses this functionality, but others will be using it in the future. 
+In this version of NES, only export uses this functionality, but others will be using it in the future. 
 
 For starting searching, first you have to call the functionality that needs the participants information. For example, you have to click the _Export_ menu item in order to select participants that will be used in the export functionality, as explained at the [[Export]] page.
 
 You can either select all participants or select specific filters from participants.
 
-If you select the _Selected participants_ option, at least one of filters must be selected.  
+If you select the _Selected participants_ option, at least one of the filters must be selected.  
 
 ### Selecting All Participants
 
@@ -49,9 +49,9 @@ If you choose to filter participants' age, then first click the _Age_ checkbox t
 
 ![Screenshot showing selection for age](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/age_selection.png) 
 
-### Concluding the filtering process
-If participants data was filtered, a screen with selected participants is showed (if you chose _All participants_ option, this screen won't appear). 
+### Concluding the Filtering Process
+If participants data was filtered, a screen with selected participants is showed (if you chose _All participants_ option, this screen won't appear). Both of them must contain data.
 
 ![Screenshot showing participants selected](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/selected_participants.png) 
 
-You can click the _Next_ button to go back to the functionality that called Search, or can click the _Previous_ to select data once more. The _Cancel_ button will leave the functionality that called Search and you be redirected to _Home_. 
+You can click the _Next_ button to go back to the functionality that called Search, or can click the _Previous_ button to select data once more. The _Cancel_ button will leave the functionality that called Search and you be redirected to _Home_. 
