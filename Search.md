@@ -44,13 +44,13 @@ You can continue selecting other options or simply click the _Next_ button, as e
 
 
 ### Filtering Age
-If you choose to filter participants' age, then first click the _Age_ checkbox to enable the filter. In the sequence, go to age intervals fields and fill the "age from" (first field) and  the "age to" field (second field).
+If you choose to filter participants' age, then first click the _Age_ checkbox to enable the filter. In the sequence, go to age intervals fields and fill the "age from" (first field) and  the "age to" field (second field). Both of them must contain data.
 
 
 ![Screenshot showing selection for age](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/age_selection.png) 
 
 ### Concluding the Filtering Process
-If participants data was filtered, a screen with selected participants is showed (if you chose _All participants_ option, this screen won't appear). Both of them must contain data.
+If participants data was filtered, a screen with selected participants is showed (if you chose _All participants_ option, this screen won't appear). 
 
 ![Screenshot showing participants selected](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/selected_participants.png) 
 
