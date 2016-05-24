@@ -13,9 +13,11 @@ Only users that have [[permission | permissions]] to run export can see this opt
 
 ![Screenshot showing menu with export option](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/export_menu.png)
 
-Before export runs, it is necessary to select data from participants that will be exported. You see more details on participation selection here.
+Before export runs, it is necessary to select data from participants that will be exported. You see more details on participation selection [[here| search]] .
 
 Data from questionnaire evaluation, participants and diagnosis are offered to export.
+
+![Screenshot showing export screen](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/export_screen.png)
 
 ### General Information
 In this section, you configure the structure of the directory where questionnaire will be stored, the questionnaire evaluation headings and responses format that will be exported from information at LimeSurvey.
@@ -23,7 +25,7 @@ This options only make sense if you set up at least one questionnaire for export
 
 ![Screenshot showing general information for export](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/general_information_export.png)
 
-Directory structure for evaluation questionnaire. You can choose either one or both options checked. You should not leave all the options unchecked.  
+Directory structure for evaluation questionnaire. You can choose either one or both options checked. You should not leave all the options unchecked.  All options are checked, by default.
 
 A questionnaire evaluation data contains 2 types of information: headings, that are presented in the first line of export, and responses, that contains the lines with the selected fields from questionnaire evaluation. 
 
@@ -46,15 +48,17 @@ A circle in blue (blue counter) presents the quantity of fields selected in each
 
 ![Screenshot showing questionnaire information section](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/questionnaire_information_export.png)
 
-In order to select the fields for specific questionnaire, click the link and a double list with fields appears in the _Fields available_ list. There are many ways to select the fields:
+In order to select the fields for specific questionnaire, click the questionnaire link and a double list with fields appears in the _Fields available_ list. There are many ways to select the fields:
 * double click a specific field from _Fields available_ list;
 * click one field and drag up or down in order to select many continuous fields and proceed with next procedure (item below); 
-* choose field(s) from _Fields available_ list and use the button with left arrow icon () to transfer them to the _Fields chosen_ list. You can choose more than one field by clicking and holding the control(Windows/Linux)/command(Mac) key many times;
-* click the left double arrow () to transfer all fields from _Fields available_ list to _Fields chosen_ list; 
+* choose field(s) from _Fields available_ list and use the button with left arrow icon (![Screenshot left arrow](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/questionnaire_left_arrow_export.png)) to transfer them to the _Fields chosen_ list. You can choose more than one field by clicking and holding the control(Windows/Linux)/command(Mac) key many times;
+* click the left double arrow (![Screenshot double left arrow](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/questionnaire_double_left_arrow_export.png)) to transfer all fields from _Fields available_ list to _Fields chosen_ list; 
 
-At the same way, you can use right arrow () and right double arrow () to transfer fields from _Fields chosen_ list to  _Fields available_ list. You can also select fields from _Fields chosen_ list using the same mechanism presented above. 
+![Screenshot showing how to select questionnaire fields](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/questionnaire_selecting_fields_export.png)
 
-As soon as a new element is inserted/deleted from the _Fields chosen_ list, the blue counter () updates the value. 
+At the same way, you can use right arrow (![Screenshot right arrow](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/questionnaire_right_arrow_export.png)) and right double arrow (![Screenshot double right arrow](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/questionnaire_double_right_arrow_export.png)) to transfer fields from _Fields chosen_ list to  _Fields available_ list. You can also select fields from _Fields chosen_ list using the same mechanism presented above. 
+
+As soon as a new element is inserted/deleted from the _Fields chosen_ list, the blue counter (![Screenshot showing blue counter](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/questionnaire_fields_counter_export.png)) updates the value. 
 
 
 ### Participants
