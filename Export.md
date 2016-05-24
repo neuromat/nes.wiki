@@ -1,4 +1,4 @@
-NES offers the possibility of exporting data. This page about export is divided into 5 sections:
+NES offers the possibility of exporting data. This page about export is divided into the following sections:
 * [[Introduction | Export#introduction]]
 * [[General Information | Export#general-information]]
 * [[Questionnaire Information | Export#questionnaire-information]]
@@ -13,7 +13,7 @@ Only users that have [[permission | permissions]] to run export can see this opt
 
 ![Screenshot showing menu with export option](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/export_menu.png)
 
-Before export runs, it is necessary to select data from participants that will be exported. You see more details on participation selection [[here| search]] .
+Before export runs, it is necessary to select data from participants that will be exported. You see more details on participation selection [[Search| search]] .
 
 Data from questionnaire evaluation, participants and diagnosis are offered to export.
 
@@ -62,7 +62,7 @@ As soon as a new element is inserted/deleted from the _Fields chosen_ list, the 
 
 
 ### Participants
-![Screenshot showing participants section](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/participants_export.png)
+![Screenshot showing participants fields section](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/participants_export.png)
 
 At the _Participants_ section, you can select one or more participants fields to be exported. You can use the following procedures to select the fields:
 
@@ -71,11 +71,10 @@ At the _Participants_ section, you can select one or more participants fields to
 
 Please pay attention to not to press and release keys because they are going to be unselected fields.
 
-Not all participant fields are available, because there is worry about data anonymization. 
+Not all participant fields are available, because there is a concern about data anonymization. 
 
 ### Diagnosis
-
-![Screenshot showing diagnosis section](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/diagnosis_export.png)
+![Screenshot showing diagnosis fields section](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/diagnosis_export.png)
 
 The same procedure used with Participants list should be used in the Diagnosis list.
 
@@ -83,7 +82,7 @@ The same procedure used with Participants list should be used in the Diagnosis l
 ### Executing a export
 After selecting fields to be exported, click _Run_ button in order to start the process. A zipped file is generated and download to user's machine. This zipped file can contain one or more csv format files.
 
-You can also click _Cancel_ to cancel the export process (only if process has not been started yet).
+You can also click _Cancel_ button to cancel the export process (only if process has not been started yet).
 
 ![Screenshot showing run and cancel buttons to export](https://raw.githubusercontent.com/neuromat/nes/DEV-0.8.0/resources/run_cancel_export.png)
 
