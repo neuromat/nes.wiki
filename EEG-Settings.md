@@ -1,7 +1,6 @@
-NES allows to register all the information related to settings and parameters of the equipments involving in the acquisition of EEG raw data. This functionality shows five links to include settings about the [[EEG machine | EEG machine]], [[EEG amplifier | EEG amplifier]], [[solution | solution]], [[EEG filter | EEG filter]] and [[EEG electrode layout | EEG electrode layout]] settings. 
+NES allows to register all the information related to settings and parameters of the equipments involving in the acquisition of EEG raw data. This functionality shows five links to add settings about the [[EEG machine | EEG machine]], [[EEG amplifier | EEG amplifier]], [[solution | solution]], [[EEG filter | EEG filter]] and [[EEG electrode layout | EEG electrode layout]] settings. 
 Each EEG setting was based on the Minimum Information guidelines proposed by the Neuroscience community in MINI [Gibson, F. et al: Minimum information about a neuroscience investigation (MINI):electrophysiology. Nat. Precedings. (2008)] and MINEMO [Frishko, G. et al: Minimal Information for Neural Electromagnetic Ontologies (MINEMO): A standards-compliant method for analysis and integration of event related potentials (ERP) data. Standards in genomic sciences. 5.2, 211{223 (2011)]. This guidelines are checklists which define the minimum information a researcher needs to report when publishing the results of an experiment.
 
 ![Screenshot of the screen for creating a EEG setting]
 (https://github.com/neuromat/nes/blob/dev/resources/EEG%20Settings_V0.10.png)
-
 
