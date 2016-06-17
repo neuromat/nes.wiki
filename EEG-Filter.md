@@ -1,0 +1,1 @@
+This setting allow to register the digital filter used in the experiment.
