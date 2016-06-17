@@ -1,0 +1,1 @@
+The EEG settings that all equipments involving in the acquisition of EEG data
