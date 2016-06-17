@@ -1,0 +1,1 @@
+This setting allows to register the solution used in the experiment.
