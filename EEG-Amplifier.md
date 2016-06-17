@@ -1,0 +1,1 @@
+This page allows to register setting about the EEG amplifier used in the experiment.
