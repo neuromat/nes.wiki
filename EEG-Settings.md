@@ -9,7 +9,7 @@ This page about EEG setting offers the possibility of to edit EEG setting name a
 ####Visualizing EEG Setting
 This table allows to add setting and/or delete setting for each item. When a setting was added the table shows the main description about the setting registered. 
 
-![Screenshot of the screen for visualizing a EEG setting]
+
  
 
 
