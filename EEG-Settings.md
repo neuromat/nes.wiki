@@ -4,3 +4,9 @@ Each EEG setting was based on the Minimum Information guidelines proposed by the
 ![Screenshot of the screen for creating a EEG setting]
 (https://github.com/neuromat/nes/blob/dev/resources/EEG%20Settings_V0.10.png)
 
+
+This page about EEG setting offers the possibility of to edit the EEG setting description and to delete the EEG setting registered.
+* [[Editing EEG setting | EEG Setting#editing-EEG-setting]]
+* [[Deleting EEG Setting | EEG Setting#deleting-EEG-setting]]
+
+
