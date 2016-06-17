@@ -1,0 +1,1 @@
+This setting allows to register the EEG machine setting used in the experiment.
