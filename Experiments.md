@@ -2,7 +2,7 @@ NES offers the possibility of creating experiments. This page about experiments 
 * [[Creating and Editing an Experiment | Experiments#creating-and-editing-an-experiment]]
 * [[Visualizing an Experiment | Experiments#visualizing-an-experiment]]
 * [[Groups of Participants | Experiments#group-of-participants]]
-* [[EEG Settings | Experiments#EEG Settings]]
+* [[EEG Settings | Experiments#EEG-settings]]
 * [[Steps for Experimental Protocol | Experiments#steps-for-experimental-protocol]]
 
 #### Creating and Editing an Experiment
