@@ -5,19 +5,30 @@ The electrode layout setting involve the information related to the electrode co
 
 #### Electrode net setting
 This tab allows to register information about the electrode system used in the acquisition of EEG raw data. 
-- Manufacturer: the manufacturer of the electrode system used in this experiment.
+- Manufacturer: the manufacturer of the electrode system used in the experiment.
 - Equipment identification: the name model or type of the electrode used.
-- Electrode localization system: the system of the physical placement and designations of electrodes on the scalp. This system can be standardized (ex. International Federation in Electroencephalography and Clinical Neurophysiology) such as 10-20 system, 10-10 system, 10-5 system or can be proprietary by specific manufacturer.
+- Electrode localization system: the system of the physical placement and designations of electrodes on the scalp. This system can be standardized (ex. International Federation in Electroencephalography and Clinical Neurophysiology) such as 10-20 system, 10-10 system, 10-5 system or can be a proprietary design of a specific manufacturer.
+
+Note: If the wanted manufacturer, identification and/or the electrode localization system do not exist, they should be added in the [[equipment | equipment]] module.
 
 ![Screenshot of the screen for EEG Electrode Layout Setting]
 (https://github.com/neuromat/nes/blob/dev/resources/EEG%20electrodeLayoutSettings_v0.10.png)
 
 #### Electrode position setting
 
+In this tab is possible to see the image map of the electrode system selected and the right side the electrode position used for the experiment. The positions are shown with the specific references label of the system selected.  
+In the editing mode is possible change the electrode position used by clicking in the check box to enable or disable the position selected. The image map will change showing the news choices. 
+
+Note: If the wanted image map does not exist, this should be added in the [[equipment | equipment]] module in the item Electrode Localization System. 
+
 ![Screenshot of the screen for EEG Electrode Layout Setting]
 (https://github.com/neuromat/nes/blob/dev/resources/EEG%20electrode%20position%20v0.10.png)
 
 #### Electrode model setting
+
+This tab shows a list with the electrode positions and the model of electrode used in each position. In the editing mode is possible change the model of a specific electrode.
+
+Note: If the wanted electrode model does not exist, this should be added in the [[equipment | equipment]] module in the item Electrode Model.
 
 ![Screenshot of the screen for EEG Electrode Layout Setting]
 (https://github.com/neuromat/nes/blob/dev/resources/electrode%20model%20setting%20v0.10.png)
