@@ -4,7 +4,7 @@ Each EEG setting was based on the Minimum Information guidelines proposed by the
 ![Screenshot of the screen for creating a EEG setting]
 (https://github.com/neuromat/nes/blob/dev/resources/EEG%20Settings_V0.10.png)
 
-This page about EEG setting offers the possibility of to edit EEG setting name and description and of to delete all EEG setting clicking in the red button 'Delete EEG Setting'. Note that Delete button will eliminate all setting registered.
+This page about EEG setting offers the possibility of to edit EEG setting name and description and add EEG settings or delete all EEG setting for the current experiment, clicking in the red button: 'Delete EEG Setting'. Note that 'Delete EEG Setting' button will eliminate all setting registered in the experiment.
 
 ####Visualizing EEG Setting
 Settings are shown in list form. This form allows to add setting for each item. When a item setting is added the list shows the main description about the setting registered, the item setting also can be deleted at any time. 
