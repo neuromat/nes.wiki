@@ -1,0 +1,1 @@
+This module register all the equipment and material that are involved in the EEG acquisition
