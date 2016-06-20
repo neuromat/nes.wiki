@@ -1,1 +1,7 @@
-This setting allows to register the EEG machine setting used in the experiment.
+This setting allows to register the EEG machine setting used in the experiment. The information that can be registered are:
+* Manufacturer: In this item can be selected the manufacturer of the EEG machine used in the experiment. If the manufacturer does not exist, it must to be added in the Equipment module.
+* Identification: This item refers to the model or name of the system used in the experiment. This item can be filtered by manufacturer. When the identification is selected this form shown the description of the system, the software version and the maximum number of channels that this system allows.
+* Number of channel used: Here is registered the number of channels used in this experiment.
+
+![[Screenshot of the screen for EEG machine settings]]
+()
