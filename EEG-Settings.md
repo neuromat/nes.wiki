@@ -13,7 +13,7 @@ Settings are shown in list form. This form allows to add setting for each item. 
 (https://github.com/neuromat/nes/blob/dev/resources/EEG%20setting%20table.png)
  
 
-
+[[Back to experiments | Experiments]]
 
 
 
