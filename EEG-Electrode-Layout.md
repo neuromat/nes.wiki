@@ -1,5 +1,5 @@
 The electrode layout setting involve the information related to the electrode configuration used in the acquisition of EEG raw data. This settings consists in the following:
-* [[Electrode net setting | Electrode-Layout#electrode-net-setting]]: the type or model of electrode used (ex. headbands and electrode caps, saline-based electrodes, needle electrode etc)
+* [[Electrode net setting | EEG Electrode Layout#electrode-net-setting]]: the type or model of electrode used (ex. headbands and electrode caps, saline-based electrodes, needle electrode etc)
 * The electrode position or localization and 
 * The type or model of the electrode used.
 
