@@ -7,3 +7,5 @@ Note: If the manufacturer and/or Identification does not exist, it must to be ad
 
 ![Screenshot of the screen for EEG machine settings]
 (https://github.com/neuromat/nes/blob/dev/resources/EEG%20machine%20settings.png)
+
+[[Back to EEG Settings | EEG Settings]]
