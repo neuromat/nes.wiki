@@ -4,6 +4,8 @@ The signals need to be amplified to make them compatible with devices such as di
 * Identification: The model name of the amplifier. When the Identification is selected some informations about the amplifier are shown, such as the description and gain.
 * Gain setted: In this item is registered the gain used in the experiment. An amplifier multiplies an input voltage by a constant usually lying in the range of up to 1000000. The amplification factor is referred to as gain and may be expressed as Vout/ Vin. The unit of the gain is the decibel (dB): dB = 20 X log(Vout/Vin).
 
+Note: If the manufacturer and/or Identification does not exist, it must to be added in the [[Equipment | Equipment]] module.
+
 ![Screenshot of the screen for Amplifier settings]
 (https://github.com/neuromat/nes/blob/dev/resources/EEG%20amplifier%20settings%20v0.10.png)
 
