@@ -3,5 +3,5 @@ This setting allows to register the EEG machine setting used in the experiment. 
 * Identification: This item refers to the model or name of the system used in the experiment. This item can be filtered by manufacturer. When the identification is selected this form shown the description of the system, the software version and the maximum number of channels that this system allows.
 * Number of channel used: Here is registered the number of channels used in this experiment.
 
-![[Screenshot of the screen for EEG machine settings]]
+![Screenshot of the screen for EEG machine settings]
 (https://github.com/neuromat/nes/blob/dev/resources/EEG%20machine%20settings.png)
