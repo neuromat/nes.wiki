@@ -7,7 +7,7 @@ Each EEG setting was based on the Minimum Information guidelines proposed by the
 This page about EEG setting offers the possibility of to edit EEG setting name and description and of to delete all EEG setting clicking in the red button 'Delete EEG Setting'. Note that Delete button will eliminate all setting registered.
 
 ####Visualizing EEG Setting
-This table allows to add setting and/or delete setting for each item. When a setting was added the table shows the main description about the setting registered. 
+Settings are shown in list form. This form allows to add setting for each item. When a item setting is added the list shows the main description about the setting registered, the item setting also can be deleted at any time. 
 
 ![Screenshot of the screen for visualizing EEG settings]
 (https://github.com/neuromat/nes/blob/dev/resources/EEG%20setting%20table.png)
