@@ -19,6 +19,7 @@
     1. [[Studies]] 
         1. [[Experiments]] 
             1. [[Group of Participants]]
+            1. [[EEG Settings]]
             1. [[Managing Steps for Experimental Protocol]]
             1. [[Configuring an Experimental Protocol]]
     1. [[Questionnaires]] 
