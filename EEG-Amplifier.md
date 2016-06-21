@@ -15,7 +15,7 @@ For adding a new EEG machine you can insert the following information:
 * Identification: the name of the model of the EEG amplifier. This information is mandatory.
 * Description: some information about the EEG amplifier.
 * Serial number: the serial number of the equipment.
-* Gain: .
+* Gain: in this field is registered the gain by default used by this amplifier.
 
 (https://github.com/neuromat/nes/blob/dev/resources/eeg%20amplifier%20edit%20v0.10.png)
 
