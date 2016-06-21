@@ -1,4 +1,10 @@
-This page allows to register information about the amplifier equipment used in the experiment.
+In this page can be registered information about the EEG amplifier used in any experiment. This page offers the following functionalities:
+
+* [[View the list of EEG amplifier | EEG amplifier#view-the-list-of-eeg-amplifier ]]
+* [[Create EEG amplifier | EEG amplifier#create-eeg-amplifier ]]
+
+#### View the list of EEG amplifier
+This page shows the list of EEG amplifier contemplated by NES. By clicking a item of the list you can edit this item.
 
 ![Screenshot from the screen EEG amplifier list]
 (https://github.com/neuromat/nes/blob/dev/resources/eegamplifier%20list%20v0.10.png)
