@@ -1,0 +1,1 @@
+This page allows to register information about the amplifier equipment used in the experiment.
