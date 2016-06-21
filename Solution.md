@@ -1,8 +1,8 @@
 This page allows to register information about the solution used in the EEG experiment
 In this page can be registered information about the EEG amplifier used in any experiment. This page offers the following functionalities:
 
-* [[View the list of Solutions | Solutions#view-the-list-of-solutions ]]
-* [[Insert Solution | Solutions#insert-solutions ]]
+* [[View the list of Solutions | Solution#view-the-list-of-solutions ]]
+* [[Insert Solution | Solution#insert-solutions ]]
 
 #### View the list of Solutions
 This page shows the list of Solutions contemplated by NES. By clicking a item of the list you can edit this item.
