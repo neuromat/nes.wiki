@@ -1,4 +1,4 @@
-This module allows to register all the equipment and material that are involved in the EEG acquisition. 
+This module allows to register all the equipments and materials that are involved in the EEG experiment. The information that can be registered are:
 
 * [[Manufacturer | Manufacturer]]
 * [[EEG machine | EEG Machine]]
