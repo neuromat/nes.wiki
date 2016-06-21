@@ -30,7 +30,7 @@
         1. [[EEG Machine]]
         1. [[EEG Amplifier]]
         1. [[Solution]]
-        1. [[Manufacturer]]
+        1. [[Filter Type]]
         1. [[Electrode Localization System]]
         1. [[Electrode Model]]
         1. [[Material]]
