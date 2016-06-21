@@ -1,4 +1,5 @@
-NES allows to register all the information related to settings and parameters of the equipments and materials involving in the acquisition of EEG raw data. This functionality shows a list with five links to add settings:
+NES allows to register all the information related to settings and parameters of the equipments and materials involving in the acquisition of EEG raw data. The settings that are contemplated in this functionality are:
+
 * [[EEG machine | EEG machine Settings]] 
 * [[EEG amplifier | EEG amplifier Settings]] 
 * [[Solution | Solution Settings]]
