@@ -11,7 +11,8 @@ This page shows the list of EEG machine contemplated by NES. By clicking a item 
 
 
 #### Create EEG machine
-For adding a new EEG machine you can insert the following information:
+To add a new EEG machine, you must record the following information:
+
 * Manufacturer: the name of the EEG machine manufacturer. This information is mandatory.
 * Identification: the name of the model of the EEG machine. This information is mandatory.
 * Description: some information about the EEG machine.
