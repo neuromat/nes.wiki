@@ -12,7 +12,7 @@ This page shows the list of EEG amplifier contemplated by NES. By clicking a ite
 #### Add EEG amplifier
 For adding a new EEG amplifier, it needed to register the following information:
 
-* Manufacturer: the name of the EEG amplifier manufacturer. This information is mandatory.
+* [[Manufacturer | Manufacturer]]: the name of the EEG amplifier manufacturer. This information is mandatory.
 * Identification: the name of the model of the EEG amplifier. This information is mandatory.
 * Description: some information about the EEG amplifier.
 * Serial number: the serial number of the equipment.
