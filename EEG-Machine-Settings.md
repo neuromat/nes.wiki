@@ -1,6 +1,6 @@
 NES allows to register the EEG machine settings used in the experiment. The information that can be registered are:
 * [[Manufacturer | Manufacturer]]: the manufacturer of the EEG machine used in the experiment. 
-* Identification: This information refers to the model or name of the system used in the experiment. This item can be filtered by manufacturer. When the identification is selected this form shown the description of the system, the software version and the maximum number of channels that this system allows.
+* [[Identification | EEG Machine]]: This information refers to the model or name of the EEG system used in the experiment. Its can be filtered by manufacturer. When the identification is selected this form shown the description of the EEG system, the software version and the maximum number of channels that this system allows.
 * Number of channel used: the number of channels used in this experiment.
 
 Note: If the manufacturer and/or Identification does not exist, it must to be added in the [[Equipment | Equipment]] module.
