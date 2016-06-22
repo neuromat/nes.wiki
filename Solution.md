@@ -15,7 +15,7 @@ For adding a new solution, it needed to register the following information:
 
 * Name: the name of the solution. This information is mandatory.
 * Components: the information about the components of the solution.
-* Manufacturer: the name of the manufacturer of the solution. This information is mandatory.
+* [[Manufacturer | Manufacturer]]: the name of the manufacturer of the solution. This information is mandatory.
 
 ![Screenshot from screen Solution create/edit]
 (https://github.com/neuromat/nes/blob/dev/resources/Solution%20edit%20v0.10.png)
