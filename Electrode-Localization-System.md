@@ -2,7 +2,7 @@ NES allows to register the system of the placement where the electrode are local
 On this page can be registered information about the Electrode Localization System used in the acquisition of EEG raw data. This page offers the following functionalities:
 
 * [[View the list of electrode localization system | Electrode Localization System#view-the-list-of-electrode-localization-system]]
-* [[Add electrode localization system | Electrode Localization System#insert-electrode-localization-system]]
+* [[Add electrode localization system | Electrode Localization System#add-electrode-localization-system]]
 
 #### View the list of electrode localization system
 
