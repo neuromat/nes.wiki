@@ -16,7 +16,7 @@ For adding a new electrode model, it needed to register the following informatio
 
 * Name: the name of the electrode model. This information is mandatory.
 * Description: some description about the electrode model registered.
-* Usability: this information refer if the electrode model is reusable or disposable.
+* Usability: if the electrode model is reusable or disposable.
 * [[Material | Material]]: the kind of material of the model.
 * Impedance: the default impedance of the electrode model registered.
 
