@@ -2,7 +2,7 @@ NES allows to register information about the solution used in the EEG experiment
 On this page can be registered information about of the solutions used in any experiment. This page offers the following functionalities:
 
 * [[View the list of Solutions | Solution#view-the-list-of-solutions ]]
-* [[Insert Solution | Solution#insert-solution ]]
+* [[Add Solution | Solution#add-solution ]]
 
 #### View the list of Solutions
 This page shows the list of solutions contemplated by NES. By clicking a item of the list you can edit this item.
@@ -10,7 +10,7 @@ This page shows the list of solutions contemplated by NES. By clicking a item of
 ![Screenshot from screen Solution list]
 (https://github.com/neuromat/nes/blob/dev/resources/Solution%20list%20v0.10.png)
 
-#### Insert Solution
+#### Add Solution
 For adding a new solution, it needed to register the following information:
 
 * Name: the name of the solution. This information is mandatory.
