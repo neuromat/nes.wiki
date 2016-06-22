@@ -11,11 +11,11 @@ This page shows the list of Solutions contemplated by NES. By clicking a item of
 (https://github.com/neuromat/nes/blob/dev/resources/Solution%20list%20v0.10.png)
 
 #### Insert Solution
-For adding a new solution, you can insert the following information:
+To add a new solution, you must record the following information:
 
 * Name: the name of the solution. This information is mandatory.
-* Components: the information about the components of the solutions.
-* Manufacturer: the manufacturer of the solution. This information is mandatory.
+* Components: the information about the components of the solution.
+* Manufacturer: the name of the manufacturer of the solution. This information is mandatory.
 
 ![Screenshot from screen Solution create/edit]
 (https://github.com/neuromat/nes/blob/dev/resources/Solution%20edit%20v0.10.png)
