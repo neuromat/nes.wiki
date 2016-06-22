@@ -33,8 +33,7 @@ On this page is possible to edit the name and description of the current EEG set
 When a EEG setting is added, the list shows the main informations about the EEG setting registered. A specific EEG setting also can be deleted at any time. 
 
 ![Screenshot of the screen for visualizing EEG settings]
-(https://github.com/neuromat/nes/blob/dev/resources/EEG%20setting%20table.png)
- 
+(https://github.com/neuromat/nes/blob/dev/resources/EEG%20setting%20view%20v0.10.png)
 
 [[Back to experiments | Experiments]]
 
