@@ -28,7 +28,7 @@ Note: If the wanted image map does not exist, this should be added in the [[equi
 
 This tab shows a list with the electrode positions and the model of electrode used in each position. In the editing mode is possible change the model of a specific electrode.
 
-Note: If the wanted electrode model does not exist, this should be added in the [[equipment | equipment]] module in the item Electrode Model.
+Note: If the wanted electrode model does not exist, this should be added in the [[equipment | equipment]] module in the item [[Electrode Model | Electrode Model]].
 
 ![Screenshot of the screen for EEG Electrode Layout Setting]
 (https://github.com/neuromat/nes/blob/dev/resources/electrode%20model%20setting%20v0.10.png)
