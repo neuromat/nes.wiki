@@ -16,7 +16,5 @@ This page shows the list of electrode net contemplated by NES. By clicking a ite
 ![Screenshot from screen Electrode net insert]
 (https://github.com/neuromat/nes/blob/dev/resources/electrode%20net%20insert%20v0.10.png)
 
-![Screenshot from screen Electrode net edit]
-(https://github.com/neuromat/nes/blob/dev/resources/electrode%20position%20edit%20v0.10.png)
 
 [[Back to Equipment | Equipment]]
