@@ -1,4 +1,4 @@
-NES allows to register information about of model of the electrode or set of electrode used in the acquisition of EEG raw data.
+NES allows to register information about the model of the electrode or set of electrodes used in the acquisition of EEG raw data.
 On this page can be registered information about the Electrode Model used in the acquisition of EEG raw data. This page offers the following functionalities:
 
 * [[View the list of electrode model | Electrode Model#view-the-list-of-electrode-model]]
