@@ -1,7 +1,7 @@
-In this page can be registered information about the EEG amplifier used in any experiment. This page offers the following functionalities:
+On this page can be registered information about the EEG amplifier used in any experiment. This page offers the following functionalities:
 
 * [[View the list of EEG amplifier | EEG amplifier#view-the-list-of-eeg-amplifier ]]
-* [[Create EEG amplifier | EEG amplifier#create-eeg-amplifier ]]
+* [[Add EEG amplifier | EEG amplifier#add-eeg-amplifier ]]
 
 #### View the list of EEG amplifier
 This page shows the list of EEG amplifier contemplated by NES. By clicking a item of the list you can edit this item.
@@ -9,8 +9,8 @@ This page shows the list of EEG amplifier contemplated by NES. By clicking a ite
 ![Screenshot from the screen EEG amplifier list]
 (https://github.com/neuromat/nes/blob/dev/resources/eegamplifier%20list%20v0.10.png)
 
-#### Create EEG amplifier
-To add a new EEG amplifier, you must record the following information:
+#### Add EEG amplifier
+For adding a new EEG amplifier, it needed to register the following information:
 
 * Manufacturer: the name of the EEG amplifier manufacturer. This information is mandatory.
 * Identification: the name of the model of the EEG amplifier. This information is mandatory.
