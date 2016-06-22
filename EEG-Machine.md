@@ -13,7 +13,7 @@ This page shows the list of EEG machine contemplated by NES. By clicking a item 
 #### Add EEG machine
 For adding a new EEG machine, it needed to register  the following information:
 
-* Manufacturer: the name of the EEG machine manufacturer. This information is mandatory.
+* [[Manufacturer | Manufacturer]]: the name of the EEG machine manufacturer. This information is mandatory.
 * Identification: the name of the model of the EEG machine. This information is mandatory.
 * Description: some information about the EEG machine.
 * Serial number: the serial number of the equipment.
