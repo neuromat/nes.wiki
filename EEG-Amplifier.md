@@ -10,7 +10,8 @@ This page shows the list of EEG amplifier contemplated by NES. By clicking a ite
 (https://github.com/neuromat/nes/blob/dev/resources/eegamplifier%20list%20v0.10.png)
 
 #### Create EEG amplifier
-For adding a new EEG amplifier you can insert the following information:
+To add a new EEG amplifier, you must record the following information:
+
 * Manufacturer: the name of the EEG amplifier manufacturer. This information is mandatory.
 * Identification: the name of the model of the EEG amplifier. This information is mandatory.
 * Description: some information about the EEG amplifier.
