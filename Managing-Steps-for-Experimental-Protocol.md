@@ -1,4 +1,4 @@
-An experimental protocol is composed of steps. This page is about different types of steps and how to manage them. It is divided into 7 sections:
+An experimental protocol is composed of steps and set of steps. This page is about the different types of steps and how to manage them. It is divided these sections:
 * [[List of Steps | Managing-Steps-for-Experimental-Protocol#list-of-steps]]
 * [[Instruction | Managing-Steps-for-Experimental-Protocol#instruction]]
 * [[Pause | Managing-Steps-for-Experimental-Protocol#pause]]
@@ -6,6 +6,8 @@ An experimental protocol is composed of steps. This page is about different type
 * [[Set of Steps | Managing-Steps-for-Experimental-Protocol#set-of-steps]]
 * [[Stimulus | Managing-Steps-for-Experimental-Protocol#stimulus]]
 * [[Task for the Experimenter or Task for the Subject| Managing-Steps-for-Experimental-Protocol#task-for-the-experimenter-or-task-for-the-subject]]
+* EEG
+* EMG
 
 #### List of Steps
 All the steps already created for specifying the protocols of the experiments are listed when you click the _Manage_ button while visualizing an [[experiment | Experiments]]. Steps that are still not in use anywhere in the experiment are also listed.
