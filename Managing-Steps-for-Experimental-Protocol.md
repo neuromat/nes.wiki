@@ -6,8 +6,8 @@ An experimental protocol is composed of steps and set of steps. This page is abo
 * [[Set of Steps | Managing-Steps-for-Experimental-Protocol#set-of-steps]]
 * [[Stimulus | Managing-Steps-for-Experimental-Protocol#stimulus]]
 * [[Task for the Experimenter or Task for the Subject| Managing-Steps-for-Experimental-Protocol#task-for-the-experimenter-or-task-for-the-subject]]
-* EEG
-* EMG
+* [[EEG| Managing-Steps-for-Experimental-Protocol#eeg]]
+* [[EMG| Managing-Steps-for-Experimental-Protocol#emg]]
 
 #### List of Steps
 All the steps already created for specifying the protocols of the experiments are listed when you click the _Manage_ button while visualizing an [[experiment | Experiments]]. Steps that are still not in use anywhere in the experiment are also listed.
