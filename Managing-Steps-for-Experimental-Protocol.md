@@ -65,3 +65,8 @@ Both a _task for the experimenter_ or a _task for the subject_ contains:
 * A duration.
 
 ![Screenshot of the screen for creating a new task or updating an existing task](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_task_for_the_experimenter.png)
+
+#### EEG
+
+#### EMG
+
