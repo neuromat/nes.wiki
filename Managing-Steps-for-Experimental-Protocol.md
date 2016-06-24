@@ -10,7 +10,7 @@ An experimental protocol is composed of steps and set of steps. This page is abo
 * [[EMG| Managing-Steps-for-Experimental-Protocol#emg]]
 
 #### List of Steps
-All the steps already created for specifying the protocols of the experiments are listed when you click the _Manage_ button while visualizing an [[experiment | Experiments]]. Steps that are still not in use anywhere in the experiment are also listed.
+All the steps already created for specifying the protocols of the experiments are listed when you click the _Manage_ button while visualising an [[experiment | Experiments]]. Steps that are still not in use anywhere in the experiment are also listed.
 
 ![Screenshot of the screen for listing the steps available for use in the protocols of an experiment](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/list_of_steps.png)
 
@@ -68,5 +68,19 @@ Both a _task for the experimenter_ or a _task for the subject_ contains:
 
 #### EEG
 
+A _EEG_ step represents that a [[Electroencephalography| https://en.wikipedia.org/wiki/Electroencephalography]] will be performed in this moment of the experiment. The setting of this step must be registered previously and defines how all EEG equipment are configured. An EEG step contains:
+* An identification (required);
+* A duration;
+* A description;
+* An EEG setting (required).
+
+![Screenshot of the screen for creating a new EEG step](https://raw.githubusercontent.com/neuromat/nes/dev/resources/edit_eeg_step.png)
+
 #### EMG
 
+A _EMG_ step represents that a [[Electromyography| https://en.wikipedia.org/wiki/Electromyography]] will be performed in this moment of the experiment. An EMG step contains:
+* An identification (required);
+* A duration;
+* A description.
+
+![Screenshot of the screen for creating a new EMG step](https://raw.githubusercontent.com/neuromat/nes/dev/resources/edit_emg_step.png)
