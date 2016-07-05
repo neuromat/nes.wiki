@@ -59,6 +59,8 @@ Six groups are created (translations of the group names are shown in parentheses
 * _Export participant_
 * _Export medical record_
 * _Export entrance questionnaire response_
+* _View sensitive participant data_
+* _Register equipment_
 
 Then, the script creates options related to fields that describe a participant. This is done for 9 sets of options (translations of the options are shown between parenthesis):
 
