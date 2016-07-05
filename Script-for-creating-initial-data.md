@@ -52,10 +52,15 @@ Six groups are created (translations of the group names are shown in parentheses
 * _Add participant to a group_
 * _Change subject of a group_
 * _Delete participant from a group_
+* _Register equipment_
 
 **Pesquisador sênior** (Senior researcher):
 * Same permissions from a junior researcher
 * _Change research project belonging to others_
+* _Export participant_
+* _Export medical record_
+* _Export entrance questionnaire response_
+* _View sensitive participant data_
 
 Then, the script creates options related to fields that describe a participant. This is done for 9 sets of options (translations of the options are shown between parenthesis):
 
