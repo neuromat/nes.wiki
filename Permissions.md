@@ -12,8 +12,11 @@ A permission is a binary (yes/no) flag designating whether you may perform a cer
 * _Change participant_
 * _View participant_
 * _Delete participant_
+* _Export participant_
+* _View sensitive participant data_
 * _Add medical record data_
 * _View medical record data_
+* _Export medical record_
 * _View lists of questionnaires_
 * _Add questionnaires_
 * _Change questionnaires_
@@ -22,6 +25,7 @@ A permission is a binary (yes/no) flag designating whether you may perform a cer
 * _Change entrance questionnaire response_
 * _View entrance questionnaire response_
 * _Delete entrance questionnaire response_
+* _Export entrance questionnaire response_
 * _Add research project_
 * _Change research project_
 * _View research project_
@@ -37,6 +41,7 @@ A permission is a binary (yes/no) flag designating whether you may perform a cer
 * _Change subject of a group_
 * _Delete participant from a group_
 * _Change research project belonging to others_
+* _Register equipment_
 
 #### Group of Users / Roles
 To easily apply permissions to more than one user, the administrator of NES can create groups of users. Using groups, instead of applying individual permissions directly to users, the administrator applies permissions to groups and include users in one or more groups. This way, if the group has a certain permission and a user is in this group, s/he will also have this permission.
