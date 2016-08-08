@@ -1,6 +1,7 @@
 #### Important technical information
 
 Before you start, you have to consider some settings that are assumed as installed. 
+
 These are suggestions only, and you can change to your specific installation.
 
 NES root directory: `/var/www/`
