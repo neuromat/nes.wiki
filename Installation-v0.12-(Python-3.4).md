@@ -41,7 +41,7 @@ Firstly, install Apache 2 using:
 
     sudo apt-get install apache2
 
-If some questions asking to continue, type `yes`.
+If some questions asking to continue, type 'yes'.
 
 #### Apache 2 with MOD_WSGI installation
 
@@ -54,10 +54,14 @@ The PostgreSQL can be installed by downloading the last version from [PostgreSQL
     sudo apt-get install postgresql-9.3
     sudo apt-get install postgresql-server-dev-9.3
 
+If some questions asking to continue, type 'yes'.
+
 #### Preparation for Psycopg2 installation
 
     sudo apt-get build-dep python-psycopg2
     sudo apt-get install libpq-dev python-dev
+
+If some questions asking to continue, type 'yes'.
 
 #### Pip installation
 
@@ -65,11 +69,13 @@ Now, it is necessary to install PIP, the Python packages installer:
 
     sudo apt-get install python-pip
 
+If some questions asking to continue, type 'yes'.
 
 #### Git installation 
 
     sudo apt-get install git
 
+If some questions asking to continue, type 'yes'.
 
 #### Virtualenv installation
 
@@ -96,7 +102,7 @@ Next steps will be executed inside virtualenv.
 
 And clone the NES project and checkout the current version:
 
-    sudo git clone -b DEV-0.3.0 https://github.com/neuromat/nes.git
+    sudo git clone -b TAG-0.12.0 https://github.com/neuromat/nes.git
 
 
 Change user owner in order to complete installation:
@@ -246,7 +252,7 @@ Now, it is necessary to configure local settings, e.g. database configuration. F
  | NAME      | Database name                | nes                   |
  | USER      | Database user name           | user_nes              |
  | PASSWORD  | Password database user name  | ne$                   |
- | HOST      | Database host name or IP     | example.server.name   |
+ | HOST      | Database host name or IP     | localhost             |
 
 For our example, we are going to change the field HOST :: "localhost" for testing purposes only.
 
@@ -287,11 +293,11 @@ Commands to upload file and rename it to settings_local.py are:
 
     cd /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc/
 
-    sudo wget https://raw.githubusercontent.com/neuromat/nes/DEV-0.3.0/resources/settings/settings_local_template.py
+    sudo wget https://raw.githubusercontent.com/neuromat/nes/TAG-0.12.0/resources/settings/settings_local_template.py
     
     sudo cp settings_local_template.py settings_local.py
 
-Edit settings_local.py and change your settings:
+Edit settings_local.py and change your settings (as the example show in the previous table):
 
     sudo nano settings_local.py
 
@@ -393,8 +399,6 @@ If everything ran correctly, you should see the following information:
 Leave PostgreSQL:
 
     exit
-
-Next step is [[Script for Creating Initial Data]] 
 
 #### Managing static directory
 
