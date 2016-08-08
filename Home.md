@@ -6,7 +6,7 @@ The Research, Innovation and Dissemination Center for Neuromathematics (CEPID Ne
 This documentation is divided in 4 parts:
 
 1. [[Installation]]: Shows the step-by-step required to install NES in a new server;
-1. [[Installation 0.3]]: Shows the step-by-step required to install NES 0.3 in a new server;
+1. [[Installation v0.3]]: Shows the step-by-step required to install NES 0.3 in a new server;
 1. [[Installation (Python 3.4)]]: Shows the step-by-step required to install NES in a new server;
 1. [[LimeSurvey]]: Explains how LimeSurvey, an open source system for online question-and-answer surveys, can be used in a way that allows integration with NES;
 1. [[User Guide]]: Explains the utility and how to use the functionalities of NES;
