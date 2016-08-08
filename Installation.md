@@ -2,7 +2,7 @@
 
 Before you start, you have to consider some settings that are assumed as installed. 
 
-These are suggestions only, and you can change to your specific installation.
+The next information are suggestions only, and you can change to your specific installation.
 
 NES root directory: `/var/www/`
 We think it is important to include a virtualenv () in order to isolate the environment for NES and ensure that it will not interfere in other configurations that the machine already has.
