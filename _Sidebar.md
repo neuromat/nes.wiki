@@ -28,7 +28,7 @@
     1. [[Equipment]]
         1. [[Manufacturer]]
         1. [[EEG Machine]]
-        1. [[EEG Amplifier]]
+        1. [[Amplifier]]
         1. [[Solution]]
         1. [[Filter Type]]
         1. [[Electrode Localization System]]
