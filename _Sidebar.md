@@ -31,7 +31,7 @@
         1. [[Amplifier]]
         1. [[Solution]]
         1. [[Filter Type]]
-        1. [[Electrode Localization System]]
+        1. [[EEG Electrode Localization System]]
         1. [[Electrode Model]]
         1. [[Material]]
         1. [[Electrode net]]
