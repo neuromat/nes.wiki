@@ -115,6 +115,20 @@ After download the source-code, install the additional python packages using the
     cd nes/patientregistrationsystem/qdc/
     pip install -r requirements.txt
 
+
+Now you need to install the NWB package, that is installed from the source-code:
+
+    cd ../../..
+    git clone https://github.com/AllenInstitute/nwb-api.git
+    cd nwb-api/ainwb
+    python setup.py install
+
+
+And come back to NES directory:
+
+    cd ../../nes/patientregistrationsystem/qdc/
+
+
 Create a new directory, called media, and change its ownership:
 
     mkdir media
