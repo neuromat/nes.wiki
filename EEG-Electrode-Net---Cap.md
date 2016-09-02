@@ -1,8 +1,8 @@
 NES allows to register information about of the electrodes or set of electrodes used in the acquisition of EEG raw data. On this page is possible to register for each kind of electrode (individual or cap) its [[manufacturer | Manufacturer]], identification, description, serial number, the type or [[model of the electrode | Electrode Model]], the [[system localization | EEG Electrode Localization System]] used and if a cap is used.
 This page offers the following functionalities:
 
-* [[View the list of electrode net | Electrode Net#view-the-list-of-electrode-net]]
-* [[Add electrode net | Electrode Net#add-electrode-net]]
+* [[View the list of electrode net | EEG Electrode Net / Cap#view-the-list-of-electrode-net]]
+* [[Add electrode net | EEG Electrode Net / Cap#add-electrode-net]]
 
 #### View the list of electrode net
 
