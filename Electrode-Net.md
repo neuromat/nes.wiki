@@ -21,6 +21,8 @@ For adding a new electrode net, it needed to register the following information:
 * [[Electrode model default | Electrode Model]] : the electrode model by default of the electrode net registered. This information is mandatory.
 * [[Localization system | EEG Electrode Localization System]]: the name of the system of localization used by this electrode net.
 * Is a cap: information about if the electrode net registered is a cap (checked) or a set of individual electrodes (no checked).
+* Material: this information appear if 'Is a cap' is selected. Here adds the material in which the cap is made.
+* Size: information about the size of the cap (ex. adult, medium, small)
 
 ![Screenshot from screen Electrode net insert]
 (https://github.com/neuromat/nes/blob/master/resources/eeg_electrodenet_add_v1.0.png)
