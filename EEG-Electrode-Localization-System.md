@@ -29,7 +29,7 @@ After adding an electrode localization system, NES shows a table with the positi
 (https://github.com/neuromat/nes/blob/master/resources/eeg_electrode_localization_system_positions_v1.0.png)
 
 NES offers two ways to register these coordinates: using a form and using a image. 
-The next picture shows the form that should be filled.
+The next picture shows the screen with the form that should be filled.
 
 ![Screenshot from the screen of Electrode Localization System - Form to register a new coordinate]
 (https://github.com/neuromat/nes/blob/master/resources/eeg_electrode_localization_system_insert_new_coord_no_image_v1.0.png)
