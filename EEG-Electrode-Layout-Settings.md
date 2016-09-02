@@ -6,8 +6,8 @@ The electrode layout setting involve the information related to the electrode co
 #### Electrode net setting
 This tab allows to register information about the electrode system used in the acquisition of EEG raw data. 
 - [[Manufacturer | Manufacturer]]: the manufacturer of the electrode system used in the current experiment.
-- [[Equipment identification | Electrode Net]]: the name of the electrode net used in this experiment.
-- [[Electrode localization system | Electrode Localization System]]: the system of the physical placement and designations of electrodes on the scalp. This system can be standardized (ex. International Federation in Electroencephalography and Clinical Neurophysiology) such as 10-20 system, 10-10 system, 10-5 system or can be a proprietary design of a specific manufacturer.
+- [[Equipment identification | EEG Electrode Net / Cap]]: the name of the electrode net used in this experiment.
+- [[Electrode localization system | EEG Electrode Localization System]]: the system of the physical placement and designations of electrodes on the scalp. This system can be standardized (ex. International Federation in Electroencephalography and Clinical Neurophysiology) such as 10-20 system, 10-10 system, 10-5 system or can be a proprietary design of a specific manufacturer.
 
 Note: If the wanted manufacturer, identification and/or the electrode localization system do not exist, they should be added in the [[equipment | equipment]] module.
 
