@@ -16,7 +16,7 @@ For adding a new amplifier, it needed to register the following information:
 * Identification: the name of the model of the amplifier. This information is mandatory.
 * Description: some information about the amplifier.
 * Serial number: the serial number of the equipment.
-* Category: indicate if the amplifier is for EEG or EMG
+* Category: this information indicates if the amplifier can be used in EEG and/or EMG experiments.
 * Gain: in this field is registered the gain by default used by this amplifier.
 
 
