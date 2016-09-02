@@ -23,7 +23,7 @@ For adding a new electrode net, it needed to register the following information:
 * Is a cap: information about if the electrode net registered is a cap (checked) or a set of individual electrodes (no checked).
 
 ![Screenshot from screen Electrode net insert]
-(https://github.com/neuromat/nes/blob/dev/resources/electrode%20net%20insert%20v0.10.png)
+(https://github.com/neuromat/nes/blob/master/resources/eeg_electrodenet_add_v1.0.png)
 
 
 [[Back to Equipment | Equipment]]
