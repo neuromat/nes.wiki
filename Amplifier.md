@@ -7,7 +7,7 @@ On this page can be registered information about the amplifier used in any exper
 This page shows the list of amplifiers registered in NES. By clicking a item of the list you can edit this item.
 
 ![Screenshot from the screen amplifier list]
-(https://github.com/neuromat/nes/blob/dev/resources/amplifierRegister_v1.0.png)
+(https://github.com/neuromat/nes/blob/master/resources/amplifier_list_v1.0.png)
 
 #### Add amplifier
 For adding a new amplifier, it needed to register the following information:
@@ -21,6 +21,6 @@ For adding a new amplifier, it needed to register the following information:
 
 
 ![Screenshot for the screen of the EEG amplifier edit]
-(https://github.com/neuromat/nes/blob/dev/resources/amplifierRegisterView_v1.0.png)
+(https://github.com/neuromat/nes/blob/master/resources/amplifier_add_v1.0.png)
 
 [[Back to Equipment | Equipment]]
