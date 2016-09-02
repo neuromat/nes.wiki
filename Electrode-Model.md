@@ -19,8 +19,13 @@ For adding a new electrode model, it needed to register the following informatio
 * Usability: if the electrode model is reusable or disposable.
 * [[Material | Material]]: the kind of material of the electrode model.
 * Impedance: the default impedance of the electrode model registered.
+* Unit: the unit of the impedance registered.
+* Type: the type of electrode, which can be: surface, intramuscular or needle.
+* Category: this information indicates if the electrode can be used in EEG and/or EMG experiments.
 
-![Screenshot from the screen of Electrode Model list]
-(https://github.com/neuromat/nes/blob/dev/resources/Electrode%20Model%20Edit%20v0.10.png)
+The picture below shows the screen for add a electrode model:
+
+![Screenshot from the screen of Electrode Model add]
+(https://github.com/neuromat/nes/blob/master/resources/electrode_model_add_v1.0.png)
 
 [[Back to Equipment | Equipment]]
