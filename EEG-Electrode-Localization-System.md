@@ -23,7 +23,7 @@ For adding a new electrode localization system, it needed to register the follow
 (https://github.com/neuromat/nes/blob/dev/resources/Electrode%20localization%20system%20edit%20v0.10.png)
 
 #### Insert the coordinates of the electrodes
-After add a new electrode localization system, NES shows a table with the positions and coordinates of each electrode in the system. This table should be filled with the coordinates of each electrode in the registered image file. The next picture shows a example of this screen:
+After adding an electrode localization system, NES shows a table with the positions and coordinates of each electrode in the system. This table should be filled with the coordinates of each electrode in the registered image file. The next picture shows a example of this screen:
 
 ![Screenshot from the screen of Electrode Localization System Positions table]
 (https://github.com/neuromat/nes/blob/master/resources/eeg_electrode_localization_system_positions_v1.0.png)
