@@ -19,7 +19,7 @@ For adding a new electrode net, it needed to register the following information:
 * Description: some description about the electrode net registered.
 * Serial number: serial number of the electrode net.
 * [[Electrode model default | Electrode Model]] : the electrode model by default of the electrode net registered. This information is mandatory.
-* [[Localization system | Electrode Localization System]]: the name of the system of localization used by this electrode net.
+* [[Localization system | EEG Electrode Localization System]]: the name of the system of localization used by this electrode net.
 * Is a cap: information about if the electrode net registered is a cap (checked) or a set of individual electrodes (no checked).
 
 ![Screenshot from screen Electrode net insert]
