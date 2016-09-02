@@ -34,7 +34,7 @@
         1. [[EEG Electrode Localization System]]
         1. [[Electrode Model]]
         1. [[Material]]
-        1. [[Electrode net]]
+        1. [[EEG Electrode net/Cap]]
     1. [[Export]]
     1. [[Translation]]
     1. [[Search]]
