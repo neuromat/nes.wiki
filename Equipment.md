@@ -2,13 +2,15 @@ This module allows to register all the equipments and materials that are involve
 
 * [[Manufacturer | Manufacturer]]
 * [[EEG machine | EEG Machine]]
-* [[EEG amplifier | EEG amplifier]]
+* [[Amplifier | Amplifier]]
 * [[Solution | Solution]]
 * [[Filter Type | Filter Type]]
-* [[Electrode Localization System | Electrode Localization System]]
+* [[EEG Electrode Localization System | EEG Electrode Localization System]]
 * [[Electrode Model | Electrode Model]]
 * [[Material]]
 * [[Electrode Net]]
+* [[A/D Converter]]
+* [[Software]]
 
 ![Screenshot of the screen Equipment]
 (https://github.com/neuromat/nes/blob/dev/resources/Equipment%20module%20v0.10.png)
