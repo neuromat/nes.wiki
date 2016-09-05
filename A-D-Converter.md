@@ -1,7 +1,7 @@
 The Analogue-to-Digital conversion (ADC) performs the conversion of the waveform into a series of numerical values. NES allows to configure the ADC instrument used in the EEG or EMG experiment.
 
 * [[View the list of A/D Converter | A/D Converter#view-the-list-of-adc ]]
-* [[Add A/D Converter | A/D Converter#add-A/D-Converter ]]
+* [[Add A/D Converter | A/D Converter#add-new-adc ]]
 
 #### View the list of ADC
 This page shows the list of amplifiers registered in NES. By clicking a item of the list you can edit this item.
@@ -9,7 +9,7 @@ This page shows the list of amplifiers registered in NES. By clicking a item of 
 ![Screenshot from the screen ADC list]
 (https://github.com/neuromat/nes/blob/master/resources/adconverter_list_v1.0.png)
 
-#### Add A/D Converter
+#### Add new ADC
 The values can be stored in the computer memory, manipulated and then redisplayed as waveforms on a computer screen. The information that should be register when add a new A/D converter are show in the next screen:
 
 ![Screenshot from the screen ADC add] 
