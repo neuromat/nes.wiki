@@ -19,7 +19,7 @@ The picture below show a example of this screen:
 ![Screenshot from the screen EMG electrode placement system add]
 (https://github.com/neuromat/nes/blob/master/resources/EMG_electrode_placement_system_add_v1.0.png)
 
-After save a new EMG placement system, you should insert a electrode placement. There are three category of electrode placement: surface, intramuscular and needle. You should to choice one of them, as to shows the example in the next picture.
+After save a new EMG placement system, you should insert a electrode placement. There are three category of electrode placement: surface, intramuscular and needle. You should to choice one of them, as is shown the example in the next picture.
 
 ![Screenshot from the screen EMG electrode placement system insert]
 (https://github.com/neuromat/nes/blob/master/resources/EMG_electrode_placement_system_insert_v1.0.png)
