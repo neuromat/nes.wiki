@@ -8,7 +8,7 @@ This module allows to register all the equipments and materials that are involve
 * [[EEG Electrode Localization System | EEG Electrode Localization System]]
 * [[Electrode Model | Electrode Model]]
 * [[Material]]
-* [[Electrode Net]]
+* [[EEG Electrode Net/cap]]
 * [[A/D Converter]]
 * [[Software]]
 
