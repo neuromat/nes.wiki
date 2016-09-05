@@ -12,16 +12,16 @@ The picture below show a example of the screen that list the Softwares available
 ####Add software
 For adding a new software, it needed to register the following information:
 
-Manufacturer: the name of the software manufacturer. This information is mandatory.
-Name: the name of the software. This information is mandatory.
-Description: some information about the software.
+* Manufacturer: the name of the software manufacturer. This information is mandatory.
+* Name: the name of the software. This information is mandatory.
+* Description: some information about the software.
 
 When you save this information, you can insert the version of the software registered. In the edition mode, you can add new version of the same software.
 
 The picture below shows a example of a software registered.
 
 ![Screenshot from the screen Software view]
-https://github.com/neuromat/nes/blob/master/resources/software_view_v1.0.png
+(https://github.com/neuromat/nes/blob/master/resources/software_view_v1.0.png)
 
 
 [[Back to Equipment | Equipment]]
