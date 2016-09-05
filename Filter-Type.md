@@ -4,7 +4,7 @@ On this page can be registered information about the filter type used in the acq
 * [[Add filter type | Filter Type#add-filter-type ]]
 
 #### View the list of filters type
-This page shows the list of filters  type contemplated by NES. By clicking a item of the list you can edit this item.
+The picture below shows a example of the screen that list of filters type available. By clicking a item of the list you can edit this item.
 
 ![Screenshot from the screen Filter type list]
 (https://github.com/neuromat/nes/blob/master/resources/filter_type_list_v1.0.png)
