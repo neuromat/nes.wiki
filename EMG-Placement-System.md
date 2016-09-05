@@ -1,6 +1,6 @@
 NES allows to register a system for placements the electrodes in the EMG experiments. SENIAM is a example of a placement system.
 
-* [[View the list of EMG electrode placement system | EMG Placement System#view-the-list-of-emg-placement-system ]]
+* [[View the list of EMG electrode placement system | EMG Placement System#view-the-list-of-emg-electrode-placement-system ]]
 * [[Add a EMG Placement System | EMG Placement System#add-a-emg-placement-system ]]
 * [[Add a Surface EMG electrode placement | EMG Placement System#add-a-surface-emg-placement-system]]
 * [[Add a Intramuscular EMG electrode placement | EMG Placement System#add-a-intramuscular-emg-placement-system]]
