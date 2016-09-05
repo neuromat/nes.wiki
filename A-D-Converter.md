@@ -13,7 +13,7 @@ This page shows the list of amplifiers registered in NES. By clicking a item of 
 The values can be stored in the computer memory, manipulated and then redisplayed as waveforms on a computer screen. The information that should be register when add a new A/D converter are show in the next screen:
 
 ![Screenshot from the screen ADC add] 
-https://github.com/neuromat/nes/blob/master/resources/adconverter_add_v1.0.png
+(https://github.com/neuromat/nes/blob/master/resources/adconverter_add_v1.0.png)
 
 * [[Manufacturer | Manufacturer]]: the name of the A/D Converter manufacturer. This information is mandatory.
 * Identification: the name of the model of the A/D Converter. This information is mandatory.
