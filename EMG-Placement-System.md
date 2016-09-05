@@ -1,0 +1,1 @@
+NES allows to register a system for placements the electrodes in the EMG experiments. SENIAM is a example of a placement system.
