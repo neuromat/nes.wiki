@@ -28,11 +28,11 @@ After save a new EMG placement system, you should insert a electrode placement. 
 The information that should be register when insert a surface electrode placement are the following:
 * Muscle subdivision: select the subdivision of the muscle that will be descreved. 
 * Location description: the description of the localization where the electrode should to be placed.
-* Start posture: 
-* Orientation:
-* Fixation on the skin:
-* Reference electrode:
-* Clinical test:
+* Start posture: this information indicates the posture of the participant in the beginning of the experiment.
+* Orientation: this information indicates the orientation of the electrode on the skin of the participant.
+* Fixation on the skin: this indicates how the electrode will be fixed on the skin.
+* Reference electrode: the electrode that will be configured as reference.
+* Clinical test: the description of the test that will be made during the experiment.
 * Photo: you can attach a photo of the muscle descreved.
 
 ![Screenshot from the screen EMG electrode placement system insert]
@@ -42,8 +42,8 @@ The information that should be register when insert a surface electrode placemen
 The information that should be register when insert a intramuscular electrode placement are the following:
 * Muscle subdivision: select the subdivision of the muscle that will be descreved. 
 * Location description: the description of the localization where the electrode should to be placed.
-* Method of insertion: 
-* Depth of insertion:
+* Method of insertion: the description of the method that will be used for the insertion of the intramuscular electrode.
+* Depth of insertion: this information indicates which will be the depth of the insertion of the intramuscular electrode.
 * Photo: you can attach a photo of the muscle descreved.
 
 ![Screenshot from the screen EMG electrode placement system insert]
@@ -53,7 +53,7 @@ The information that should be register when insert a intramuscular electrode pl
 The information that should be register when insert a needle electrode placement are the following:
 * Muscle subdivision: select the subdivision of the muscle that will be descreved. 
 * Location description: the description of the localization where the electrode should to be placed.
-* Depth of insertion:
+* Depth of insertion: this information indicates which will be the depth of the insertion of the needle electrode.
 * Photo: you can attach a photo of the muscle descreved.
 
 ![Screenshot from the screen EMG electrode placement system insert]
