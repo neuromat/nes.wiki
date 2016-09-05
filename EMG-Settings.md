@@ -1,0 +1,1 @@
+NES allows to register all the information related to settings and parameters of the equipments and materials involving in the acquisition of EMG raw data. The settings that are contemplated in this functionality are:
