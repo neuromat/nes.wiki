@@ -4,7 +4,7 @@ The Analogue-to-Digital conversion (ADC) performs the conversion of the waveform
 * [[Add A/D Converter | A/D Converter#add-new-adc ]]
 
 #### View the list of ADC
-This page shows the list of amplifiers registered in NES. By clicking a item of the list you can edit this item.
+The picture below shows the list of A/D Converted registered in NES. By clicking a item of the list you can edit this item.
 
 ![Screenshot from the screen ADC list]
 (https://github.com/neuromat/nes/blob/master/resources/adconverter_list_v1.0.png)
