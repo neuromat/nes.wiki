@@ -1,9 +1,9 @@
 The Analogue-to-Digital conversion (ADC) performs the conversion of the waveform into a series of numerical values. NES allows to configure the ADC instrument used in the EEG or EMG experiment.
 
-* [[View the list of A/D Converter | A/D Converter#view-the-list-of-a/d-converter ]]
+* [[View the list of A/D Converter | A/D Converter#view-the-list-of-adc ]]
 * [[Add A/D Converter | A/D Converter#add-A/D-Converter ]]
 
-#### View the list of A/D Converter
+#### View the list of ADC
 This page shows the list of amplifiers registered in NES. By clicking a item of the list you can edit this item.
 
 ![Screenshot from the screen ADC list]
