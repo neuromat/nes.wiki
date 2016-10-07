@@ -1,5 +1,5 @@
 NES allows to upload files by each participant in several kinds of data formats. These data can be raw data from EEG, EMG or TMS, or additionals data related with each step of the experimental protocol.
-After include the participant(s) in a group and their experimental protocol, the system will show, each participant by row. In each row is shown the name of the participant and a graphical representation for upload the file of term of consent, for upload the questionnaire file filled and for upload of each type of file, that you included in the experimental protocol, these can be EEG, EMG or TMS. Also is shown a graphical representation for upload additional files as is shown in the picture below.
+After include the participant(s) in a group and their experimental protocol, the system will show, each participant by row. The list of registered participants includes a link (:paperclip:) to a screen that allows you to attach the file that stores the term of consent signed by the participant, and a graphical representation of the number of questionnaires already completed by the participant in relation to the number of questionnaires included in the experimental protocol. In the last column is shown a link to upload each type of file, that was included in the experimental protocol, these can be EEG, EMG or TMS. Also is shown a link to upload additional files. This screen is shown in the picture below.
 
 ![Screenshot of the screen for upload files]
 (https://github.com/neuromat/nes/blob/dev/resources/Files_upload.png)
@@ -14,13 +14,13 @@ In the following is shown more details about the types of upload:
 * [[Upload additional files | Raw data and additional data#upload-additional-files]]
 
 #### Upload term of consent
-The term of consent signed by each participant can be upload here. Below is shown a example:
+The screen that allows you to attach the file that stores the term of consent signed by the participant is shown in the picture below:
 ![Screenshot of the screen for upload term of consent]
 (https://github.com/neuromat/nes/blob/dev/resources/Term_of_consent_upload.png)
 
 
 #### Upload Questionnaire file
-
+The link to upload the filled questionnaire is shown in the picture below: 
 ![Screenshot of the screen for upload Questionnaire file]
 (https://github.com/neuromat/nes/blob/dev/resources/Questionnairefile_upload.png)
 
