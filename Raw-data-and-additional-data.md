@@ -20,7 +20,7 @@ The screen that allows you to attach the file that stores the term of consent si
 
 
 #### Upload Questionnaire file
-The link to upload the filled questionnaire is shown in the picture below: 
+The link to attach the questionnaire filled by the participant, leads to the screen that is shown in the picture below: 
 ![Screenshot of the screen for upload Questionnaire file]
 (https://github.com/neuromat/nes/blob/dev/resources/Questionnairefile_upload.png)
 
