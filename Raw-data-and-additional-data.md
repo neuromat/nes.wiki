@@ -3,3 +3,13 @@ After include the participant(s) in a group and their experimental protocol, the
 
 ![Screenshot of the screen for upload files]
 (https://github.com/neuromat/nes/blob/dev/resources/Files_upload.png)
+
+* [[Upload Term of consent | Raw data and additional data#upload-term-of-consent]]
+
+
+#### Upload term of consent
+The term of consent signed by each participant can be upload here. Below is shown a example:
+![Screenshot of the screen for upload term of consent]
+(https://github.com/neuromat/nes/blob/dev/resources/Term_of_consent_upload.png)
+
+
