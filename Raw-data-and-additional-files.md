@@ -6,40 +6,40 @@ After include the participant(s) in a group and their experimental protocol, the
 
 In the following is shown more details about the types of upload:
 
-* [[Upload Term of consent | Raw data and additional files#upload-term-of-consent]]
-* [[Upload Questionnaire file | Raw data and additional files#upload-questionnaire-file]]
-* [[Upload EEG raw file format | Raw data and additional files#upload-eeg-raw-file-format]]
-* [[Upload EMG raw file format | Raw data and additional files#upload-emg-raw-file-format]]
-* [[Upload TMS raw file format | Raw data and additional files#upload-tms-raw-file-format]]
-* [[Upload additional files | Raw data and additional files#upload-additional-files]]
+* [[Attach Term of consent | Raw data and additional files#upload-term-of-consent]]
+* [[Attach Questionnaire file | Raw data and additional files#upload-questionnaire-file]]
+* [[Attach EEG raw file format | Raw data and additional files#upload-eeg-raw-file-format]]
+* [[Attach EMG raw file format | Raw data and additional files#upload-emg-raw-file-format]]
+* [[Attach TMS raw file format | Raw data and additional files#upload-tms-raw-file-format]]
+* [[Attach additional files | Raw data and additional files#upload-additional-files]]
 
-#### Upload term of consent
+#### Attach term of consent
 The screen that allows you to attach the file that stores the term of consent signed by the participant is shown in the picture below:
 ![Screenshot of the screen for upload term of consent]
 (https://github.com/neuromat/nes/blob/dev/resources/Term_of_consent_upload.png)
 
 
-#### Upload Questionnaire file
+#### Attach Questionnaire file
 The link to attach the questionnaire filled by the participant, leads to the screen that is shown in the picture below: 
 ![Screenshot of the screen for upload Questionnaire file]
 (https://github.com/neuromat/nes/blob/dev/resources/Questionnairefile_upload.png)
 
-#### Upload EEG raw file format
+#### Attach EEG raw file format
 
 ![Screenshot of the screen for upload EEG raw file format]
 (https://github.com/neuromat/nes/blob/dev/resources/EEGfile_upload.png)
 
-#### Upload EMG raw file format
+#### Attach EMG raw file format
 
 ![Screenshot of the screen for upload EMG raw file format]
 (https://github.com/neuromat/nes/blob/dev/resources/EMGfile_upload.png)
 
-#### Upload TMS raw file format
+#### Attach TMS raw file format
 
 ![Screenshot of the screen for upload TMS raw file format]
 ()
 
-#### Upload additional files
+#### Attach additional files
 
 ![Screenshot of the screen for upload additional files]
 (https://github.com/neuromat/nes/blob/dev/resources/Additionaldata_upload.png)
