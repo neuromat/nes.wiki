@@ -1,10 +1,10 @@
 NES allows to attach files by each participant in several types of data formats. These can be raw data obtained from collect of EEG, EMG or TMS, or additionals files related with each step of the experimental protocol.
-Once the group of participants and their experimental protocol is determined, the system will show, each participant by row, as is shown in the picture below. The list of registered participants includes a link (:paperclip:) to a screen that allows you to attach the file that stores the term of consent signed by the participant, and a graphical representation of the number of questionnaires already completed by the participant in relation to the number of questionnaires included in the experimental protocol. In the last column is shown a link to upload each type of file, that was included in the experimental protocol, these can be EEG, EMG or TMS. Also is shown a link to upload additional files. This screen is shown in the picture below.
+Once the group of participants and their experimental protocol is determined, the system will show, each participant by row, as is shown in the picture below. The list of registered participants includes a link (:paperclip:) to a screen that allows you to attach the file that stores the term of consent signed by the participant, also a link to a screen that allows to fill a questionnaire. Beside of this link is shown a graphical representation of the number of questionnaires already completed by the participant in relation to the number of questionnaires included in the experimental protocol. In the last column are shown  links to attach files, whose collect was included in the experimental protocol as a step, these can be EEG, EMG or TMS. Finally is shown a link to attach additional files related to the experiment. This screen is shown in the picture below. 
 
 ![Screenshot of the screen for upload files]
 (https://github.com/neuromat/nes/blob/dev/resources/Files_upload.png)
 
-In the following is shown more details about the types of upload:
+In the following, are shown more details about the screens for attach files:
 
 * [[Attach Term of consent | Raw data and additional files#upload-term-of-consent]]
 * [[Attach Questionnaire file | Raw data and additional files#upload-questionnaire-file]]
@@ -14,13 +14,14 @@ In the following is shown more details about the types of upload:
 * [[Attach additional files | Raw data and additional files#upload-additional-files]]
 
 #### Attach term of consent
-The screen that allows you to attach the file that stores the term of consent signed by the participant is shown in the picture below:
+The picture below shows the screen that allows you to attach the file that stores the term of consent signed by the participant:
 ![Screenshot of the screen for upload term of consent]
 (https://github.com/neuromat/nes/blob/dev/resources/Term_of_consent_upload.png)
 
 
 #### Attach Questionnaire file
-The link to attach the questionnaire filled by the participant, leads to the screen that is shown in the picture below: 
+The picture below shows the screen to attach the questionnaire filled by the participant: 
+
 ![Screenshot of the screen for upload Questionnaire file]
 (https://github.com/neuromat/nes/blob/dev/resources/Questionnairefile_upload.png)
 
