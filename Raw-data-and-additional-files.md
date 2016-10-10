@@ -4,7 +4,7 @@ Once the group of participants and their experimental protocol is determined, th
 ![Screenshot of the screen for upload files]
 (https://github.com/neuromat/nes/blob/dev/resources/Files_upload.png)
 
-In the following, are shown more details about the screens for attach files:
+More details about the screens for attaching files, are shown in the following links:
 
 * [[Attach Term of consent | Raw data and additional files#attach-term-of-consent]]
 * [[Attach Questionnaire file | Raw data and additional files#attach-questionnaire-file]]
