@@ -44,6 +44,7 @@ The picture below shows the screen to attach EMG raw file. In this screen you wi
 ()
 
 #### Attach additional files
+The picture below shows the screen to attach additional files. In this screen you will see a row by each step defined in the experimental protocol that was not EEG, EMG or TMS. For each additional file is possible to register the start and end time.
 
 ![Screenshot of the screen for upload additional files]
 (https://github.com/neuromat/nes/blob/dev/resources/Additionaldata_upload.png)
