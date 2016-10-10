@@ -19,7 +19,7 @@
     1. [[Studies]] 
         1. [[Experiments]] 
             1. [[Group of Participants]]
-                1. [[Raw data and additional data]]
+                1. [[Raw data and additional files]]
             1. [[EEG Settings]]
             1. [[EMG Settings]]
             1. [[Managing Steps for Experimental Protocol]]
