@@ -6,12 +6,12 @@ Once the group of participants and their experimental protocol is determined, th
 
 In the following, are shown more details about the screens for attach files:
 
-* [[Attach Term of consent | Raw data and additional files#upload-term-of-consent]]
-* [[Attach Questionnaire file | Raw data and additional files#upload-questionnaire-file]]
-* [[Attach EEG raw file format | Raw data and additional files#upload-eeg-raw-file-format]]
-* [[Attach EMG raw file format | Raw data and additional files#upload-emg-raw-file-format]]
-* [[Attach TMS raw file format | Raw data and additional files#upload-tms-raw-file-format]]
-* [[Attach additional files | Raw data and additional files#upload-additional-files]]
+* [[Attach Term of consent | Raw data and additional files#attach-term-of-consent]]
+* [[Attach Questionnaire file | Raw data and additional files#attach-questionnaire-file]]
+* [[Attach EEG raw file format | Raw data and additional files#attach-eeg-raw-file-format]]
+* [[Attach EMG raw file format | Raw data and additional files#attach-emg-raw-file-format]]
+* [[Attach TMS raw file format | Raw data and additional files#attach-tms-raw-file-format]]
+* [[Attach additional files | Raw data and additional files#attach-additional-files]]
 
 #### Attach term of consent
 The picture below shows the screen that allows you to attach the file that stores the term of consent signed by the participant:
