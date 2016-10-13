@@ -15,3 +15,4 @@ This setting allows to register the information about the filter used in each ex
 Note: If the filter type does not exist, this must to be added in the [[equipment | equipment]] module.
 
 
+[[Back to EMG Settings | EMG Settings]]
