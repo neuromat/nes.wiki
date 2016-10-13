@@ -414,6 +414,17 @@ Leave PostgreSQL:
 
     exit
 
+#### Translating ICD data to English
+
+After the instructions above, you have ICD data in portuguese. To translate it to English, you can download a file in a XML format from the World Health Organization (WHO) website:
+
+    http://www.who.int/classifications/icd/en/
+
+and run the follow command:
+
+    python manage.py import_icd --en <file_path>/icdClaML2016ens.xml
+
+
 #### Managing static directory
 
     cd /var/www/nes-system/nes/patientregistrationsystem/qdc
