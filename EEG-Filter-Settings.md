@@ -9,6 +9,6 @@ This setting allows to register the information about the filter used in each ex
 Note: If the filter type does not exist, this must to be added in the [[equipment | equipment]] module.
 
 ![Screenshot of the screen for EEG Filter Settings]
-(https://github.com/neuromat/nes/blob/dev/resources/EEG%20Filter%20v0.10.png)
+(https://github.com/neuromat/nes/blob/dev/resources/EEG%20Filter%20settings.png)
 
 [[Back to EEG Settings | EEG Settings]]
