@@ -14,7 +14,10 @@ In the picture below is showed a screenshot of this menu:
 ![Screenshot of the screen for EMG electrode Settings]
 (https://github.com/neuromat/nes/blob/dev/resources/EMG%20setting%20-%20electrode%20settings%20view%202.png)
 
-### Amplifier Settings
-Each electrode works with a amplifier or pre-amplifier
+### EMG Amplifier Settings
+Each electrode works with a amplifier or pre-amplifier, the description of this settings are in the following links:
+
+* [[ EMG Amplifier settings | EMG amplifier settings]]
+* [[ EMG Pre-amplifier settings | EMG Pre-amplifier settings]]
 
 [[Back to EMG Settings | EMG Settings]]
