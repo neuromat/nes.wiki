@@ -3,7 +3,7 @@ The fields that are part of this settings are:
 
 * Electrode type
 * [[ Electrode model | Electrode model ]]
-* [[ Electrode placement | Electrode placement ]]
+* [[ Electrode placement | EMG placement system ]]
 
 
 ![Screenshot of the screen for EMG electrode Settings]
