@@ -22,6 +22,7 @@
                 1. [[Raw data and additional files]]
             1. [[EEG Settings]]
             1. [[EMG Settings]]
+            1. [[TMS Settings]]
             1. [[Managing Steps for Experimental Protocol]]
             1. [[Configuring an Experimental Protocol]]
     1. [[Questionnaires]] 
