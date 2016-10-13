@@ -17,7 +17,7 @@ After save the new EMG setting, will be showed the menu for register the setting
 The settings that are part of EMG experiments are:
 
 * [[EMG electrode settings | EMG electrode settings]] 
-* [[EMG digital filter settings | Digital filter settings]] 
-* [[A/D converter | A/D converter]] 
+* [[EMG digital filter settings | EMG digital filter settings]] 
+* [[EMG A/D converter | EMG A/D converter]] 
 
 
