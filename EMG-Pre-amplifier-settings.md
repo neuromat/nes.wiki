@@ -9,3 +9,5 @@ Note: If the manufacturer and/or Identification does not exist, it must to be ad
 
 ![Screenshot of the screen for Pre-amplifier settings]
 (https://github.com/neuromat/nes/blob/dev/resources/EMG%20preamplifier%20settings.png)
+
+[[ Back to EMG electrode settings | EMG electrode settings ]]
