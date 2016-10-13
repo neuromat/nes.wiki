@@ -1,0 +1,1 @@
+The amplifier connected to the electrode in the EMG experiment
