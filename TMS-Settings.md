@@ -1,4 +1,9 @@
 NES allows to register all the information related to settings and parameters of the equipments and materials involving in the acquisition of TMS raw data. 
 
-![]
+![Screenshot of the screen for adding a TMS setting]
 (https://github.com/neuromat/nes/blob/dev/resources/TMS%20setting%20New.png)
+
+After save the new setting you can register the TMS devices and the placement settings used in the experiment. 
+
+![Screenshot of the screen for adding a TMS setting]
+(https://github.com/neuromat/nes/blob/dev/resources/TMS%20settings%20-%20Add%20settings.png)
