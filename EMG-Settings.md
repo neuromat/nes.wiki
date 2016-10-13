@@ -18,6 +18,9 @@ The settings that are part of EMG experiments are:
 
 * [[EMG electrode settings | EMG electrode settings]] 
 * [[EMG digital filter settings | EMG digital filter settings]] 
-* EMG A/D converter : In the EMG A/D converter setting you can register the model and the sampling rate configured in the EMG experiment, other details about the model of the A/D converter can be seen in the A/D converter configuration [[A/D converter | A/D converter]]
+* EMG A/D converter : In the EMG A/D converter setting (picture below) you can register the model and the sampling rate configured in the EMG experiment, other details about the model of the A/D converter can be seen in the [[A/D converter | A/D converter]] configuration.
+
+![Screenshot of the screen for adding a settings for the EMG A/D converter]
+(https://github.com/neuromat/nes/blob/dev/resources/EMG%20settings%20-%20A:D%20converter%20settings.png)
 
 
