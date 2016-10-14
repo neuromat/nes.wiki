@@ -35,7 +35,7 @@ When a EEG setting is added, the list shows the main informations about the EEG 
 ![Screenshot of the screen for visualizing EEG settings]
 (https://github.com/neuromat/nes/blob/dev/resources/EEG%20setting%20view%20v0.10.png)
 
-[[Back to experiments | Experiments]]
+[[Back to recording settings | Recording settings]]
 
 
 
