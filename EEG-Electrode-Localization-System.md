@@ -41,4 +41,4 @@ The next picture shows the screen for register the new coordinate with a image
 
 
 
-[[Back to Equipment | Equipment]]
+[[Back to Equipment set up | Equipment set up ]]
