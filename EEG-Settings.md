@@ -14,14 +14,14 @@ EEG setting offers the following functionalities:
 * [[Edit EEG Setting | EEG Settings#edit-eeg-setting]]
 * [[Visualize EEG Setting | EEG Settings#visualize-eeg-setting]]
 
-#### Add EEG Setting
+### Add EEG Setting
 For adding a new EEG setting, it needed to register the name and some description about the setting registered. Both information are mandatory.
 
 ![Screenshot of the screen for adding a EEG setting]
 (https://github.com/neuromat/nes/blob/dev/resources/EEG%20Setting%20add%20v0.10.png)
 
 
-#### Edit EEG Setting
+### Edit EEG Setting
 When a EEG setting is added, the information registered is shown. Settings are shown in a list form below of the EEG setting information, each item of the list correspond to a specific EEG setting.
 On this page is possible to edit the name and description of the current EEG setting, add a specific EEG settings for a equipment or material and/or delete all EEG setting for the current experiment, clicking in the red button: 'Delete EEG Setting'.
 
@@ -29,7 +29,7 @@ On this page is possible to edit the name and description of the current EEG set
 (https://github.com/neuromat/nes/blob/dev/resources/EGG%20Setting%20edit%20v0.10.png)
 
 
-#### Visualize EEG Setting
+### Visualize EEG Setting
 When a EEG setting is added, the list shows the main informations about the EEG setting registered. A specific EEG setting also can be deleted at any time. 
 
 ![Screenshot of the screen for visualizing EEG settings]
