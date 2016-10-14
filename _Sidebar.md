@@ -19,7 +19,7 @@
     1. [[Studies]] 
         1. [[Experiments]] 
             1. [[Group of Participants]]
-                1. [[Raw data and additional files]]
+            1. [[Data and additional files]]
             1. [[Recording Settings]]
             1. [[Managing Steps for Experimental Protocol]]
             1. [[Configuring an Experimental Protocol]]
