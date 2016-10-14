@@ -23,4 +23,4 @@ The settings that are part of EMG experiments are:
 ![Screenshot of the screen for adding a settings for the EMG A/D converter]
 (https://github.com/neuromat/nes/blob/dev/resources/EMG%20settings%20-%20A:D%20converter%20settings.png)
 
-
+Back to [[recording settings | Recording settings]]
