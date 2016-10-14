@@ -2,10 +2,10 @@ NES offers the possibility of creating experiments. This page about experiments 
 * [[Creating and Editing an Experiment | Experiments#creating-and-editing-an-experiment]]
 * [[Visualizing an Experiment | Experiments#visualizing-an-experiment]]
 * [[Groups of Participants | Experiments#group-of-participants]]
-* [[EEG Settings | Experiments#eeg-settings]]
+* [[Recording Settings | Experiments#recording-settings]]
 * [[Steps for Experimental Protocol | Experiments#steps-for-experimental-protocol]]
 
-#### Creating and Editing an Experiment
+### Creating and Editing an Experiment
 An experiment contains:
 * A study (obligatory);
 * A title (obligatory);
@@ -17,16 +17,17 @@ However, while creating a new experiment, the screen asks only for the title and
 
 ![Screenshot of the screen for creating a new experiment or updating an existing experiment](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_experiment.png)
 
-#### Visualizing an Experiment
+### Visualizing an Experiment
 While in the screen for visualizing a study, you can see more information about an existing experiment by clicking its title in the list of experiments. While viewing an experiment, you can delete it by clicking the *Delete* button. However, this button is visible only for the users that have [[permission | permissions]] to update the experiment.
 
 ![Screenshot of the screen that shows information about an existing experiment]
 (https://github.com/neuromat/nes/blob/dev/resources/view_experiment_v0.10.png)
-#### Group of Participants
+
+### Group of Participants
 An experiment can have an unlimited number of [[groups of participants | group of participants]]. Only authorized users can see the _Insert new_ button and include new groups to an experiment.
 
-#### EEG Settings
-All settings of the equipments involving the EEG data acquisition can be registered in NES. The [[EEG settings | EEG settings]] includes the equipment, amplifier, digital filter, solution and electrode layout settings used for the acquisition of the EEG raw data.
+### Recording Settings
+All settings of the equipments involving at the data acquisition can be registered in NES. The [[recording settings | Recording settings]] includes the equipment, amplifier, digital filter, solution and electrode layout settings used for the acquisition of raw data.
 
 #### Steps for Experimental Protocol
 An experimental protocol is composed of steps, that may be of one of the following types: _instruction_, _pause_, _questionnaire_, _set of steps_, _stimulus_, _task for the experimenter_, and _task for the subject_. A single step may be used more than once in the same experiment. The protocol of an experiment is defined by organizing the uses of steps in a way that determines the moment in which they should happen. This is done inside each group of participant, because the experimental protocol of a group might be different from the experimental protocol of another group. However, as it is possible to use a specific step in more than one group, you access the screen for [[managing steps for experimental protocol]] from the screen for visualizing the experiment.
