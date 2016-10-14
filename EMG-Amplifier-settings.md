@@ -5,7 +5,7 @@ The EMG amplifier settings page allows to register settings about the EMG amplif
 * Gain setted: In this item is registered the gain used in the experiment. An amplifier multiplies an input voltage by a constant usually lying in the range of up to 1000000. The amplification factor is referred to as gain and may be expressed as Vout/ Vin. The unit of the gain is the decibel (dB): dB = 20 X log(Vout/Vin).
 * Analog filter settings: in this setting you can register the configuration used for the analog filter.
 
-Note: If the manufacturer and/or Identification does not exist, it must to be added in the [[Equipment | Equipment]] module.
+Note: If the manufacturer and/or Identification does not exist, it must to be added in the [[Equipment set up | Equipment set up ]] module.
 
 ![Screenshot of the screen for Amplifier settings]
 (https://github.com/neuromat/nes/blob/dev/resources/EMG%20amplifier%20settings.png)
