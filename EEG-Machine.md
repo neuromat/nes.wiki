@@ -23,4 +23,4 @@ For adding a new EEG machine, it needed to register  the following information:
 ![Screenshot of the screen for EEG machine register]
 (https://github.com/neuromat/nes/blob/dev/resources/eegmachine%20edit%20v0.10.png)
 
-[[Back to Equipment | Equipment]]
+[[Back to Equipment set up | Equipment set up ]]
