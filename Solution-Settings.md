@@ -10,4 +10,4 @@ Note: If the manufacturer and/or Identification does not exist, it must to be ad
 ![Screenshot of the screen for Solution]
 (https://github.com/neuromat/nes/blob/dev/resources/Solution%20v0.10.png)
 
-[[Back to EEG Settings | EEG Settings]]
+[[Back to EEG Settings set up | EEG Settings set up ]]
