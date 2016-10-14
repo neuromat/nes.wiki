@@ -8,7 +8,7 @@ This setting allows to register the information about the filter used in each ex
 * Notch range (Hz): also called a band-stop filter or band-rejection filter is a filter that passes most frequencies unaltered, but attenuates those in a specific range to very low levels. It is the opposite of a band-pass filter. A notch filter is a band-stop filter with a narrow stopband.
 * Order: is the maximum delay, in samples, used in creating each output sample. In specific way the filter order is the (effective) impulse response duration. Its unit of measurement is integer
 
-Note: If the filter type does not exist, this must to be added in the [[equipment | equipment]] module.
+Note: If the filter type does not exist, this must to be added in the [[equipment set up | equipment set up ]] module.
 
 ![Screenshot of the screen for EEG Filter Settings]
 (https://github.com/neuromat/nes/blob/dev/resources/EEG%20Filter%20settings.png)
