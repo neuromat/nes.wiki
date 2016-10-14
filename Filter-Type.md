@@ -19,4 +19,4 @@ For adding a new filter type, it needed to register the following information:
 ![Screenshot from the screen Filter type edit]
 (https://github.com/neuromat/nes/blob/master/resources/filter_type_add_v1.0.png)
 
-[[Back to Equipment | Equipment]]
+[[Back to Equipment set up | Equipment set up ]]
