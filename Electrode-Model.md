@@ -28,4 +28,4 @@ The picture below shows the screen for add a electrode model:
 ![Screenshot from the screen of Electrode Model add]
 (https://github.com/neuromat/nes/blob/master/resources/electrode_model_add2_v1.0.png)
 
-[[Back to Equipment | Equipment]]
+[[Back to Equipment set up | Equipment set up ]]
