@@ -29,5 +29,5 @@ An experiment can have an unlimited number of [[groups of participants | group o
 ### Recording Settings
 All settings of the equipments involving at the data acquisition can be registered in NES. The [[recording settings | Recording settings]] includes the equipment, amplifier, digital filter, solution and electrode layout settings used for the acquisition of raw data.
 
-#### Steps for Experimental Protocol
+### Steps for Experimental Protocol
 An experimental protocol is composed of steps, that may be of one of the following types: _instruction_, _pause_, _questionnaire_, _set of steps_, _stimulus_, _task for the experimenter_, and _task for the subject_. A single step may be used more than once in the same experiment. The protocol of an experiment is defined by organizing the uses of steps in a way that determines the moment in which they should happen. This is done inside each group of participant, because the experimental protocol of a group might be different from the experimental protocol of another group. However, as it is possible to use a specific step in more than one group, you access the screen for [[managing steps for experimental protocol]] from the screen for visualizing the experiment.
