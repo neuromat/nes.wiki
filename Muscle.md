@@ -4,20 +4,20 @@ NES allows to register the muscle and the subdivision of the muscle where the el
 * [[Add a muscle | Muscle#add-a-muscle ]]
 * [[Add a subdivision of the muscle| Muscle#add-a-subdivision-of-the-muscle ]]
 
-#### View the list of muscles
+### View the list of muscles
 This page shows a example of the list of muscles available. By clicking a item of the list you can edit this item.
 
 ![Screenshot from the screen muscle list]
 (https://github.com/neuromat/nes/blob/master/resources/muscle_list_v1.0.png)
 
-#### Add a muscle
+### Add a muscle
 For add a new muscle, you have to insert the name of the muscle and save it. 
 After save a new muscle, you can insert the subdivision of the muscle and its side. The picture below shows a example of this screen.
 
 ![Screenshot from the screen muscle save]
 (https://github.com/neuromat/nes/blob/master/resources/muscle_save_v1.0.png)
 
-#### Add a subdivision of the muscle
+### Add a subdivision of the muscle
 For add a subdivision of the muscle, you should insert the following information:
 
 * Name: the name of the subdivision of the muscle. This information is mandatory.
@@ -35,4 +35,4 @@ If necessary you can register the side of the muscle. The picture below shows a 
 ![Screenshot from the screen subdivision view]
 (https://github.com/neuromat/nes/blob/master/resources/muscle_view_v1.0.png)
 
-[[Back to Equipment | Equipment]]
+[[Back to Equipment set up | Equipment set up ]]
