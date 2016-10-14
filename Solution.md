@@ -20,4 +20,4 @@ For adding a new solution, it needed to register the following information:
 ![Screenshot from screen Solution create/edit]
 (https://github.com/neuromat/nes/blob/dev/resources/Solution%20edit%20v0.10.png)
 
-[[Back to Equipment | Equipment]]
+[[Back to Equipment set up | Equipment set up ]]
