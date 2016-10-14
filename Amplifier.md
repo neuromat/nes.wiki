@@ -23,4 +23,4 @@ For adding a new amplifier, it needed to register the following information:
 ![Screenshot for the screen of the EEG amplifier edit]
 (https://github.com/neuromat/nes/blob/master/resources/amplifier_add_v1.0.png)
 
-[[Back to Equipment | Equipment]]
+[[Back to Equipment set up | Equipment set up ]]
