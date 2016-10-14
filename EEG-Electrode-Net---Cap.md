@@ -28,4 +28,4 @@ For adding a new electrode net, it needed to register the following information:
 (https://github.com/neuromat/nes/blob/master/resources/eeg_electrodenet_add_v1.0.png)
 
 
-[[Back to Equipment | Equipment]]
+[[Back to Equipment set up | Equipment set up ]]
