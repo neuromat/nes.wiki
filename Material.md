@@ -20,4 +20,4 @@ For adding a new material, it needed to register the following information:
 ![Screenshot from the screen for Material edit]
 (https://github.com/neuromat/nes/blob/dev/resources/Material%20edit%20v0.10.png)
 
-[[Back to Equipment | Equipment]]
+[[Back to Equipment set up | Equipment set up ]]
