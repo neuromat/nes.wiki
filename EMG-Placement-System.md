@@ -6,13 +6,13 @@ NES allows to register a system for placements the electrodes in the EMG experim
 * [[Add a Intramuscular EMG electrode placement | EMG Placement System#add-a-intramuscular-emg-electrode-placement]]
 * [[Add a Needle EMG electrode placement | EMG Placement System#add-a-needle-emg-electrode-placement]]
 
-#### View the list of EMG electrode placement system
+### View the list of EMG electrode placement system
 This page shows the list of View the list of EMG electrode placement system registered in NES. By clicking a item of the list you can edit this item.
 
 ![Screenshot from the screen EMG electrode placement system list]
 (https://github.com/neuromat/nes/blob/master/resources/EMG_electrode_placement_system_list_v1.0.png)
 
-#### Add a EMG Placement System
+### Add a EMG Placement System
 For add a new EMG placement system, you should insert the name and description of the system registered.
 The picture below show a example of this screen:
 
@@ -24,7 +24,7 @@ After save a new EMG placement system, you should insert a electrode placement. 
 ![Screenshot from the screen EMG electrode placement system insert]
 (https://github.com/neuromat/nes/blob/master/resources/EMG_electrode_placement_system_insert_v1.0.png)
 
-#### Add a Surface EMG electrode placement
+### Add a Surface EMG electrode placement
 The information that should be register when insert a surface electrode placement are the following:
 * Muscle subdivision: select the subdivision of the muscle that will be descreved. 
 * Location description: the description of the localization where the electrode should to be placed.
@@ -38,7 +38,7 @@ The information that should be register when insert a surface electrode placemen
 ![Screenshot from the screen EMG electrode placement system insert]
 (https://github.com/neuromat/nes/blob/master/resources/EMG_electrode_placement_system_surface_v1.0.png)
 
-#### Add a Intramuscular EMG electrode placement
+### Add a Intramuscular EMG electrode placement
 The information that should be register when insert a intramuscular electrode placement are the following:
 * Muscle subdivision: select the subdivision of the muscle that will be descreved. 
 * Location description: the description of the localization where the electrode should to be placed.
@@ -49,7 +49,7 @@ The information that should be register when insert a intramuscular electrode pl
 ![Screenshot from the screen EMG electrode placement system insert]
 (https://github.com/neuromat/nes/blob/master/resources/EMG_electrode_placement_system_intramuscular_v1.0.png)
 
-#### Add a Needle EMG electrode placement
+### Add a Needle EMG electrode placement
 The information that should be register when insert a needle electrode placement are the following:
 * Muscle subdivision: select the subdivision of the muscle that will be descreved. 
 * Location description: the description of the localization where the electrode should to be placed.
@@ -59,4 +59,4 @@ The information that should be register when insert a needle electrode placement
 ![Screenshot from the screen EMG electrode placement system insert]
 (https://github.com/neuromat/nes/blob/master/resources/EMG_electrode_placement_system_needle_v1.0.png)
 
-[[Back to Equipment | Equipment]]
+[[Back to Equipment set up | Equipment set up ]]
