@@ -41,7 +41,9 @@ The picture below shows the screen to attach EMG raw file. In this screen you wi
 ### Attach TMS raw file format
 
 ![Screenshot of the screen for upload TMS raw file format]
-()
+(https://github.com/neuromat/nes/blob/dev/resources/TMS_subject_datafile.png)
+
+New TMS data file description 
 
 ### Attach additional files
 The picture below shows the screen to attach additional files. In this screen you will see a row by each step defined in the experimental protocol that was not EEG, EMG or TMS. For each additional file is possible to register the start and end time.
