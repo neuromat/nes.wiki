@@ -233,7 +233,7 @@ After, insert the following content remembering that the paths provided should b
     		Require all granted
     	</Directory>
     
-    	WSGIScriptAlias / /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc/wsgi.py
+    	WSGIScriptAlias / /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc/wsgi.py application-group=%{GLOBAL}
     
     	Alias /static/ /var/www/nes-system/nes/patientregistrationsystem/qdc/static/ 
     
@@ -243,6 +243,8 @@ After, insert the following content remembering that the paths provided should b
     
     </VirtualHost>
 
+
+IMPORTANT: note the attribute 'application-group=%{GLOBAL}', which is usually not required. It is important to configure it because of the mne library, as explained [here](https://serverfault.com/questions/514242/non-responsive-apache-mod-wsgi-after-installing-scipy/697251#697251?newreg=0819baeba10e4e92a0f459d4042ea98d)
 
 Enable nes.conf:
 
