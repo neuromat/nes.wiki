@@ -219,6 +219,7 @@ After, insert the following content remembering that the paths provided should b
 
     <VirtualHost *:80>
     	ServerName nes.app
+    	WSGIProcessGroup nes
     
     	DocumentRoot /var/www/nes-system/nes/patientregistrationsystem/qdc
     
@@ -234,7 +235,8 @@ After, insert the following content remembering that the paths provided should b
     	</Directory>
     
     	WSGIScriptAlias / /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc/wsgi.py application-group=%{GLOBAL}
-    
+    	WSGIDaemonProcess nes lang='en_US.UTF-8' locale='en_US.UTF-8'
+
     	Alias /static/ /var/www/nes-system/nes/patientregistrationsystem/qdc/static/ 
     
     	ErrorLog ${APACHE_LOG_DIR}/nes/ssl_error.log
