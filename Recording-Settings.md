@@ -1,4 +1,4 @@
-NES describes the actual, adjustable, parameters of the hardware that may change with each recording or dataset. For example, the sample rate of an data-acquisition or the settings of a filter.
+NES describes the actual, adjustable, parameters of the hardware that may change with each recording or dataset. For example, the sample rate of a data-acquisition or the settings of a filter.
 The settings that are supported by NES are: 
 
 * [[ EEG Settings | EEG settings]] 
