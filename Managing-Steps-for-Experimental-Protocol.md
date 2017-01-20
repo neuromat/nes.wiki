@@ -68,7 +68,7 @@ Both a _task for the experimenter_ or a _task for the subject_ contains:
 
 #### EEG
 
-A _EEG_ step represents that a [[Electroencephalography| https://en.wikipedia.org/wiki/Electroencephalography]] will be performed in this moment of the experiment. The setting of this step must be registered previously and defines how all EEG equipment are configured. An EEG step contains:
+A _EEG_ step represents that an [[Electroencephalography| https://en.wikipedia.org/wiki/Electroencephalography]] will be performed in this moment of the experiment. The setting of this step must be registered previously and defines how all EEG equipment are configured. An EEG step contains:
 * An identification (required);
 * A duration;
 * A description;
