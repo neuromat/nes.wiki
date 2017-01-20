@@ -70,7 +70,7 @@ This section shows in which experimental protocols this questionnaire is used.
 ![Screenshot of the part of the screen that shows the uses of the questionnaire in experiments]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_view_use_in_experiments.png)
 
-This is only an informative section. To be able to start o continue a fill or to get more information about the fields see [Questionnaires of the Experimental Protocol | Group-of-Participants#questionnaires-of-the-experimental-protocol].
+This is only an informative section. To be able to start or continue a fill or to get more information about the fields see [Questionnaires of the Experimental Protocol | Group-of-Participants#questionnaires-of-the-experimental-protocol].
 
 #### Deleting a Questionnaire
 
