@@ -2,7 +2,7 @@ A questionnaire created in LimeSurvey can only be used on the NES system if it h
 
 * The questionnaire must have [[token-based response persitence | How-to-Integrate-NES-and-LimeSurvey-Questionnaire#persistence-answers-based-on-access-codes]]
 * The questionnaire must have a [[group of hidden questions called NESIdentification | How-to-Integrate-NES-and-LimeSurvey-Questionnaire#group-of-hidden-questions-called-nesidentification]]
-* The questionnaire must use [[token-based access control | How-to-Integrate-NES-and-LimeSurvey-Questionnaire#access-codes-to-control-the-fill-permissions]]
+* The questionnaire must use [[token-based access control | How-to-Integrate-NES-and-LimeSurvey-Questionnaire#token-based-access-control]]
 
 To assign these three properties to a questionnaire, follow the instructions presented in the following sections.
 
