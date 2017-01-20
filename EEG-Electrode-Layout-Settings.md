@@ -16,7 +16,7 @@ Note: If the wanted manufacturer, identification and/or the electrode localizati
 
 ### Electrode position setting
 
-In this tab is possible to see the image map of the electrode system selected. In the right side of the page is shown, the electrode positions used in the experiment. The positions are labeled with the reference name of the system selected.  
+In this tab is possible to see the image map of the electrode system selected. In the right side of the page is shown the electrode positions used in the experiment. The positions are labeled with the reference name of the system selected.  
 In the editing mode is possible to change the electrode position used by clicking in the check box to enable or disable the position selected. The image map will change showing the choices done. 
 
 Note: If the wanted image map does not exist, this should be added in the [[equipment set up | equipment set up ]] module in the item Electrode Localization System. 
