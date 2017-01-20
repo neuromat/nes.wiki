@@ -78,7 +78,7 @@ A _EEG_ step represents that an [[Electroencephalography| https://en.wikipedia.o
 
 #### EMG
 
-A _EMG_ step represents that a [[Electromyography| https://en.wikipedia.org/wiki/Electromyography]] will be performed in this moment of the experiment. An EMG step contains:
+An _EMG_ step represents that a [[Electromyography| https://en.wikipedia.org/wiki/Electromyography]] will be performed in this moment of the experiment. An EMG step contains:
 * An identification (required);
 * A duration;
 * A description.
