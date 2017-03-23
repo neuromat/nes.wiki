@@ -88,6 +88,10 @@ The virtualenv must be created with the correct python version:
      sudo virtualenv nes-system -p /usr/bin/python3.4
 
 
+#### Graphviz installation
+
+     sudo apt-get install graphviz
+
 #### NES source-code and additional modules
 
 Firstly, access the directory configured in the Apache as DocumentRoot (default is /var/www).
