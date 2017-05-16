@@ -1,12 +1,3 @@
-NES offers the possibility of exporting data. This page about export is divided into the following sections:
-* [[Introduction | Export#introduction]]
-* [[General Information | Export#general-information]]
-* [[Questionnaire Information | Export#questionnaire-information]]
-* [[Participants | Export#participants]]
-* [[Diagnosis | Export#diagnosis]]
-* [[Executing a export | Export#executing-a-export]]
-
-### Introduction
 Export is a way to transfer data from NES and LimeSurvey questionnaires (connected to NES) to files in "csv" (comma separated values) format. A zipped file is created with various types of data, like questionnaire, participant and diagnosis. 
 
 Only users that have [[permission | permissions]] to run export can see this option in the menu. 
@@ -18,6 +9,13 @@ Before export runs, it is necessary to select data from participants that will b
 Data from questionnaire evaluation, participants and diagnosis are offered to export.
 
 ![Screenshot showing export screen](nes/resources/Experiment data.png)
+
+NES offers the possibility of exporting data. This page about export is divided into the following sections:
+* [[General Information | Export#general-information]]
+* [[Questionnaire Information | Export#questionnaire-information]]
+* [[Participants | Export#participants]]
+* [[Diagnosis | Export#diagnosis]]
+* [[Executing a export | Export#executing-a-export]]
 
 ### General Information
 In this section, you configure the structure of the directory where questionnaire will be stored, the questionnaire evaluation headings and responses format that will be exported from information at LimeSurvey.
