@@ -14,5 +14,4 @@ This module allows to register all the equipments and materials that are involve
 * [[Muscle]]
 * [[EMG Placement System]]
 
-![Screenshot of the screen Equipment]
-(https://github.com/neuromat/nes/blob/dev/resources/Equipment%20module%20v0.10.png)
+![Screenshot of the screen Equipment](https://github.com/neuromat/nes/blob/dev/resources/Equipment%20module%20v0.10.png)
