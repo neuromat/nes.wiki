@@ -13,6 +13,6 @@ To attach a TMS data file is necessary fill the following information:
 
 To setting the hotspot position select the system used to describe the position of hotspot. A example is shown in the picture below:
 
-![Screenshot of the screen for create a hotspot setting](https://github.com/neuromat/nes/blob/dev/resources/TMS_subject_hotspot_view.png)
+![Screenshot of the screen for create a hotspot setting](https://github.com/neuromat/nes/blob/dev/TMS_subject_hotspot_view.png)
 
 [[ Back to add Raw data file | Raw data and additional files ]]
