@@ -12,7 +12,7 @@ Export is a way to transfer data from NES and LimeSurvey questionnaires (connect
 Only users that have [[permission | permissions]] to run export can see this option in the menu. 
 
 ![Screenshot showing menu with export option]
-(https://github.com/neuromat/nes/blob/dev/resources/export_menu.png)
+(https://github.com/neuromat/nes/blob/dev/resources/Export%20menu.png)
 
 Before export runs, it is necessary to select data from participants that will be exported. You see more details on participation selection [[Search| search]] .
 
