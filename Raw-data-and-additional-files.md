@@ -4,6 +4,10 @@ Once the group of participants and their experimental protocol is determined, th
 ![Screenshot of the screen for upload files]
 (https://github.com/neuromat/nes/blob/dev/resources/Files_upload.png)
 
+
+![abcdef]
+(https://github.com/neuromat/nes/blob/dev/resources/EEG%20Setting%20add%20v0.10.png)
+
 More details about the screens for attaching files, are shown in the following links:
 
 * [[Attach Term of consent | Raw data and additional files#attach-term-of-consent]]
