@@ -76,3 +76,5 @@ After selecting fields to be exported, click _Run_ button in order to start the 
 You can also click _Cancel_ button to cancel the export process (only if process has not been started yet).
 
 ![Screenshot showing run and cancel buttons to export](https://raw.githubusercontent.com/neuromat/nes/dev/resources/run_cancel_export.png)
+
+[[Back to export menu | Export]]
