@@ -35,7 +35,7 @@ The picture below shows the screen to attach EMG raw file. In this screen you wi
 
 ### Attach TMS raw file format
 
-![Screenshot of the screen for upload TMS raw file format](https://github.com/neuromat/nes/blob/dev/resources/TMS_subject_datafile.png)
+![Screenshot of the screen for upload TMS raw file format](https://github.com/neuromat/nes/blob/dev/TMS_subject_datafile.png)
 
 * [[New TMS data file description | New TMS data file]]
 
