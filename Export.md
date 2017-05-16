@@ -18,7 +18,7 @@ Before export runs, it is necessary to select data from participants that will b
 
 Data from questionnaire evaluation, participants and diagnosis are offered to export.
 
-![Screenshot showing export screen](https://raw.githubusercontent.com/neuromat/nes/dev/resources/export_screen.png)
+![Screenshot showing export screen](nes/resources/Experiment data.png)
 
 ### General Information
 In this section, you configure the structure of the directory where questionnaire will be stored, the questionnaire evaluation headings and responses format that will be exported from information at LimeSurvey.
