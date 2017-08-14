@@ -14,7 +14,6 @@ The interfaces of this version of NES are only in Portuguese, so the screenshots
 
 On the top of most of the pages of NES, you can see a [breadcrumb](https://en.wikipedia.org/wiki/Breadcrumb_(navigation)).
 
-![Screenshot showing an example of breadcrumb]
-(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_breadcrumb_diag_exam.png)
+![Screenshot showing an example of breadcrumb](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_breadcrumb_diag_exam.png)
 
 Each link is a shortcut that allows you to go back to the specific screen. For example, if you want to go back to the Participants screen, you do not need to click *Back* button many times, but go directly to there through the Participants link.
