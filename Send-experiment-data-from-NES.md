@@ -1,0 +1,1 @@
+To send experiment data from NES to NeuroMat Open Database is necessary to update the NES local configuration.
