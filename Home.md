@@ -4,13 +4,15 @@
 ## Features
 * NES allows to register the experimental protocol in a textual format.
 * Various type of experiment data and metadata can be stored at each step of the experimental protocol.
-* NES provides a unified repository (database) for the experimental data of an entire research laboratory, group, or project. 
 * This NES database is not public use. NES is installed in a laboratory computer machine that is controlled and managed by the laboratory.
+* NES allows to export all data and metadata of the experiments which it stores. 
 
 ## Integration with the NeuroMat Open Database
 Several installations of NES can send experiment data to the NeuroMat Open Database where the experiments will be made publicly available.
 The integration of NES with the NeuroMat Open Database is currently being developed. Through NES, a researcher will be able to send the data and metadata of his/her experiments to the NeuroMat Open Database.  
 The data is anonymized before being sent from NES to the Open Database; no sensitive data leaves NES or is stored in the Open Database. When a new dataset of an experiment arrives at the Open Database, it will be evaluated by a curatorial committee. The committee will analyze if the dataset is appropriate for publication on the NeuroMat Open Database. The researcher will be notified of the status of his/her data submission. After approval, the dataset will be made publicly available on the NeuroMat Open Database web portal.
+
+* 
  
 
 ## Documentation
