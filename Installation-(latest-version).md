@@ -23,67 +23,35 @@ Latest version of NES works only with Python 3.
 
 4. Next steps will be executed inside virtualenv.
 
+   cd nes-system
 
+5. Clone the NES. Check the latest TAG version [here](https://github.com/neuromat/nes/releases):
 
-And clone the NES project and checkout the current version:
+   git clone -b TAG-X.X https://github.com/neuromat/nes.git
 
-    sudo git clone -b TAG-0.12.0 https://github.com/neuromat/nes.git
-
-  
-After download the source-code, install the additional python packages using the requirements file:
+6. After download the source-code, install the additional python packages using the requirements file and create a new directory, called media:
 
     cd nes/patientregistrationsystem/qdc/
     pip install -r requirements.txt
+    mkdir media
 
-
-Now you need to install the NWB package, that is installed from the source-code:
+7. Now you need to install the NWB package, that is installed from the source-code:
 
     cd ../../..
     git clone https://github.com/AllenInstitute/nwb-api.git
     cd nwb-api/ainwb
     python setup.py install
 
-
-And come back to NES directory:
-
-    cd ../../nes/patientregistrationsystem/qdc/
-
-
-Create a new directory, called media, and change its ownership:
-
-    mkdir media
+#### Deploying NES with Apache, PostgreSQL and mod_wsgi 
 
     sudo chown -R www-data media
 
 
-### Create wsgi.py file (development environment)
+##### Modify the wsgi.py file
 
-If you are creating a development environment, you have to create the `wsgi.py` file in the sub-directory `qdc` (qdc/wsgi.py) using the code below or downloading [here](https://raw.githubusercontent.com/neuromat/nes/DEV-0.3.0/resources/wsgi/wsgi_dev_template.py) (remembering to rename it to `wsgi.py` on qdc sub-directory):
+Edit wsgi.py:
 
-    """
-    WSGI config for qdc project.
-    
-    It exposes the WSGI callable as a module-level variable named ``application``.
-    
-    For more information on this file, see
-    https://docs.djangoproject.com/en/1.6/howto/deployment/wsgi/
-    """
-    
-    import os
-    os.environ.setdefault("DJANGO_SETTINGS_MODULE", "qdc.settings")
-    
-    from django.core.wsgi import get_wsgi_application
-    application = get_wsgi_application()
-
-
-### Create wsgi.py file (production environment)
-
-If you are installing in the production environment, you have to create the `wsgi.py` file in the sub-directory `qdc` (qdc/wsgi.py) using the code below or downloading [here](https://raw.githubusercontent.com/neuromat/nes/DEV-0.3.0/resources/wsgi/wsgi_prod_template.py) (remembering to rename it to `wsgi.py` on qdc sub-directory).
-
-Create/Edit wsgi.py:
-
-    sudo nano qdc/wsgi.py
-
+    nano qdc/wsgi.py
 
 The file must contain:
 
@@ -95,20 +63,14 @@ The file must contain:
     For more information on this file, see
     https://docs.djangoproject.com/en/1.6/howto/deployment/wsgi/
     """
-    # import os
-    # os.environ.setdefault("DJANGO_SETTINGS_MODULE", "qdc.settings")
-    # from django.core.wsgi import os
-    # os.environ.setdefault("DJANGO_SETTINGS_MODULE", "qdc.settings")
-    # from django.core.wsgi import get_wsgi_application
-    # application = get_wsgi_application()
-
     import os
     import sys
     import site
 
     # Add the site-packages of the chosen virtualenv to work with
-    site.addsitedir('/var/www/nes-system/lib/python3.4/site-packages')
+    site.addsitedir('/var/www/nes-system/lib/python3.5/site-packages')
 
+    # Add the paths according to your installation
     paths = ['/var/www', '/var/www/nes-system', '/var/www/nes-system/nes', '/var/www/nes-system/nes/patientregistrationsystem', '/var/www/nes-system/nes/patientregistrationsystem/qdc',]
 
     for path in paths:
@@ -124,21 +86,14 @@ The file must contain:
     application = get_wsgi_application()
 
 
-#### Create apache's log directory for NES:
-
-    cd /var/log/apache2
-    sudo mkdir nes
-
-#### Configuration of the MOD_WSGI as a default virtual host
-
-Open the configuration file as follows:
+##### Create a virtual host
 
     sudo nano /etc/apache2/sites-available/nes.conf
 
-After, insert the following content remembering that the paths provided should be changed according to the configuration used in the installation:
+After, insert the following content remembering that the paths and the ServerName provided should be changed according to your installation:
 
     <VirtualHost *:80>
-    	ServerName nes.app
+    	ServerName nes.example.com
     	WSGIProcessGroup nes
     
     	DocumentRoot /var/www/nes-system/nes/patientregistrationsystem/qdc
@@ -159,10 +114,9 @@ After, insert the following content remembering that the paths provided should b
 
     	Alias /static/ /var/www/nes-system/nes/patientregistrationsystem/qdc/static/ 
     
-    	ErrorLog ${APACHE_LOG_DIR}/nes/ssl_error.log
+    	ErrorLog ${APACHE_LOG_DIR}/nes_ssl_error.log
     	LogLevel warn
-    	CustomLog ${APACHE_LOG_DIR}/nes/ssl_access.log combined
-    
+    	CustomLog ${APACHE_LOG_DIR}/nes_ssl_access.log combined
     </VirtualHost>
 
 
@@ -174,9 +128,9 @@ Enable nes.conf:
 
     cd /etc/apache2/sites-available
 
-    sudo a2ensite nes
+    a2ensite nes
 
-    sudo service apache2 reload
+    systemctl reload apache2
 
 
 #### Local settings file
