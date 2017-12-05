@@ -32,13 +32,16 @@
 
    > git clone -b TAG-X.X https://github.com/neuromat/nes.git
 
-7. After download the source-code, install the additional python packages using the requirements file and create a new directory, called media:
+7. After download the source-code, install the additional python packages using the requirements file and create the directories media and static:
+
 
     > cd nes/patientregistrationsystem/qdc/
 
     > pip install -r requirements.txt
 
     > mkdir media
+
+    > mkdir static
 
 8. Now you need to install the NWB package, that is installed from the source-code:
 
@@ -158,13 +161,21 @@ After, insert the following content remembering that the paths and the ServerNam
     > systemctl reload apache2
 
 
-8. Edit local settings file to configure the database
+8. Loading initial data (Look at [[Script for Creating Initial Data]] to see more details):
+
+    > chmod +x add_initial_data.py
+
+    > python manage.py shell < add_initial_data.py
+
+    > python manage.py loaddata load_initial_data.json
+
+8. Edit local settings file to configure the database and the DocumentRoot:
 
     > cd /var/www/nes-system/nes/patientregistrationsystem/qdc
 
     > nano qdo/settings_local.py
 
-* `DATABASES` settings: 
+ STATIC_ROOT = '/var/www/nes-system/nes/patientregistrationsystem/qdc/static'
 
  | Fields    | Description                  | Example               |
  | --------- | ---------------------------- | --------------------- |
@@ -173,19 +184,9 @@ After, insert the following content remembering that the paths and the ServerNam
  | PASSWORD  | Password database user name  | your_password         |
  | HOST      | Database host name or IP     | localhost             |
 
+9. Managing static directory
 
-9. Loading initial data
-
-    > chmod +x add_initial_data.py
-
-    > python manage.py shell < add_initial_data.py
-
-Look at [[Script for Creating Initial Data]] to see more details.
-
-
-#### Loading NES initial data
-
-    python manage.py loaddata load_initial_data.json
+    > python manage.py collectstatic
 
 
 #### Loading ICD data
@@ -233,25 +234,7 @@ After the instructions above, you have ICD data in portuguese. To translate it t
     python manage.py import_icd --en <file_path>/icdClaML2016ens.xml
 
 
-#### Managing static directory
 
-    cd /var/www/nes-system/nes/patientregistrationsystem/qdc
-
-    mkdir static
-
-    sudo chown -R root static
-
-    sudo nano qdc/settings_local.py
-
-
-Edit the following line from file:
-
-    STATIC_ROOT = '/var/www/nes-system/nes/patientregistrationsystem/qdc/static'
-
-
-From the project directory, run the following command to collect the static files:
-
-    python manage.py collectstatic
 
 
 #### Finishing NES installation
