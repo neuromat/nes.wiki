@@ -234,68 +234,6 @@ After the instructions above, you have ICD data in portuguese. To translate it t
     python manage.py import_icd --en <file_path>/icdClaML2016ens.xml
 
 
-
-
-
-#### Finishing NES installation
-
-For the changes to take effects, restart Apache running the command:
-
-    sudo service apache2 restart
-
-Verify NES is working:
-
-    python manage.py runserver
-
-
-It will appear the following messages, if it is running correctly:
-
-    Validating models...
-    0 errors found
-    February 05, 2016 - 18:07:22
-    Django version 1.6.6, using settings 'qdc.settings'
-    Starting development server at http://127.0.0.1:8000/
-    Quit the server with CONTROL-C.
-
-Go to web browser and type:
-
-    http://127.0.0.1:8000/home
-
-And you should see NES login screen. Login using information from [[Important Information| Installation#important-information]] section.
-
-You can use NES for a while, without changing questionnaires, because LimeSurvey is not installed yet.
-
-Type `CONTROL-C` at the terminal to leave the test environment.
-
-#### References
-
-
--  [Apache2 and MOD_WSGI](https://www.digitalocean.com/community/tutorials/how-to-run-django-with-mod_wsgi-and-apache-with-a-virtualenv-python-environment-on-a-debian-vps)
-
--  [Virtual Hosts configuration in the Apache](https://www.digitalocean.com/community/tutorials/how-to-run-django-with-mod_wsgi-and-apache-with-a-virtualenv-python-environment-on-a-debian-vps)
-
--  [Git](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-04)
-
--  [Python-PIP](https://pip.pypa.io/en/latest/installing.html#using-the-installer)
-
--  [Django installer](https://www.djangoproject.com/download/#.html)
-
-
-#### Configuring hosts files
-
-If you want to configure your server to find NES application, you could configure hosts file as follow:
-
-    sudo nano /etc/hosts
-
-Add a line to map the server to the NES application configured in Apache:
-
-    <IP_server_or_server_name> nes.app
-
-And reload Apache:
-
-    sudo service apache2 reload
-
-
 ### Next steps 
 1. [[Administration Interface]]
 1. [[LimeSurvey Installation| LimeSurvey]]
