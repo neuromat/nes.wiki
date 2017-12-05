@@ -1,48 +1,58 @@
 ### Tutorial to install the latest version of NES.
 
 #### Important technical information
-This guide walks through an installation by using packages available through Debian 9 (code name: Stretch), but can easily be adapted to other Unix operating systems.
-
-Using virtualenv to install NES is recommended. This is because when you use virtualenv, you create an isolated environment with its own installation directories.
-
-Latest version of NES works only with Python 3.
+* This guide walks through an installation by using packages available through Debian 9 (code name: Stretch), but can easily be adapted to other Unix operating systems.
+* Using virtualenv to install NES is recommended. This is because when you use virtualenv, you create an isolated environment with its own installation directories.
+* Latest version of NES works only with Python 3.
+* Before installing your software, you should first prepare a place for it to live. For demonstration purposes, we will use the /var/www directory. 
 
 #### Initial setup
 
-1. You need to install some packages:
+1. Before running through the steps of this tutorial, make sure that all of your repositories are up to date:
 
-    apt-get install python-pip git virtualenv graphviz
+    > apt-get update
 
-2. Create the virtualenv (check the correct python version you are using):
+2. Install some packages:
 
-    virtualenv nes-system -p /usr/bin/python3.5
+    > apt-get install python-pip git virtualenv graphviz
 
-3. Run the following to activate this new virtual environment:
+3. Create the virtualenv (check the correct python version you are using):
 
-    source nes-system/bin/activate
+    > virtualenv nes-system -p /usr/bin/python3.5
 
-4. Next steps will be executed inside virtualenv.
+4. Run the following to activate this new virtual environment:
 
-   cd nes-system
+    > source nes-system/bin/activate
 
-5. Clone the NES. Check the latest TAG version [here](https://github.com/neuromat/nes/releases):
+5. Next steps will be executed inside virtualenv.
 
-   git clone -b TAG-X.X https://github.com/neuromat/nes.git
+    > cd nes-system
 
-6. After download the source-code, install the additional python packages using the requirements file and create a new directory, called media:
+6. Clone the NES. Check the latest TAG version [here](https://github.com/neuromat/nes/releases):
 
-    cd nes/patientregistrationsystem/qdc/
-    pip install -r requirements.txt
-    mkdir media
+   > git clone -b TAG-X.X https://github.com/neuromat/nes.git
 
-7. Now you need to install the NWB package, that is installed from the source-code:
+7. After download the source-code, install the additional python packages using the requirements file and create a new directory, called media:
 
-    cd ../../..
-    git clone https://github.com/AllenInstitute/nwb-api.git
-    cd nwb-api/ainwb
-    python setup.py install
+    > cd nes/patientregistrationsystem/qdc/
+
+    > pip install -r requirements.txt
+
+    > mkdir media
+
+8. Now you need to install the NWB package, that is installed from the source-code:
+
+    > cd ../../..
+
+    > git clone https://github.com/AllenInstitute/nwb-api.git
+
+    > cd nwb-api/ainwb
+
+    > python setup.py install
 
 #### Deploying NES with Apache, PostgreSQL and mod_wsgi 
+
+1. Install the packages:
 
     sudo chown -R www-data media
 
