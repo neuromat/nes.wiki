@@ -86,9 +86,9 @@ Edit the database to use the user/password/database created in the previous step
     DATABASES = {
         'default': {
             'ENGINE': 'django.db.backends.postgresql_psycopg2',
-            'NAME': 'database_name',
-            'USER': 'user',
-            'PASSWORD': 'password',
+            'NAME': 'nes',
+            'USER': 'nes',
+            'PASSWORD': 'your_password',
             'HOST': 'localhost',
         }
     }
