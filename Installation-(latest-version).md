@@ -184,6 +184,8 @@ After, insert the following content remembering that the paths and the ServerNam
 
     > STATIC_ROOT = '/usr/local/nes-system/nes/patientregistrationsystem/qdc/static'
 
+    Then run the command: 
+
     > python manage.py collectstatic
 
 10. Enable the virtual host:
