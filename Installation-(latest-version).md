@@ -184,7 +184,7 @@ After, insert the following content remembering that the paths and the ServerNam
 
 9. Managing static file
 
-    > nano settings_local.py
+    > nano qdc/settings_local.py
 
 Edit the STATIC_ROOT line:
 
