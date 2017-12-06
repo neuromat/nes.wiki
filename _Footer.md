@@ -1,2 +1,2 @@
 
-NES version 1.20.0
+NES version 1.27.0
