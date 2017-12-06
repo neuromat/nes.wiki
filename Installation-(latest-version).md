@@ -1,5 +1,7 @@
 ### Tutorial to install the latest version of NES.
 
+In this guide, we will demonstrate how to install and configure NES in a Python virtual environment. We'll then set up PostgreSQL and Apache. 
+
 #### Important technical information
 * This guide walks through an installation by using packages available through Debian 9 (code name: Stretch), but can easily be adapted to other Unix operating systems.
 * Using virtualenv to install NES is recommended. This is because when you use virtualenv, you create an isolated environment with its own installation directories.
@@ -17,6 +19,8 @@
     > apt-get install python-pip git virtualenv graphviz
 
 3. Create the virtualenv (check the correct python version you are using):
+
+    > cd /var/www
 
     > virtualenv nes-system -p /usr/bin/python3.5
 
