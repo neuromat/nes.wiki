@@ -192,7 +192,7 @@ Edit the STATIC_ROOT line:
 
 Then run the command: 
 
-    > python manage.py collectstatic
+> python manage.py collectstatic
 
 10. Enable the virtual host:
 
