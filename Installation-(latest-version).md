@@ -74,7 +74,7 @@ In this guide, we will demonstrate how to install and configure NES in a Python 
 
     > exit
 
-3. Use this [template](https://raw.githubusercontent.com/neuromat/nes/DEV-0.3.0/resources/settings/settings_local_template.py) to create a file called settings_local.py and configure the database:
+3. Use this [template](https://raw.githubusercontent.com/neuromat/nes/dev/resources/settings/settings_local_template.py) to create a file called settings_local.py and configure the database:
 
     > cd /usr/local/nes-system/nes/patientregistrationsystem/qdc/qdc
 
