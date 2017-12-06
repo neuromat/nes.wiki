@@ -64,7 +64,7 @@ In this guide, we will demonstrate how to install and configure NES in a Python 
 
     > apt-get install apache2 libapache2-mod-wsgi-py3 postgresql
 
-2. Create user and database (you will set this user/password/database at the settings_local.py file)
+2. Create user and database (you will use this user/password/database in the next step)
 
     > su - postgres
 
