@@ -80,12 +80,19 @@ In this guide, we will demonstrate how to install and configure NES in a Python 
 
     > nano settings_local.py
 
- | Fields    | Description                  | Example               |
- | --------- | ---------------------------- | --------------------- |
- | NAME      | Database name                | nes                   |
- | USER      | Database user name           | nes                   |
- | PASSWORD  | Password database user name  | your_password         |
- | HOST      | Database host name or IP     | localhost             |
+Edit the database to use the user/password/database created in the previous step
+
+    # Database
+    # https://docs.djangoproject.com/en/1.6/ref/settings/#databases
+    DATABASES = {
+        'default': {
+            'ENGINE': 'django.db.backends.postgresql_psycopg2',
+            'NAME': 'database_name',
+            'USER': 'user',
+            'PASSWORD': 'password',
+            'HOST': 'localhost',
+        }
+    }
 
 4. Create tables:
 
