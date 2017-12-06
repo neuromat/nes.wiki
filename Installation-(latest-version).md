@@ -182,7 +182,7 @@ After, insert the following content remembering that the paths and the ServerNam
 
     > python manage.py loaddata load_initial_data.json
 
-9. Managing static directory
+9. Managing static file
 
     > nano settings_local.py
 
@@ -190,12 +190,11 @@ Edit the STATIC_ROOT line:
 
     STATIC_ROOT = '/usr/local/nes-system/nes/patientregistrationsystem/qdc/static'
 
-
-    Then run the command: 
+10. Collects the static files into STATIC_ROOT: 
 
     > python manage.py collectstatic
 
-10. Enable the virtual host:
+11. Enable the virtual host:
 
     > a2ensite nes
 
