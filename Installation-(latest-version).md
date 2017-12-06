@@ -74,9 +74,20 @@ In this guide, we will demonstrate how to install and configure NES in a Python 
 
     > exit
 
-3. Create tables:
+3. Use this [template](https://raw.githubusercontent.com/neuromat/nes/DEV-0.3.0/resources/settings/settings_local_template.py) to create a file called settings_local.py and configure the database:
 
-    > cd /var/www/nes-system/nes/patientregistrationsystem/qdc
+    > cd /usr/local/nes-system/nes/patientregistrationsystem/qdc/qdc
+
+    > nano settings_local.py
+
+ | Fields    | Description                  | Example               |
+ | --------- | ---------------------------- | --------------------- |
+ | NAME      | Database name                | nes                   |
+ | USER      | Database user name           | nes                   |
+ | PASSWORD  | Password database user name  | your_password         |
+ | HOST      | Database host name or IP     | localhost             |
+
+4. Create tables:
 
     > python manage.py migrate
 
@@ -103,10 +114,10 @@ The file must contain:
     import site
 
     # Add the site-packages of the chosen virtualenv to work with
-    site.addsitedir('/var/www/nes-system/lib/python3.5/site-packages')
+    site.addsitedir('/usr/local/nes-system/lib/python3.5/site-packages')
 
     # Add the paths according to your installation
-    paths = ['/var/www', '/var/www/nes-system', '/var/www/nes-system/nes', '/var/www/nes-system/nes/patientregistrationsystem', '/var/www/nes-system/nes/patientregistrationsystem/qdc',]
+    paths = ['/usr/local', '/usr/local/nes-system', '/usr/local/nes-system/nes', '/usr/local/nes-system/nes/patientregistrationsystem', '/usr/local/nes-system/nes/patientregistrationsystem/qdc',]
 
     for path in paths:
         if path not in sys.path:
@@ -115,7 +126,7 @@ The file must contain:
     os.environ.setdefault("DJANGO_SETTINGS_MODULE", "qdc.settings")
 
     # Activate virtual env
-    activate_env=os.path.expanduser("/var/www/nes-system/bin/activate_this.py")
+    activate_env=os.path.expanduser("/usr/local/nes-system/bin/activate_this.py")
 
     from django.core.wsgi import get_wsgi_application
     application = get_wsgi_application()
@@ -130,23 +141,23 @@ After, insert the following content remembering that the paths and the ServerNam
     	ServerName nes.example.com
     	WSGIProcessGroup nes
     
-    	DocumentRoot /var/www/nes-system/nes/patientregistrationsystem/qdc
+    	DocumentRoot /usr/local/nes-system/nes/patientregistrationsystem/qdc
     
     	<Directory />
     		Options FollowSymLinks
     		AllowOverride None
     	</Directory>
     
-    	Alias /media/ /var/www/nes-system/nes/patientregistrationsystem/qdc/media/ 
+    	Alias /media/ /usr/local/nes-system/nes/patientregistrationsystem/qdc/media/ 
     
-    	<Directory "/var/www/nes-system/nes/patientregistrationsystem/qdc">
+    	<Directory "/usr/local/nes-system/nes/patientregistrationsystem/qdc">
     		Require all granted
     	</Directory>
     
-    	WSGIScriptAlias / /var/www/nes-system/nes/patientregistrationsystem/qdc/qdc/wsgi.py application-group=%{GLOBAL}
+    	WSGIScriptAlias / /usr/local/nes-system/nes/patientregistrationsystem/qdc/qdc/wsgi.py application-group=%{GLOBAL}
     	WSGIDaemonProcess nes lang='en_US.UTF-8' locale='en_US.UTF-8'
 
-    	Alias /static/ /var/www/nes-system/nes/patientregistrationsystem/qdc/static/ 
+    	Alias /static/ /usr/local/nes-system/nes/patientregistrationsystem/qdc/static/ 
     
     	ErrorLog ${APACHE_LOG_DIR}/nes_ssl_error.log
     	LogLevel warn
@@ -173,21 +184,6 @@ After, insert the following content remembering that the paths and the ServerNam
     > python manage.py shell < add_initial_data.py
 
     > python manage.py loaddata load_initial_data.json
-
-8. Edit local settings file to configure the database and the DocumentRoot:
-
-    > cd /var/www/nes-system/nes/patientregistrationsystem/qdc
-
-    > nano qdo/settings_local.py
-
- STATIC_ROOT = '/var/www/nes-system/nes/patientregistrationsystem/qdc/static'
-
- | Fields    | Description                  | Example               |
- | --------- | ---------------------------- | --------------------- |
- | NAME      | Database name                | nes                   |
- | USER      | Database user name           | nes                   |
- | PASSWORD  | Password database user name  | your_password         |
- | HOST      | Database host name or IP     | localhost             |
 
 9. Managing static directory
 
