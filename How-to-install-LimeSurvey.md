@@ -89,3 +89,7 @@ After, insert the following content remembering that the paths and the ServerNam
     > a2ensite limesurvey
 
     > systemctl reload apache2
+
+10. Web-based configuration:
+
+Using a browser, access the server using the IP address of the machine or its name and complete the installation.
