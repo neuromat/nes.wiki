@@ -190,7 +190,7 @@ Edit the STATIC_ROOT line:
 
     STATIC_ROOT = '/usr/local/nes-system/nes/patientregistrationsystem/qdc/static'
 
-    Then run the command: 
+Then run the command: 
 
     > python manage.py collectstatic
 
