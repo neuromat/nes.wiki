@@ -16,11 +16,13 @@ In this guide, we will demonstrate how to install and configure NES in a Python 
 
 2. Install some packages:
 
-    > apt-get install python-pip git virtualenv graphviz
+    > apt-get install python-pip git virtualenv graphviz libpq-dev python-dev
+
+    > apt-get build-dep python-psycopg2
 
 3. Create the virtualenv (check the correct python version you are using):
 
-    > cd /var/www
+    > cd /usr/local
 
     > virtualenv nes-system -p /usr/bin/python3.5
 
@@ -36,16 +38,15 @@ In this guide, we will demonstrate how to install and configure NES in a Python 
 
    > git clone -b TAG-X.X https://github.com/neuromat/nes.git
 
-7. After download the source-code, install the additional python packages using the requirements file and create the directories media and static:
-
+7. Install additional python packages and create the directories media and static:
 
     > cd nes/patientregistrationsystem/qdc/
 
     > pip install -r requirements.txt
 
-    > mkdir media
+    > pip install -U mne
 
-    > mkdir static
+    > mkdir media static
 
 8. Now you need to install the NWB package, that is installed from the source-code:
 
@@ -61,7 +62,7 @@ In this guide, we will demonstrate how to install and configure NES in a Python 
 
 1. Install the packages:
 
-    > apt-get install apache2 libapache2-mod-wsgi-py3 postgresql build-dep python-psycopg2 libpq-dev python-dev
+    > apt-get install apache2 libapache2-mod-wsgi-py3 postgresql
 
 2. Create user and database (you will set this user/password/database at the settings_local.py file)
 
