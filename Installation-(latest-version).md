@@ -83,7 +83,6 @@ In this guide, we will demonstrate how to install and configure NES in a Python 
 Edit the database to use the user/password/database created in the previous step
 
     # Database
-    # https://docs.djangoproject.com/en/1.6/ref/settings/#databases
     DATABASES = {
         'default': {
             'ENGINE': 'django.db.backends.postgresql_psycopg2',
@@ -189,7 +188,7 @@ After, insert the following content remembering that the paths and the ServerNam
 
     Edit the STATIC_ROOT line:
 
-    > STATIC_ROOT = '/usr/local/nes-system/nes/patientregistrationsystem/qdc/static'
+    STATIC_ROOT = '/usr/local/nes-system/nes/patientregistrationsystem/qdc/static'
 
     Then run the command: 
 
