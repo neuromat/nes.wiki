@@ -91,11 +91,11 @@ In this guide, we will demonstrate how to install and configure NES in a Python 
 
     > python manage.py migrate
 
-4. Create superuser:
+5. Create superuser:
 
     > python manage.py createsuperuser
 
-5. Modify the wsgi.py file
+6. Modify the wsgi.py file
 
     > nano qdc/wsgi.py
 
@@ -131,7 +131,7 @@ The file must contain:
     from django.core.wsgi import get_wsgi_application
     application = get_wsgi_application()
 
-6. Create a virtual host
+7. Create a virtual host
 
     > nano /etc/apache2/sites-available/nes.conf
 
@@ -168,15 +168,6 @@ After, insert the following content remembering that the paths and the ServerNam
 * note the attribute 'application-group=%{GLOBAL}', which is usually not required. It is important to configure it because of the mne library, as explained [here](https://serverfault.com/questions/514242/non-responsive-apache-mod-wsgi-after-installing-scipy/697251#697251?newreg=0819baeba10e4e92a0f459d4042ea98d)
 * note the lines with the WSGIProcessGroup and WSGIDaemonProcess directives. They are important to configure the locale used by external libraries, as pydot. Without these directives, special characteres used by, for example, pydot, can not be accepted and an exception could be thrown. The tips were get [here](http://blog.dscpl.com.au/2014/09/setting-lang-and-lcall-when-using.html) and [here](http://modwsgi.readthedocs.io/en/develop/configuration-directives/WSGIDaemonProcess.html) the wsgi_mod configurations are explained. To configure the WSGIDaemonProcess directive properly, check the encode running the command "echo $LANG" in the terminal. Sometimes the server uses the "pt_BR.UTF-8", e.g.
 
-7. Enable the virtual host:
-
-    > cd /etc/apache2/sites-available
-
-    > a2ensite nes
-
-    > systemctl reload apache2
-
-
 8. Loading initial data (Look at [[Script for Creating Initial Data]] to see more details):
 
     > chmod +x add_initial_data.py
@@ -187,7 +178,19 @@ After, insert the following content remembering that the paths and the ServerNam
 
 9. Managing static directory
 
+    > nano settings_local.py
+
+    Edit the STATIC_ROOT line:
+
+    > STATIC_ROOT = '/usr/local/nes-system/nes/patientregistrationsystem/qdc/static'
+
     > python manage.py collectstatic
+
+10. Enable the virtual host:
+
+    > a2ensite nes
+
+    > systemctl reload apache2
 
 
 #### Loading ICD data
