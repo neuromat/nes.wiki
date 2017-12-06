@@ -186,7 +186,7 @@ After, insert the following content remembering that the paths and the ServerNam
 
     > nano settings_local.py
 
-    Edit the STATIC_ROOT line:
+Edit the STATIC_ROOT line:
 
     STATIC_ROOT = '/usr/local/nes-system/nes/patientregistrationsystem/qdc/static'
 
