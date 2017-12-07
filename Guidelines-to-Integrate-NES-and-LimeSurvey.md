@@ -24,7 +24,7 @@ At the `RPC interface enabled` option, change to `JSON-RPC` and click the `save 
 
 3. Check if your integration settings are working
 
-Click on the questionnaires link in the NES system menu, if everything is correct, you can already insert questionnaires, otherwise you will see an alert saying "_LimeSurvey unavailable. System running partially._".
+Click on the Questionnaires link in the NES system menu, if everything is correct, you can already insert questionnaires, otherwise you will see an alert saying "_LimeSurvey unavailable. System running partially._".
 
 If you already have a questionnaire included in LimeSurvey, you can go to [[Questionnaires]] to see how to use it.
 
