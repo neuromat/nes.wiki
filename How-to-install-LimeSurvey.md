@@ -4,7 +4,7 @@ In this guide, we will demonstrate how to install and configure LimeSurvey. We'l
 
 #### Important technical information
 * This guide walks through an installation by using packages available through Debian 9 (code name: Stretch), but can easily be adapted to other Unix operating systems.
-* For demonstration purposes, we will use the `/var/www` directory to deploy NES. 
+* For demonstration purposes, we will use the `/var/www` directory to deploy the LimeSurvey. 
 
 #### Initial setup
 
