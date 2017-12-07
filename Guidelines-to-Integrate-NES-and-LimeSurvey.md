@@ -22,7 +22,7 @@ Go to LimeSurvey and in `Global Settings` and then `Interfaces` tab:
 
 At the `RPC interface enabled` option, change to `JSON-RPC` and click the `save settings` button.
 
-* Check your integration settings are working
+3. Check your integration settings are working
 
 If you already have a questionnaire included in LimeSurvey, you can go to [[Questionnaires]] and see if the questionnaire appears for you at NES.
 
