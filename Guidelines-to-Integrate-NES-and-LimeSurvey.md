@@ -1,13 +1,20 @@
 After the installation of both [NES](https://github.com/neuromat/nes/wiki/Installation) and [LimeSurvey](https://github.com/neuromat/nes/wiki/How-to-install-LimeSurvey), there are some specific steps that have to be made before you can use NES and LimeSurvey together, as explained below.
 
-* Change settings_local.py
+1. Change settings_local.py
 
-As explained on [[Local Settings Configuration |Installation#local-settings-file]], the settings_local.py has specific information from LimeSurvey that should already be changed by now.
+Open the settings_local.py file and edit the lines about LimeSurvey. You need to set up a user with administrative privileges here:
 
-* Change LimeSurvey settings
+    # LimeSurvey configuration
+    LIMESURVEY = { 
+        'URL_API': 'http://example.limesurvey.server.com',
+        'URL_WEB': 'http://example.limesurvey.server.com',
+        'USER': 'limesurvey_admin_user',
+        'PASSWORD': 'limesurvey_password'
+    }
+
+2. Change LimeSurvey settings
 
 Log in as administrator at LimeSurvey/admin page.
-
 
 Go to LimeSurvey and in `Global Settings` and then `Interfaces` tab:
 
