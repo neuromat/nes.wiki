@@ -52,7 +52,7 @@ In this guide, we will demonstrate how to install and configure LimeSurvey. We'l
 
     > nano /etc/apache2/sites-available/limesurvey.conf
 
-After, insert the following content remembering that the paths and the ServerName provided should be changed according to your installation:
+Insert the following content, but remembering that the paths and the ServerName provided should be changed according to your installation:
 
     <VirtualHost *:80>
     	ServerName limesurvey.example.com
