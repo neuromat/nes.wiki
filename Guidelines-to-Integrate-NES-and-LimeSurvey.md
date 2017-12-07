@@ -1,4 +1,4 @@
-After the installation of both NES ([[Installation]]) and LimeSurvey ([[LimeSurvey]]) , there are some specific steps that have to be made before you can use NES and LimeSurvey together, as explained below.
+After the installation of both [NES](https://github.com/neuromat/nes/wiki/Installation) and [LimeSurvey](https://github.com/neuromat/nes/wiki/How-to-install-LimeSurvey), there are some specific steps that have to be made before you can use NES and LimeSurvey together, as explained below.
 
 * Change settings_local.py
 
