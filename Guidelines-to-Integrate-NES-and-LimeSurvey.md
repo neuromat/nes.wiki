@@ -1,6 +1,6 @@
 After the installation of both [NES](https://github.com/neuromat/nes/wiki/Installation) and [LimeSurvey](https://github.com/neuromat/nes/wiki/How-to-install-LimeSurvey), there are some specific steps that have to be made before you can use NES and LimeSurvey together, as explained below.
 
-1. Change the settings_local.py file. If you followed the installation steps as described here, this file is in `/usr/local/nes-system/nes/patientregistrationsystem/qdc/qdc/settings_local.py`
+1. Change the settings_local.py file. If you followed the installation steps as described [here](https://github.com/neuromat/nes/wiki/Installation), this file is in `/usr/local/nes-system/nes/patientregistrationsystem/qdc/qdc/settings_local.py`
 
 Open the settings_local.py file and edit the lines about LimeSurvey. You need to use a user with administrative privileges here:
 
