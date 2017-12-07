@@ -2,7 +2,7 @@ After the installation of both [NES](https://github.com/neuromat/nes/wiki/Instal
 
 1. Change settings_local.py
 
-Open the settings_local.py file and edit the lines about LimeSurvey. You need to set up a user with administrative privileges here:
+Open the settings_local.py file and edit the lines about LimeSurvey. You need to use a user with administrative privileges here:
 
     # LimeSurvey configuration
     LIMESURVEY = { 
@@ -22,7 +22,10 @@ Go to LimeSurvey and in `Global Settings` and then `Interfaces` tab:
 
 At the `RPC interface enabled` option, change to `JSON-RPC` and click the `save settings` button.
 
-3. Check your integration settings are working
+3. Check if your integration settings are working
+
+Click on the questionnaires link in the NES system menu, if everything is correct, you can already insert questionnaires, otherwise you will see an alert saying "_LimeSurvey unavailable. System running partially._".
+
 
 If you already have a questionnaire included in LimeSurvey, you can go to [[Questionnaires]] and see if the questionnaire appears for you at NES.
 
