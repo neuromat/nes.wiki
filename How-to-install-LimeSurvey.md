@@ -94,4 +94,10 @@ Insert the following content, but remembering that the paths and the ServerName 
 
 10. Web-based configuration:
 
-Using a browser, access the server using the IP address of the machine or its name and complete the installation.
+Using a browser, access the server using the IP address of the machine or its name and complete the installation. At this step you will:
+* select the language to be used
+* you have to agree with the license
+* see if you have all the packages needed installed
+* set the database (using the credentials of step 7)
+* create and populate the database 
+* create an administrator user
