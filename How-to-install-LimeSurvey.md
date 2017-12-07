@@ -58,27 +58,29 @@ After, insert the following content remembering that the paths and the ServerNam
     	ServerName limesurvey.example.com
 
     	DocumentRoot /var/www/limesurvey
-	<Directory />
-		Options FollowSymLinks
-		AllowOverride None
-	</Directory>
-	<Directory /var/www/limesurvey>
-		Options Indexes FollowSymLinks MultiViews
-		AllowOverride None
-		Order allow,deny
-		allow from all
-		AcceptPathInfo On
-	</Directory>
 
-	ScriptAlias /cgi-bin/ /usr/lib/cgi-bin/
-	<Directory "/usr/lib/cgi-bin">
-		AllowOverride None
-		Options +ExecCGI -MultiViews +SymLinksIfOwnerMatch
-		Order allow,deny
-		Allow from all
-	</Directory>
+    	<Directory />
+    	    	Options FollowSymLinks
+    	    	AllowOverride None
+    	</Directory>
 
-    
+    	<Directory /var/www/limesurvey>
+    	    	Options Indexes FollowSymLinks MultiViews
+    	    	AllowOverride None
+    	    	Order allow,deny
+    	    	allow from all
+    	    	AcceptPathInfo On
+    	</Directory>
+
+    	ScriptAlias /cgi-bin/ /usr/lib/cgi-bin/
+
+    	<Directory "/usr/lib/cgi-bin">
+    	    	AllowOverride None
+    	    	Options +ExecCGI -MultiViews +SymLinksIfOwnerMatch
+    	    	Order allow,deny
+    	    	Allow from all
+    	</Directory>
+
     	ErrorLog ${APACHE_LOG_DIR}/limesurvey_ssl_error.log
     	LogLevel warn
     	CustomLog ${APACHE_LOG_DIR}/limesurvey_ssl_access.log combined
