@@ -38,15 +38,13 @@ In this guide, we will demonstrate how to install and configure NES in a Python 
 
    > git clone -b TAG-X.X https://github.com/neuromat/nes.git
 
-7. Install additional python packages and create the directories media and static:
+7. Install additional python packages:
 
     > cd nes/patientregistrationsystem/qdc/
 
     > pip install -r requirements.txt
 
     > pip install -U mne
-
-    > mkdir media static
 
 8. Now you need to install the NWB package, that is installed from the source-code:
 
@@ -182,7 +180,9 @@ After, insert the following content remembering that the paths and the ServerNam
 
     > python manage.py loaddata load_initial_data.json
 
-9. Managing static file
+9. Managing static file:
+
+    > mkdir static
 
     > nano qdc/settings_local.py
 
@@ -194,7 +194,13 @@ Edit the STATIC_ROOT line:
 
     > python manage.py collectstatic
 
-11. Enable the virtual host:
+11. Create the media directory and change the owner:
+
+    > mkdir media
+
+    > chown -R www-data media 
+
+12. Enable the virtual host:
 
     > a2ensite nes
 
