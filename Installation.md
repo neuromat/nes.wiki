@@ -208,6 +208,6 @@ Edit the STATIC_ROOT line:
 
 
 ### Next steps 
-1. [[Administration Interface]]
 1. [[LimeSurvey Installation| LimeSurvey]]
 1. [[Guidelines to Integrate NES and LimeSurvey]]
+1. [[Administration Interface]]
