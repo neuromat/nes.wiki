@@ -8,6 +8,7 @@ In this section, you will find the following information:
     * [[Answered as Entrance Evaluation | Questionnaires#answered-as-entrance-evaluation]]
     * [[Use in Experiments | Questionnaires#use-in-experiments]] 
 * [[Deleting a Questionnaire | Questionnaires#deleting-a-questionnaire]]
+* [[Setting sensitive questions | Questionnaires#setting-sensitive-questions]]
 
 #### Questionnaires List
 
@@ -80,3 +81,10 @@ If you have the right [[permissions]], you can stop using this questionnaire in 
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_delete.png)
 
 A confirmation pop-up will be shown. Click either the *Delete* button to confirm deletion or *Cancel* button if you do not want to delete the questionnaire.
+
+#### Setting sensitive questions
+
+NES allows marks the sensitive questions by each questionnaire. These questions are not publicated when this questionnaire is sending to NeuroMatDB portal. To mark these sensitive questions, first click on the questionnaire title, the next page will appear:
+
+![Screenshot of the questionnaire details]()
+
