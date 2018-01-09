@@ -8,10 +8,7 @@ NES offers the possibility of creating studies. This page about studies is divid
 #### List of Studies
 To access the list of studies already registered in the system, click the _Study_ menu item. This screen allows the creation of a new study or the visualization of an existing study.
 
-![Screenshot of the screen for creating a new study or updating an existing one](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_study.png)
-
-![Screenshot showing the list of existing studies] 
-(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/list_of_studies.png)
+![Screenshot showing the list of existing studies](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/list_of_studies.png)
 
 #### Creating and Editing a Study
 A study contains:
