@@ -11,7 +11,6 @@ To access the list of studies already registered in the system, click the _Study
 ![Screenshot showing the list of existing studies]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/list_of_studies.png)
 
-
 #### Creating and Editing a Study
 A study contains:
 * A title (obligatory);
