@@ -24,7 +24,7 @@ This screen allows you to:
 
 Click the *Insert new questionnaire* button to include a new questionnaire.
 
-![Screenshot of the screen that allows you to register a new questionnaire ate NES]https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_insert.png)
+![Screenshot of the screen that allows you to register a new questionnaire ate NES](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_insert.png)
 
 From the questionnaire list, you select the questionnaire you want to register. Questionnaires in this list were previously created in LimeSurvey (see [[LimeSurvey]] to learn how to create a new questionnaire).
 
