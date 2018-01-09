@@ -24,7 +24,7 @@ This screen allows you to:
 
 Click the *Insert new questionnaire* button to include a new questionnaire.
 
-![Screenshot of the screen that allows you to register a new questionnaire ate NES](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_insert.png)
+![Screenshot of the screen that allows you to register a new questionnaire ate NES]https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_insert.png)
 
 From the questionnaire list, you select the questionnaire you want to register. Questionnaires in this list were previously created in LimeSurvey (see [[LimeSurvey]] to learn how to create a new questionnaire).
 
@@ -36,8 +36,7 @@ Click either *Save* button to include the questionnaire, or *Cancel* to go back 
 
 To see more information about a specific questionnaire, click the questionnaire link.
 
-![Screenshot of the screen that shows information about a questionnaire]
-(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_view_experiment.png)
+![Screenshot of the screen that shows information about a questionnaire](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_view_experiment.png)
 
 You are seeing 3 sections:
 * [[Questionnaire title and type | Questionnaires#questionnaire-title-and-type]]
@@ -46,28 +45,24 @@ You are seeing 3 sections:
 
 #### Questionnaire Title and Type
 
-![Screenshot of the part of the screen that shows the title and type of a questionnaire]
-(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_view_information.png)
+![Screenshot of the part of the screen that shows the title and type of a questionnaire](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_view_information.png)
 
 If you click the *Edit* button, you can change the questionnaire type. Mark the checkbox to indicate that this questionnaire should be answered by all participants registered at NES. Unmark the checkbox if this questionnaire can only be answered from inside an experiment. Questionnaires that are entrance evaluations can also be used inside an experiment.
 
-![Screenshot of the screen that allows to change the type of a questionnaire]
-(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_edit_information.png)
+![Screenshot of the screen that allows to change the type of a questionnaire](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_edit_information.png)
 
 
 #### Answered as Entrance Evaluation
 This section shows all the participants that have filled the questionnaire as an entrance evaluation. Even if the questionnaire is no longer an entrance evaluation, the fill made while it was an entrance evaluation are also listed here. If it is an entrance evaluation, you will also see all the participants who should answer this questionnaire.
 
-![Screenshot of part of the screen that shows answers to this questionnaire as an entrance evaluation]
-(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_view_entrance_evaluation.png)
+![Screenshot of part of the screen that shows answers to this questionnaire as an entrance evaluation](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_view_entrance_evaluation.png)
 
 You cannot start or continue a fill here. If you want to fill it, look at the [[Answering a Questionnaire | Participant-Questionnaires#answering-a-questionnaire]] section on Participant Questionnaires page.
 
 #### Use in Experiments
 This section shows in which experimental protocols this questionnaire is used.
 
-![Screenshot of the part of the screen that shows the uses of the questionnaire in experiments]
-(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_view_use_in_experiments.png)
+![Screenshot of the part of the screen that shows the uses of the questionnaire in experiments](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_view_use_in_experiments.png)
 
 This is only an informative section. To be able to start or continue a fill or to get more information about the fields see [[Questionnaires of the Experimental Protocol | Group-of-Participants#questionnaires-of-the-experimental-protocol]].
 
@@ -75,8 +70,7 @@ This is only an informative section. To be able to start or continue a fill or t
 
 If you have the right [[permissions]], you can stop using this questionnaire in NES by clicking the _Delete_ button.
 
-![Screenshot of the pop-up asking confirmation to delete a questionnaire]
-(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_delete.png)
+![Screenshot of the pop-up asking confirmation to delete a questionnaire](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_delete.png)
 
 A confirmation pop-up will be shown. Click either the *Delete* button to confirm deletion or *Cancel* button if you do not want to delete the questionnaire.
 
