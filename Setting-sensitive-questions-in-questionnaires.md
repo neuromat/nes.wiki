@@ -8,3 +8,4 @@ Click on the button Edit to list all the questions of the questionnaire selected
 
 In this page mark the sensitive questions and the save.
 
+[[Back to questionnaires | Questionnaires]]
