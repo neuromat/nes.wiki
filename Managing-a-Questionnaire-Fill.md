@@ -15,8 +15,7 @@ If you click *New fill* button, the following information is shown:
 * User responsible (read-only);
 * Date of questionnaire fill
 
-![Screenshot of the screen that allows to start a new questionnaire fill]
-(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_entrance_evaluation_new_fill.png)
+![Screenshot of the screen that allows to start a new questionnaire fill](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_entrance_evaluation_new_fill.png)
 
 By default, date is filled with the current date, but you can change it.
 
