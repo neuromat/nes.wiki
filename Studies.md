@@ -3,6 +3,7 @@ NES offers the possibility of creating studies. This page about studies is divid
 * [[Creating and Editing a Study | Studies#creating-and-editing-a-study]]
 * [[Visualizing a Study | Studies#visualizing-a-study]]
 * [[Keywords of a Study | Studies#keywords-of-a-study]]
+* [[Colaborators of a Study | Studies#colaborators-of-a-study]]  
 * [[Experiments of a Study | Studies#experiments-of-a-study]]
 
 #### List of Studies
@@ -33,6 +34,9 @@ You can see more information about an existing study by clicking its title in th
 You can manage keywords while viewing information about a study. To add a new keyword, simply type the desired keyword in the text field. The system suggests keywords already in use by other studies that are still not in use in the current study, or the creation of a new one. You should then select one of the options from the list. It is not possible to include more than one keyword at the same time. To remove a keyword, simply click the :x: button associated to it. Again, only users that have [[permission | permissions]] to update a study can add or remove keywords. Non-authorized users cannot see the text field.
 
 ![Screenshot of the part of the screen that allows management of keywords](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/keywords.png)
+
+#### Colaborators of a study
+To register the researchers who are colaborators of a study, they must belongs to a team. To register a team you go to [[Teams menu | Teams]]. 
 
 #### Experiments of a study
 A study may have multiple [[experiments]]. Again, only users that have [[permission | permissions]] to update a study can add experiments. Non-authorized users cannot see the _Insert new_ button.
