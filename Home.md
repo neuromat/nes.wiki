@@ -6,6 +6,7 @@
 * Various type of experiment data and metadata can be stored at each step of the experimental protocol.
 * This NES database is not public use. NES is installed in a laboratory computer machine that is controlled and managed by the laboratory.
 * NES allows to export all data and metadata of the experiments which it stores. 
+* Any experiment registered in NES can be sent to NeuroMat Open Database to be made publicly available.
 
 ## Integration with the NeuroMat Open Database
 Several installations of NES can send experiment data to the NeuroMat Open Database where the experiments will be made publicly available.
