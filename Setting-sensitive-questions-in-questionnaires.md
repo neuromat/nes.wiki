@@ -6,6 +6,8 @@ Click on the button Edit to list all the questions of the questionnaire selected
 
 ![Screenshot of the questionnaire details](https://github.com/neuromat/nes/blob/dev/resources/sensitive_question_list.png)
 
-In this page mark the sensitive questions and the save.
+In this page mark the sensitive questions and the save. The page of the questionnaire view will look like the image below:
+
+![Screenshot of the questionnaire details](https://github.com/neuromat/nes/blob/dev/resources/sensitive_question_view.png)
 
 [[Back to questionnaires | Questionnaires]]
