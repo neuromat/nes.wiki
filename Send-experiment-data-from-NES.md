@@ -49,4 +49,6 @@ When a new data is added the experiment page will be updated and the resend butt
 
 ![resend experiment data screenshot](https://github.com/neuromat/portal/blob/master/docs/images/Resend%20experiment%20data%20from%20NES.png)
 
+[[How to setting sensitive questions in questionnaires | Setting-sensitive-questions-in-questionnaires
+]]
 ***
