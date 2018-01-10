@@ -2,7 +2,7 @@ NES allows marks the sensitive questions by each questionnaire. These questions 
 
 ![Screenshot of the questionnaire details](https://github.com/neuromat/nes/blob/dev/resources/sensitive_questions.png)
 
-Click on the button Edit to list all the questions of the questionnaire selected:
+Click on the button Edit of the Sensitive Questions section to list all the questions of the questionnaire selected:
 
 ![Screenshot of the questionnaire details](https://github.com/neuromat/nes/blob/dev/resources/sensitive_question_list.png)
 
