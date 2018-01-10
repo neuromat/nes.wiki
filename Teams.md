@@ -1,1 +1,19 @@
-NES allows to register the team that is involved in the research lab. The team is formed by Persons that belongs to Institutions.
+NES allows to register the research team that is involved in the research lab. Each team is formed by Persons that can to belong to Institutions. In the Team menu you can register the following information about the persons that work in the lab:
+
+* [[Institution | Teams#institution-register]]
+* [[Person | Teams#person-register]]
+* [[Team | Teams#team-register]]
+
+### Institution register
+Each institution have a name and is setted in a country, its generally has an acronym and its may have a institution parent. The information that can be registered in this item are:
+
+* Name: the official name of the institution
+* Acronym: the word(s) or name formed as an abbreviation of the institution name.
+* Country: the country to which the institution belongs
+* Parent: the institution parent to which the institution belongs, if its exist.
+
+### Person register
+The information that is important to identify the reasearcher are: name, user, email, institution.
+
+### Team register
+
