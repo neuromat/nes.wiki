@@ -29,6 +29,7 @@
         1. [[Managing a Questionnaire Fill]]
         1. [[Answering a LimeSurvey Questionnaire]]
     1. [[Users]]
+    1. [[Teams]]
     1. [[Equipment set up]]     
     1. [[Export]]
         1. [[Export participant data]]
