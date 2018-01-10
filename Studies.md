@@ -40,7 +40,7 @@ To register the researchers who are colaborators of a study, they must belongs t
 
 ![Screenshot of colaborator list](https://github.com/neuromat/nes/blob/dev/resources/Colaborator_list.png)
 
-If the researcher belongs to a team you can choose form the list
+If the researcher belongs to a team you can choose from the list
 
 ![Screenshot of colaborator insert](https://github.com/neuromat/nes/blob/dev/resources/Colaborator_insert.png)
 
