@@ -10,8 +10,6 @@
     1. [[Naming Conventions for Question Codes]]
 1. [[NeuroMat Open Database]]
     1. [[How to send experiment data from NES to NeuroMat open database | Send-experiment-data-from-NES]]
-    1. [[How to setting sensitive questions in questionnaires | Setting-sensitive-questions-in-questionnaires
-]]
 1. [[User Guide]] 
     1. [[Participants]]
         1. [[Personal Data]]
