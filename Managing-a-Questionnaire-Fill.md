@@ -27,8 +27,7 @@ When finished answering the questionnaire at LimeSurvey, you can go to [[After L
 
 If at some point you want to continue filling a questionnaire at LimeSurvey, click the *Continue fill* button. You will be redirected to the [[LimeSurvey]] questionnaire (see [[Answering a LimeSurvey Questionnaire]], for details).
 
-![Screenshot of the screen that allows to continue filling a questionnaire]
-(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_entrance_evaluation_continue_filling.png)
+![Screenshot of the screen that allows to continue filling a questionnaire](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_questionnaires_entrance_evaluation_continue_filling.png)
 
 When finished answering the questionnaire at LimeSurvey, you can go to [[After Leaving LimeSurvey | Managing-a-Questionnaire-Fill#after-leaving-limesurvey]].
 
