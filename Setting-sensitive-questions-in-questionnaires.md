@@ -6,7 +6,7 @@ Click on the button Edit of the Sensitive Questions section to list all the ques
 
 ![Screenshot of the questionnaire details](https://github.com/neuromat/nes/blob/dev/resources/sensitive_question_list.png)
 
-In this page mark the sensitive questions and the save. The page of the questionnaire view will look like the image below:
+The list of the questionnaire questions will be shown. In this page mark the sensitive questions and then save. The questionnaire detail view will look like the image below:
 
 ![Screenshot of the questionnaire details](https://github.com/neuromat/nes/blob/dev/resources/sensitive_questions_view.png)
 
