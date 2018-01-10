@@ -1,4 +1,9 @@
-To send experiment data from NES to NeuroMat Open Database is necessary to update the NES local configuration.
+To send experiment data from NES to NeuroMat Open Database is necessary to update the NES local configuration. In this section you will find the following information:
+
+* [[System configuration | system-configuration]]
+* [[Experiment configuration | experiment-configuration]]
+* [[How to resend an experiment data | resend-experiment-data]]
+* [[How to setting sensitive questions in questionnaires | Setting-sensitive-questions-in-questionnaires]]
 
 ## System configuration
 A system configuration must to be performed before sending experiment data from NES to the Neuromat Open database, to do this update the settings.py file of the NES local installation with the lines below:
@@ -49,5 +54,4 @@ When a new data is added the experiment page will be updated and the resend butt
 
 ![resend experiment data screenshot](https://github.com/neuromat/portal/blob/master/docs/images/Resend%20experiment%20data%20from%20NES.png)
 
-[[How to setting sensitive questions in questionnaires | Setting-sensitive-questions-in-questionnaires]]
 ***
