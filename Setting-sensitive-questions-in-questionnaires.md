@@ -1,2 +1,10 @@
 NES allows marks the sensitive questions by each questionnaire. These questions are not publicated when this questionnaire is sending to NeuroMatDB portal. To mark these sensitive questions, first click on the questionnaire title, the next page will appear:
 
+![Screenshot of the questionnaire details](https://github.com/neuromat/nes/blob/dev/resources/sensitive_questions.png)
+
+Click on the button Edit to list all the questions of the questionnaire selected:
+
+![Screenshot of the questionnaire details](https://github.com/neuromat/nes/blob/dev/resources/sensitive_question_list.png)
+
+In this page mark the sensitive questions and the save.
+
