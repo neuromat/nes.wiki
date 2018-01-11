@@ -4,6 +4,8 @@ NES allows to register the research team that is involved in the research lab. E
 * [[Person | Teams#person-register]]
 * [[Team | Teams#team-register]]
 
+![Screenshot of the Team menu](https://github.com/neuromat/nes/blob/dev/resources/Teams_view.png)
+
 ### Institution register
 Each institution have a name and is setted in a country, its generally has an acronym and its may have a institution parent. The information that can be registered in this item are:
 
@@ -12,12 +14,16 @@ Each institution have a name and is setted in a country, its generally has an ac
 * Country: the country to which the institution belongs
 * Parent: the institution parent to which the institution belongs, if its exist.
 
+![Screenshot of the Institution register](https://github.com/neuromat/nes/blob/dev/resources/Institutions.png)
+
 ### Person register
 The information that is important to identify the reasearcher are: 
 * Name: name of the researcher, 
 * User: the NES user of the researcher, 
 * Email: the email of the researcher, 
 * Institution: the institution to which the researcher belongs.
+
+![Screenshot of the Person register](https://github.com/neuromat/nes/blob/dev/resources/Person_view.png)
 
 ### Team register
 The team have the following information: 
