@@ -47,3 +47,5 @@ If the researcher belongs to a team you can choose from the list
 
 #### Experiments of a study
 A study may have multiple [[experiments]]. Again, only users that have [[permission | permissions]] to update a study can add experiments. Non-authorized users cannot see the _Insert new_ button.
+
+![Screenshot of the experiment view](https://github.com/neuromat/nes/blob/dev/resources/experiment_view.png)
