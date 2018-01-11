@@ -68,7 +68,7 @@ A _stimulus_ contains:
 
 The type of stimulus may be one of the types registered in the NES database. The [[script for creating initial data]] includes the following types: Auditory, Gustative, Interoceptive, Olfactory, Somatosensory, Visual.
 
-![Screenshot of the screen for creating a new stimulus or updating an existing stimulus](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_stimulus.png)
+![Screenshot of the screen for creating a new stimulus or updating an existing stimulus](https://github.com/neuromat/nes/blob/dev/resources/Stimulus_step.png)
 
 [[Back to top | Managing-Steps-for-Experimental-Protocol]]
 
