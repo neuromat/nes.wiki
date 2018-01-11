@@ -86,3 +86,6 @@ An _EMG_ step represents that an [[Electromyography| https://en.wikipedia.org/wi
 * A description.
 
 ![Screenshot of the screen for creating a new EMG step](https://raw.githubusercontent.com/neuromat/nes/dev/resources/edit_emg_step.png)
+
+#### TMS
+An _TMS_ step represents a collect of Transcranial Stimulation
