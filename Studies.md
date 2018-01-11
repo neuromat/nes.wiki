@@ -18,6 +18,7 @@ A study contains:
 * A start date (obligatory);
 * An end date;
 * A list of keywords;
+* A list of colaborators;
 * A list of experiments; and
 * An owner (obligatory).
 
