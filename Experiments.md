@@ -20,8 +20,7 @@ However, while creating a new experiment, the screen asks only for the title and
 ### Visualizing an Experiment
 While in the screen for visualizing a study, you can see more information about an existing experiment by clicking its title in the list of experiments. While viewing an experiment, you can delete it by clicking the *Delete* button. However, this button is visible only for the users that have [[permission | permissions]] to update the experiment.
 
-![Screenshot of the screen that shows information about an existing experiment]
-(https://github.com/neuromat/nes/blob/dev/resources/view_experiment_v0.10.png)
+![Screenshot of the screen that shows information about an existing experiment](https://github.com/neuromat/nes/blob/dev/resources/view_experiment_v0.10.png)
 
 ### Group of Participants
 An experiment can have an unlimited number of [[groups of participants | group of participants]]. Only authorized users can see the _Insert new_ button and include new groups to an experiment.
