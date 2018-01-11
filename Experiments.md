@@ -4,6 +4,7 @@ NES offers the possibility of creating experiments. This page about experiments 
 * [[Groups of Participants | Experiments#group-of-participants]]
 * [[Recording Settings | Experiments#recording-settings]]
 * [[Steps for Experimental Protocol | Experiments#steps-for-experimental-protocol]]
+* [[How to send an experiment to the NeuroMat Open Database | Send-experiment-data-from-NES]]
 
 ### Creating and Editing an Experiment
 An experiment contains:
