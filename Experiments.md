@@ -5,8 +5,6 @@ NES offers the possibility of creating experiments. This page about experiments 
 * [[Recording Settings | Experiments#recording-settings]]
 * [[Steps for Experimental Protocol | Experiments#steps-for-experimental-protocol]]
 
-![Screenshot of the experiment view](https://github.com/neuromat/nes/blob/dev/resources/experiment_view.png)
-
 ### Creating and Editing an Experiment
 An experiment contains:
 * A study (obligatory);
