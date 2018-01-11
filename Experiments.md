@@ -19,13 +19,14 @@ However, while creating a new experiment, the screen asks only for the title and
 ![Screenshot of the screen for creating a new experiment or updating an existing experiment](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_experiment.png)
 
 ### Visualizing an Experiment
-While in the screen for visualizing a study, you can see more information about an existing experiment by clicking its title in the list of experiments. While viewing an experiment, you can delete it by clicking the *Delete* button. However, this button is visible only for the users that have [[permission | permissions]] to update the experiment.
+While in the screen for visualizing a study, you can see more information about an existing experiment by clicking its title in the list of experiments. A page with the detail of the experiment is displayed, this page is shown in the figure below.  Through this page is possible manage the experiment setting, groups, equipment configurations and the experimental protocol.
+While viewing an experiment, you can delete it by clicking the *Delete* button. However, this button is visible only for the users that have [[permission | permissions]] to update the experiment.
 
 ![Screenshot of the screen that shows information about an existing experiment](https://github.com/neuromat/nes/blob/dev/resources/view_experiment_v0.10.png)
 
-If the experiment was sent to the NeuroMat Open Database will be shown the experiment sending status. The information about the "Last update of the experiment" and "Last sending status" will be shown. To know how to do an experiment made publicly available go to [[How to send an experiment to the NeuroMat Open Database | Send-experiment-data-from-NES]].
+If the experiment was sent to the NeuroMat Open Database will be shown the experiment sending status. The information about the "Last update of the experiment" and "Last sending status" will be shown. To know how to make an experiment publicly available go to [[How to send an experiment to the NeuroMat Open Database | Send-experiment-data-from-NES]].
 
-
+![Screenshot of the experiment sending status]()
 
 ### Group of Participants
 An experiment can have an unlimited number of [[groups of participants | group of participants]]. Only authorized users can see the _Insert new_ button and include new groups to an experiment.
