@@ -10,6 +10,8 @@ An experimental protocol is composed of steps. A single step may be used more th
 * [[EEG| Managing-Steps-for-Experimental-Protocol#eeg]]
 * [[EMG| Managing-Steps-for-Experimental-Protocol#emg]]
 * [[TMS| Managing-Steps-for-Experimental-Protocol#tms]]
+* [[Goalkeeper game phase| Managing-Steps-for-Experimental-Protocol#goalkeeper-game-phase]]
+* [[Generic data collection| Managing-Steps-for-Experimental-Protocol#generic-data-collection]]
 
 #### List of Steps
 All the steps already created for specifying the protocols of the experiments are listed when you click the _Manage_ button while visualising an [[experiment | Experiments]]. Steps that are still not in use anywhere in the experiment are also listed.
@@ -76,7 +78,7 @@ A _EEG_ step represents that an [[Electroencephalography| https://en.wikipedia.o
 * A description;
 * An EEG setting (required).
 
-![Screenshot of the screen for creating a new EEG step](https://raw.githubusercontent.com/neuromat/nes/dev/resources/edit_eeg_step.png)
+![Screenshot of the screen for creating a new EEG step](https://github.com/neuromat/nes/blob/dev/resources/EEG_step.png)
 
 #### EMG
 
@@ -85,7 +87,19 @@ An _EMG_ step represents that an [[Electromyography| https://en.wikipedia.org/wi
 * A duration;
 * A description.
 
-![Screenshot of the screen for creating a new EMG step](https://raw.githubusercontent.com/neuromat/nes/dev/resources/edit_emg_step.png)
+![Screenshot of the screen for creating a new EMG step](https://github.com/neuromat/nes/blob/dev/resources/EMG_step.png)
 
 #### TMS
+
 An _TMS_ step represents a collect of Transcranial Stimulation
+![Screenshot of the screen for goalkeeper game phase step](https://github.com/neuromat/nes/blob/dev/resources/TMS_step.png)
+
+
+#### Goalkeeper game phase
+
+![Screenshot of the screen for goalkeeper game phase step](https://github.com/neuromat/nes/blob/dev/resources/Goalkeeper_game_phase_step.png)
+
+#### Generic data collection
+
+![Screenshot of the screen for goalkeeper generic step](https://github.com/neuromat/nes/blob/dev/resources/Generic_data_step.png)
+
