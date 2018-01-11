@@ -1,4 +1,4 @@
-NES offers the possibility of creating experiments. This page about experiments is divided into 4 sections:
+Each study may have several experiments. To manage an experiment, NES provide a page where all details and configuration of it can be registered. This section about experiments is divided into the following topics:
 * [[Creating and Editing an Experiment | Experiments#creating-and-editing-an-experiment]]
 * [[Visualizing an Experiment | Experiments#visualizing-an-experiment]]
 * [[Groups of Participants | Experiments#group-of-participants]]
@@ -7,12 +7,20 @@ NES offers the possibility of creating experiments. This page about experiments 
 * [[How to send an experiment to the NeuroMat Open Database | Send-experiment-data-from-NES]]
 
 ### Creating and Editing an Experiment
-An experiment contains:
-* A study (obligatory);
-* A title (obligatory);
-* A description (obligatory);
-* A list of groups of participants; and
-* A list of steps for experimental protocol;
+To create an experiment, NES allows to register relevant information about it. An experiment contains:
+* A study (obligatory): title of the study to which the experiment belongs.
+* A title (obligatory): title of the experiment.
+* A description (obligatory): brief description about the experiment.
+* Project info URL: if the url exists, in this field type the url of the project to which the experiment belongs.
+* URL of the project approved by the ethics committee: in this field, type the url that refers the ethics committee.
+* Project file approved by the ethics committee: here is upload the file of the approval by the ethics committe.
+* Is public: this field is a checkbox to indicate if the experiment will be publicated.
+* Data acquisition is concluded: this field is a checkbox to indicate if the data acquisition of all participant in the experiment is completed.
+
+After register the experiment primary information you can start configuring your experiment registering information as:
+* A list of [[groups of participants | Experiments#group-of-participants]]: group of participants involved in the experiment.
+* [[Equipment settings | Experiments#recording-settings]]: record the settings of the equipment used in the experiment.
+* A list of [[steps for experimental protocol | Experiments#steps-for-experimental-protocol]]: description of the experimental protocol used by each group of participants.
 
 However, while creating a new experiment, the screen asks only for the title and description. Groups and steps for the experimental protocol can be added while visualizing an experiment. The study of the experiment is inferred from the screen where the _Insert new_ button was clicked. You can update the study, title, and description fields by clicking the _Edit_ button in the visualization screen. Only authorized users can update an experiment, which means the owner of the study of this experiment or users with permission to change the study (See [[Permissions]] for more information).
 
