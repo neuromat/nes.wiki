@@ -20,7 +20,7 @@ However, while creating a new experiment, the screen asks only for the title and
 
 ### Visualizing an Experiment
 While in the screen for visualizing a study, you can see more information about an existing experiment by clicking its title in the list of experiments. A page with the detail of the experiment is displayed, this page is shown in the figure below.  Through this page is possible manage the experiment setting, groups, equipment configurations and the experimental protocol.
-While viewing an experiment, you can delete it by clicking the *Delete* button. However, this button is visible only for the users that have [[permission | permissions]] to update the experiment.
+Also, you can delete the experiment by clicking the *Delete* button. However, this button is visible only for the users that have [[permission | permissions]] to update the experiment.
 
 ![Screenshot of the screen that shows information about an existing experiment](https://github.com/neuromat/nes/blob/dev/resources/view_experiment_v0.10.png)
 
