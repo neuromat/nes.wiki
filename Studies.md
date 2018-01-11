@@ -9,7 +9,7 @@ NES offers the possibility of creating studies. This page about studies is divid
 #### List of Studies
 To access the list of studies already registered in the system, click the _Study_ menu item. This screen allows the creation of a new study or the visualization of an existing study.
 
-![Screenshot showing the list of existing studies](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/list_of_studies.png)
+![Screenshot showing the list of existing studies](https://github.com/neuromat/nes/blob/dev/resources/studies_list.png)
 
 #### Creating and Editing a Study
 A study contains:
@@ -23,17 +23,17 @@ A study contains:
 
 However, while creating a new study, the screen asks only for the title, description, and term of a study. Those are also the fields that can be updated if you click the _Edit_ button in the visualization screen. Keywords and experiments can be added while visualizing a study. During creation, the logged user becomes the owner of the study. The owner cannot be changed. Only authorized users can update a study, which means the owner of the study or users with permission to change the study (See [[Permissions]] for more information).
 
-![Screenshot of the screen for creating a new study or updating an existing one](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_study.png)
+![Screenshot of the screen for creating a new study or updating an existing one](https://github.com/neuromat/nes/blob/dev/resources/studies_edit.png)
 
 #### Visualizing a Study
 You can see more information about an existing study by clicking its title in the list of studies. While viewing a study, you can delete it by clicking the _Delete_ button. However, this button is visible only for the users that have [[permission | permissions]] to update a study.
 
-![Screenshot of the screen that shows information about an existing study](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/view_study.png)
+![Screenshot of the screen that shows information about an existing study](https://github.com/neuromat/nes/blob/dev/resources/studies_visualizing.png)
 
 #### Keywords of a study
 You can manage keywords while viewing information about a study. To add a new keyword, simply type the desired keyword in the text field. The system suggests keywords already in use by other studies that are still not in use in the current study, or the creation of a new one. You should then select one of the options from the list. It is not possible to include more than one keyword at the same time. To remove a keyword, simply click the :x: button associated to it. Again, only users that have [[permission | permissions]] to update a study can add or remove keywords. Non-authorized users cannot see the text field.
 
-![Screenshot of the part of the screen that allows management of keywords](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/keywords.png)
+![Screenshot of the part of the screen that allows management of keywords](https://github.com/neuromat/nes/blob/dev/resources/keywords_view.png)
 
 #### Colaborators of a study
 To register the researchers who are colaborators of a study, they must belongs to a team. To register a team you go to [[Teams menu | Teams]]. 
