@@ -31,6 +31,8 @@ An _instruction_ contains:
 
 ![Screenshot of the screen for creating a new instruction or updating an existing instruction](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_instruction.png)
 
+[[Back | Managing-Steps-for-Experimental-Protocol]]
+
 #### Pause
 A _pause_ contains:
 * An identification (obligatory);
