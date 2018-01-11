@@ -1,7 +1,7 @@
 Each study may have several experiments. To manage an experiment, NES provide a page where all details and configuration of it can be registered. This section about experiments is divided into the following topics:
 * [[Creating and Editing an Experiment | Experiments#creating-and-editing-an-experiment]]
 * [[Visualizing an Experiment | Experiments#visualizing-an-experiment]]
-* [[Groups of Participants | Experiments#group-of-participants]]
+* [[Groups of Participants | group of participants]]
 * [[Recording Settings | Experiments#recording-settings]]
 * [[Steps for Experimental Protocol | Experiments#steps-for-experimental-protocol]]
 * [[How to send an experiment to the NeuroMat Open Database | Send-experiment-data-from-NES]]
@@ -18,8 +18,8 @@ To create an experiment, NES allows to register relevant information about it. A
 * Data acquisition is concluded: this field is a checkbox to indicate if the data acquisition of all participant in the experiment is completed.
 
 After register the experiment primary information you can start configuring your experiment registering information as:
-* A list of [[groups of participants | Experiments#group-of-participants]]: group of participants involved in the experiment.
-* [[Equipment settings | Experiments#recording-settings]]: record the settings of the equipment used in the experiment.
+* A list of [[groups of participants | group of participants]]: group of participants involved in the experiment. An experiment can have an unlimited number of group of participants. Only authorized users can see the _Insert new_ button and include new groups to an experiment.
+* [[Equipment settings | Recording settings]]: record the settings of the equipments involved at the data acquisition. The recording settings includes the equipment, amplifier, digital filter, solution and electrode layout settings used for the acquisition of raw data.
 * A list of [[steps for experimental protocol | Experiments#steps-for-experimental-protocol]]: description of the experimental protocol used by each group of participants.
 
 However, while creating a new experiment, the screen asks only for the title and description. Groups and steps for the experimental protocol can be added while visualizing an experiment. The study of the experiment is inferred from the screen where the _Insert new_ button was clicked. You can update the study, title, and description fields by clicking the _Edit_ button in the visualization screen. Only authorized users can update an experiment, which means the owner of the study of this experiment or users with permission to change the study (See [[Permissions]] for more information).
@@ -35,9 +35,6 @@ Also, you can delete the experiment by clicking the *Delete* button. However, th
 If the experiment was sent to the NeuroMat Open Database will be shown the experiment sending status. The information about the "Last update of the experiment" and "Last sending status" will be shown. To know how to make an experiment publicly available go to [[How to send an experiment to the NeuroMat Open Database | Send-experiment-data-from-NES]].
 
 ![Screenshot of the experiment sending status]()
-
-### Group of Participants
-An experiment can have an unlimited number of [[groups of participants | group of participants]]. Only authorized users can see the _Insert new_ button and include new groups to an experiment.
 
 ### Recording Settings
 All settings of the equipments involving at the data acquisition can be registered in NES. The [[recording settings | Recording settings]] includes the equipment, amplifier, digital filter, solution and electrode layout settings used for the acquisition of raw data.
