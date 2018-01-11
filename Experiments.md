@@ -2,8 +2,8 @@ Each study may have several experiments. To manage an experiment, NES provide a 
 * [[Creating and Editing an Experiment | Experiments#creating-and-editing-an-experiment]]
 * [[Visualizing an Experiment | Experiments#visualizing-an-experiment]]
 * [[Groups of Participants | group of participants]]
-* [[Recording Settings | Experiments#recording-settings]]
-* [[Steps for Experimental Protocol | Experiments#steps-for-experimental-protocol]]
+* [[Recording Settings | Recording settings]]
+* [[Steps for Experimental Protocol | managing steps for experimental protocol]]
 * [[How to send an experiment to the NeuroMat Open Database | Send-experiment-data-from-NES]]
 
 ### Creating and Editing an Experiment
@@ -20,7 +20,7 @@ To create an experiment, NES allows to register relevant information about it. A
 After register the experiment primary information you can start configuring your experiment registering information as:
 * A list of [[groups of participants | group of participants]]: group of participants involved in the experiment. An experiment can have an unlimited number of group of participants. Only authorized users can see the _Insert new_ button and include new groups to an experiment.
 * [[Equipment settings | Recording settings]]: record the settings of the equipments involved at the data acquisition. 
-* A list of [[steps for experimental protocol | Experiments#steps-for-experimental-protocol]]: description of the experimental protocol used by each group of participants.
+* A list of [[steps for experimental protocol | managing steps for experimental protocol]]: description of the experimental protocol used by each group of participants.
 
 However, while creating a new experiment, the screen asks only for the title and description. Groups and steps for the experimental protocol can be added while visualizing an experiment. The study of the experiment is inferred from the screen where the _Insert new_ button was clicked. You can update the study, title, and description fields by clicking the _Edit_ button in the visualization screen. Only authorized users can update an experiment, which means the owner of the study of this experiment or users with permission to change the study (See [[Permissions]] for more information).
 
