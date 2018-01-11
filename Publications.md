@@ -4,3 +4,4 @@ The articles, papers, abstract and/or any material related to studies performed 
 * Citation: this field refers to how the publication must to be cited by others works.
 * URL: the URL of the web site where the publication is setted.
 
+![Screenshot of the Publications menu](https://github.com/neuromat/nes/blob/dev/resources/Publications_view.png)
