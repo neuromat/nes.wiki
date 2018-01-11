@@ -23,6 +23,10 @@ While in the screen for visualizing a study, you can see more information about 
 
 ![Screenshot of the screen that shows information about an existing experiment](https://github.com/neuromat/nes/blob/dev/resources/view_experiment_v0.10.png)
 
+If the experiment was sent to the NeuroMat Open Database will be shown the experiment sending status. The information about the "Last update of the experiment" and "Last sending status" will be shown. To know how to do an experiment made publicly available go to [[How to send an experiment to the NeuroMat Open Database | Send-experiment-data-from-NES]].
+
+
+
 ### Group of Participants
 An experiment can have an unlimited number of [[groups of participants | group of participants]]. Only authorized users can see the _Insert new_ button and include new groups to an experiment.
 
