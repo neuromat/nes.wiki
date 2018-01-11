@@ -31,7 +31,7 @@ An _instruction_ contains:
 
 ![Screenshot of the screen for creating a new instruction or updating an existing instruction](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_instruction.png)
 
-[[Back | Managing-Steps-for-Experimental-Protocol]]
+[[Back to the top | Managing-Steps-for-Experimental-Protocol]]
 
 #### Pause
 A _pause_ contains:
@@ -40,6 +40,8 @@ A _pause_ contains:
 * A duration (obligatory).
 
 ![Screenshot of the screen for creating a new pause or updating an existing pause](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/create_pause.png)
+
+[[Back to the top | Managing-Steps-for-Experimental-Protocol]]
 
 #### Questionnaire
 A _questionnaire_ contains:
@@ -50,8 +52,12 @@ A _questionnaire_ contains:
 
 ![Screenshot of the screen for creating a new questionnaire or updating an existing questionnaire](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_questionnaire.png)
 
+[[Back to the top | Managing-Steps-for-Experimental-Protocol]]
+
 #### Set of Steps
 The _set of steps_ is a special type of step, because it is used to aggregate uses of other steps in a way that defines the moment in which they should happen. Thus, we explain about a _set of steps_ in detail in [[Configuring an Experimental Protocol]].
+
+[[Back to the top | Managing-Steps-for-Experimental-Protocol]]
 
 #### Stimulus
 A _stimulus_ contains:
@@ -64,6 +70,8 @@ The type of stimulus may be one of the types registered in the NES database. The
 
 ![Screenshot of the screen for creating a new stimulus or updating an existing stimulus](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_stimulus.png)
 
+[[Back to the top | Managing-Steps-for-Experimental-Protocol]]
+
 #### Task for the Experimenter or Task for the Subject
 Both a _task for the experimenter_ or a _task for the subject_ contains:
 * An identification (obligatory);
@@ -71,6 +79,8 @@ Both a _task for the experimenter_ or a _task for the subject_ contains:
 * A duration.
 
 ![Screenshot of the screen for creating a new task or updating an existing task](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_task_for_the_experimenter.png)
+
+[[Back to the top | Managing-Steps-for-Experimental-Protocol]]
 
 #### EEG
 
@@ -82,6 +92,8 @@ A _EEG_ step represents that an [[Electroencephalography| https://en.wikipedia.o
 
 ![Screenshot of the screen for creating a new EEG step](https://github.com/neuromat/nes/blob/dev/resources/EEG_step.png)
 
+[[Back to the top | Managing-Steps-for-Experimental-Protocol]]
+
 #### EMG
 
 An _EMG_ step represents that an [[Electromyography| https://en.wikipedia.org/wiki/Electromyography]] will be performed in this moment of the experiment. An EMG step contains:
@@ -91,17 +103,23 @@ An _EMG_ step represents that an [[Electromyography| https://en.wikipedia.org/wi
 
 ![Screenshot of the screen for creating a new EMG step](https://github.com/neuromat/nes/blob/dev/resources/EMG_step.png)
 
+[[Back to the top | Managing-Steps-for-Experimental-Protocol]]
+
 #### TMS
 
 An _TMS_ step represents a collect of Transcranial Stimulation
 ![Screenshot of the screen for goalkeeper game phase step](https://github.com/neuromat/nes/blob/dev/resources/TMS_step.png)
 
+[[Back to the top | Managing-Steps-for-Experimental-Protocol]]
 
 #### Goalkeeper game phase
 
 ![Screenshot of the screen for goalkeeper game phase step](https://github.com/neuromat/nes/blob/dev/resources/Goalkeeper_game_phase_step.png)
 
+[[Back to the top | Managing-Steps-for-Experimental-Protocol]]
+
 #### Generic data collection
 
 ![Screenshot of the screen for goalkeeper generic step](https://github.com/neuromat/nes/blob/dev/resources/Generic_data_step.png)
 
+[[Back to the top | Managing-Steps-for-Experimental-Protocol]]
