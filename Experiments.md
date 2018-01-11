@@ -17,19 +17,19 @@ To create an experiment, NES allows to register relevant information about it. A
 * Is public: this field is a checkbox to indicate if the experiment will be publicated.
 * Data acquisition is concluded: this field is a checkbox to indicate if the data acquisition of all participant in the experiment is completed.
 
+![Screenshot of the screen for creating a new experiment or updating an existing experiment](https://github.com/neuromat/nes/blob/dev/resources/experiment_create.png)
+
 After register the experiment primary information you can start configuring your experiment registering information as:
 * A list of [[groups of participants | group of participants]]: group of participants involved in the experiment. An experiment can have an unlimited number of group of participants. Only authorized users can see the _Insert new_ button and include new groups to an experiment.
 * [[Equipment settings | Recording settings]]: record the settings of the equipments involved at the data acquisition. 
-* A list of [[steps for experimental protocol | managing steps for experimental protocol]]: description of the experimental protocol used by each group of participants. An experimental protocol is composed of steps, that may be of one of the following types: _instruction_, _pause_, _questionnaire_, _set of steps_, _stimulus_, _task for the experimenter_, and _task for the subject_. A single step may be used more than once in the same experiment. The protocol of an experiment is defined by organizing the uses of steps in a way that determines the moment in which they should happen. This is done inside each group of participant, because the experimental protocol of a group might be different from the experimental protocol of another group. However, as it is possible to use a specific step in more than one group, you access the screen for [[managing steps for experimental protocol]] from the screen for visualizing the experiment.
-
-![Screenshot of the screen for creating a new experiment or updating an existing experiment](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_experiment.png)
+* A list of [[steps for experimental protocol | managing steps for experimental protocol]]: description of the experimental protocol used by each group of participants. An experimental protocol is composed of steps, that may be of one of the following types: _instruction_, _pause_, _questionnaire_, _set of steps_, _stimulus_, _task for the experimenter_, _task for participant_, _EEG_, _EMG_, _TMS_, _goalkeeper game phase_, _generic data collection_. A single step may be used more than once in the same experiment. The protocol of an experiment is defined by organizing the uses of steps in a way that determines the moment in which they should happen. This is done inside each group of participant, because the experimental protocol of a group might be different from the experimental protocol of another group. However, as it is possible to use a specific step in more than one group, you access the screen for [[managing steps for experimental protocol]] from the screen for visualizing the experiment.
 
 ### Visualizing an Experiment
 While in the screen for visualizing a study, you can see more information about an existing experiment by clicking its title in the list of experiments. A page with the detail of the experiment is displayed, this page is shown in the figure below.  Through this page is possible manage the experiment setting, groups, equipment configurations and the experimental protocol.
 Also, you can delete the experiment by clicking the *Delete* button. However, this button is visible only for the users that have [[permission | permissions]] to update the experiment.
 
-![Screenshot of the screen that shows information about an existing experiment](https://github.com/neuromat/nes/blob/dev/resources/view_experiment_v0.10.png)
+![Screenshot of the screen that shows information about an existing experiment](https://github.com/neuromat/nes/blob/dev/resources/experiment_view.png)
 
 If the experiment was sent to the NeuroMat Open Database will be shown the experiment sending status. The information about the "Last update of the experiment" and "Last sending status" will be shown. To know how to make an experiment publicly available go to [[How to send an experiment to the NeuroMat Open Database | Send-experiment-data-from-NES]].
 
-![Screenshot of the experiment sending status]()
+![Screenshot of the experiment sending status](https://github.com/neuromat/nes/blob/dev/resources/experiment_data_sending_status.png)
