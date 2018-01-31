@@ -2,21 +2,22 @@
 
 This tutorial includes:
 * Docker installation
+* Installing NES Docker container
+* First access to the NES
+* Accessing NES after the first access 
 
+## Docker installation
 
-Docker installation
+Using the link below, you can download Docker Community Edition for several operational systems.
 
     https://www.docker.com/community-edition
 
-Attention: if you are using on Windows, you must have the following requirements:
-
-.aaaaa
-.bbbbb
-.ccccc
-
-Otherwise...
+Note: Docker for Windows requires Windows 10 Professional or Windows 10 Enterprise 64-bit. For other versions (Windows 10 Home, Windows 8, or Windows 7), you must get Docker Toolbox using the link below:
 
     https://docs.docker.com/toolbox/overview/
+
+
+
 
 First usage:
 
