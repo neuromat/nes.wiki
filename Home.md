@@ -9,9 +9,10 @@
 * Any experiment registered in NES can be sent to NeuroMat Open Database to be made publicly available.
 
 ## Integration with the NeuroMat Open Database
-Several installations of NES can send experiment data to the NeuroMat Open Database where the experiments will be made publicly available.
-The integration of NES with the NeuroMat Open Database is currently being developed. Through NES, a researcher will be able to send the data and metadata of his/her experiments to the NeuroMat Open Database.  
+Installations of NES can send experiment data to the NeuroMat Open Database where the experiments will be made publicly available.
+Through NES, a researcher will be able to send the data and metadata of his/her experiments to the NeuroMat Open Database.  
 The data is anonymized before being sent from NES to the Open Database; no sensitive data leaves NES or is stored in the Open Database. When a new dataset of an experiment arrives at the Open Database, it will be evaluated by a curatorial committee. The committee will analyze if the dataset is appropriate for publication on the NeuroMat Open Database. The researcher will be notified of the status of his/her data submission. After approval, the dataset will be made publicly available on the NeuroMat Open Database web portal.
+Researchers that not have NES installation can send the data and metadata of his/her experiments to the NeuroMat Open Database through REST API, for more information go to the link the http://neuromatdb.numec.prp.usp.br/api/docs/  
 
 * [[How to send experiment data from NES to NeuroMat open database | Send-experiment-data-from-NES]]
  
