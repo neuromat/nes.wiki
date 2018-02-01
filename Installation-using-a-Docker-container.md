@@ -1,12 +1,11 @@
 # Tutorial to install NES using a Docker container
 
-This tutorial includes:
+NeuroMat prepared a Docker container that includes all you need to use NES. This tutorial includes:
 * Docker installation
 * Docker Toolbox installation
-* Installing NES Docker container
-* Load NES Docker container
-* First access to the NES
-* Accessing NES after the first access 
+* First NES Docker container loading
+* Using NES Docker container after first loading
+* Accessing NES
 
 ## Docker installation
 
@@ -22,19 +21,34 @@ If you are using Windows and do not have the requirements to install Docker for 
 
     https://docs.docker.com/toolbox/overview/
 
+Note-1: in the "Select Components" installation screen, select the option "Git for Windows".
+Note-2: in the "Select Additional Tasks" installation screen, select the option "Install VirtualBox with NDISS driver (default NDIS6)"
+Note-3: after installation, running "Docker Quickstart Terminal", maybe Windows Firewall block the Docker loading. In this case, stop the firewall, load "Docker Quickstart Terminal", and start the firewall again.
 
-
-## 
-
-First usage:
+## First NES Docker container loading
 
     docker run -dit -p 8087:80 -p 8088:81 neuromat/nes
 
-How to use:
+## Using NES Docker container after first loading
 
-    https://localhost:8087
-    https://localhost:8088
+After the first loading, NES container is already downloaded and installed in your machine. Then, to load it again, it is necessary to known the "container id" and run the start command.
 
-After a server restart, 
+In order to know the "container id", run the command ...
+
+    docker ps -a
+
+... and get the "container id" related to the image "neuromat/nes". After that, run the command below using the "container id":
 
     docker start <container id>
+
+## Accessing NES
+
+After load the container, you are able to access the NES system using the port 8087, but the URL depends if you using Docker or Docker Toolbox.
+
+if you are using Docker (and not Docker Toolbox), you can access NES using "localhost" or the IP of your machine, e.g.:
+
+    http://localhost:8087
+
+However, if you are using Docker Toolbox, you will have to know the IP that the Docker Toolbox designated for this loading. To know this IP, run "Docker Quickstart Terminal" and get the IP shown in the first line. Now, you can call the URL:
+
+    http://<docker ip>:8087
