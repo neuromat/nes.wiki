@@ -194,13 +194,19 @@ Edit the STATIC_ROOT line:
 
     > python manage.py collectstatic
 
-11. Create the media directory and change the owner:
+11. Create the media directory:
 
     > mkdir media
 
-    > chown -R www-data media 
+12. Change the owner of the directories .git and patientregistrationsystem
 
-12. Enable the virtual host:
+    > cd /usr/local/nes-system/nes/
+
+    > chown -R www-data .git
+
+    > chown -R www-data patientregistrationsystem 
+
+13. Enable the virtual host:
 
     > a2ensite nes
 
