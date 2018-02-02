@@ -6,6 +6,8 @@ NeuroMat prepared a Docker container that includes all you need to use NES. This
 * First NES Docker container loading
 * Using NES Docker container after first loading
 * Accessing NES
+* Accessing LimeSurvey
+* Useful information
 
 ## Docker installation
 
@@ -43,7 +45,7 @@ In order to know the "container id", run the command ...
 
 ## Accessing NES
 
-After load the container, you are able to access the NES system using the port 8087, but the URL depends if you using Docker or Docker Toolbox.
+After load the container, you are able to access the NES system using the port 8087, but the URL depends if you are using Docker or Docker Toolbox.
 
 if you are using Docker (and not Docker Toolbox), you can access NES using "localhost" or the IP of your machine, e.g.:
 
@@ -52,3 +54,25 @@ if you are using Docker (and not Docker Toolbox), you can access NES using "loca
 However, if you are using Docker Toolbox, you will have to know the IP that the Docker Toolbox designated for this loading. To know this IP, run "Docker Quickstart Terminal" and get the IP shown in the first line. Now, you can call the URL:
 
     http://<docker ip>:8087
+
+After access the login page, use the user admin (password AdminNES).
+
+## Accessing LimeSurvey
+
+This container also contains a LimeSurvey installation. Its access is from the port 8088 and the URL depends if you are using Docker or Docker Toolbox (see the topic "Accessing NES").
+
+    http://localhost:8088/admin
+
+or
+
+    http://<docker ip>:8088/admin
+
+After access the LimeSurvey login page, use the user admin (password adminN35).
+
+## Useful information
+
+* NeuroMat repository on Docker Hub: https://hub.docker.com/r/neuromat/
+* 
+* Container database access: user "nes", password "nes!@#"
+
+
