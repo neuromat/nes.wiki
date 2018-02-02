@@ -24,7 +24,9 @@ If you are using Windows and do not have the requirements to install Docker for 
     https://docs.docker.com/toolbox/overview/
 
 Note-1: in the "Select Components" installation screen, select the option "Git for Windows".
-Note-2: in the "Select Additional Tasks" installation screen, select the option "Install VirtualBox with NDISS driver (default NDIS6)"
+
+Note-2: in the "Select Additional Tasks" installation screen, select the option "Install VirtualBox with NDISS driver (default NDIS6)".
+
 Note-3: after installation, running "Docker Quickstart Terminal", maybe Windows Firewall block the Docker loading. In this case, stop the firewall, load "Docker Quickstart Terminal", and start the firewall again.
 
 ## First NES Docker container loading
