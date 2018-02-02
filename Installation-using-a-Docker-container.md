@@ -55,7 +55,7 @@ However, if you are using Docker Toolbox, you will have to know the IP that the 
 
     http://<docker ip>:8087
 
-After access the login page, use the user admin (password AdminNES).
+After access the login page, use the user "admin" (password "AdminNES").
 
 ## Accessing LimeSurvey
 
@@ -67,12 +67,12 @@ or
 
     http://<docker ip>:8088/admin
 
-After access the LimeSurvey login page, use the user admin (password adminN35).
+After access the LimeSurvey login page, use the user "admin" (password "adminN35").
 
 ## Useful information
 
 * NeuroMat repository on Docker Hub: https://hub.docker.com/r/neuromat/
-* 
-* Container database access: user "nes", password "nes!@#"
+* Container NES database access: user "nes", password "nes!@#"
+* Container LimeSurvey database access: user "limesurvey", password "limeN35"
 
 
