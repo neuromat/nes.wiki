@@ -11,7 +11,7 @@ NeuroMat prepared a Docker container that includes all you need to use NES. This
 
 ## Docker installation
 
-Using the link below, you can download Docker Community Edition for several operational systems.
+Using the link below, you can download Docker Community Edition for several operational systems:
 
     https://www.docker.com/community-edition
 
@@ -19,7 +19,7 @@ Note: Docker for Windows requires Windows 10 Professional or Windows 10 Enterpri
 
 ## Docker Toolbox installation
 
-If you are using Windows and do not have the requirements to install Docker for Windows (see the topic above), you can install Docker Toolbox using the following link:
+If you are using Windows and do not have the requirements to install Docker for Windows (see the topic "Docker installation"), you can install Docker Toolbox using the following link:
 
     https://docs.docker.com/toolbox/overview/
 
