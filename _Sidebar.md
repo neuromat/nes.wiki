@@ -4,6 +4,7 @@
     1. [[Script for Creating Initial Data]]
     1. [[Administration Interface]]
     1. [[Loading ICD data (3.0)]] (Under construction)
+1. [[Installation using a Docker container]]: Shows the step-by-step required to install NES using a Docker container;
 1. [[LimeSurvey]]
     1. [[Guidelines to Integrate NES and LimeSurvey]]
     1. [[How to Integrate NES and LimeSurvey Questionnaire]]
