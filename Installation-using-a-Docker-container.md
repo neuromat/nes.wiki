@@ -33,20 +33,7 @@ Note-3: after installation, running "Docker Quickstart Terminal", maybe Windows 
 
 After Docker (or Docker Toolbox) installation, open the terminal (or  "Docker Quickstart Terminal" if you are using Docker Toolbox) and run the command below to download and run the NES container:
 
-
-    docker run -dit -p 8087:80 -p 8088:81 neuromat/nes
-
-## Using NES Docker container after first loading
-
-After the first loading, NES container is already downloaded and installed in your machine. However, when you restart the machine, the container is stopped. Then, to load it again, it is necessary to known the "container id" and run the start command.
-
-In order to know the "container id", run the command ...
-
-    docker ps -a
-
-... and get the "container id" related to the image "neuromat/nes". After that, run the command below using the "container id":
-
-    docker start <container id>
+    docker run -dit --name nes -p 8087:80 -p 8088:81 neuromat/nes
 
 ## Accessing NES
 
@@ -73,6 +60,12 @@ or
     http://<docker ip>:8088/admin
 
 After access the LimeSurvey login page, use the user "admin" (password "adminN35").
+
+## Using NES Docker container after first loading
+
+After the first loading, NES container is already downloaded and installed in your machine. However, when you restart the machine, the container is stopped. Then, to load it again, it is necessary to start the NES container using the following command:
+
+    docker start nes
 
 ## Useful information
 
