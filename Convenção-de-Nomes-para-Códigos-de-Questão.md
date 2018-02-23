@@ -4,12 +4,12 @@ A lista a seguir contém uma sugestão de prefixos para os tipos de respostas ma
 * Todos os tipos de questões de resposta única → `lst`
 * Todos os tipos de questões de múltipla escolha → `mul`
 * Todos os tipos de perguntas de texto → `txt`
-* Matriz (Números) → `int` or `dec`
+* Matriz (Números) → `int` ou `dec`
 * Matriz (Textos) → `txt`
 * Outros tipos de matrizes → `lst`
 * Data/Hora → `dat`
 * Fórmula → `equ`
-* Entrada numérica → `int` or `dec`
-* Entrada numérica multipla → `int` or `dec`
+* Entrada numérica → `int` ou `dec`
+* Entrada numérica multipla → `int` ou `dec`
 * Sim/Não → `yn`
 * Outros tipos de perguntas → `txt`
