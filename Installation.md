@@ -99,7 +99,7 @@ Edit the database to use the user/password/database created in the previous step
 
     > python manage.py createsuperuser
 
-6. Copy wsgi_default.py file to wsgi.py file and edit wsgi.py
+6. Copy wsgi_default.py file to wsgi.py file and edit wsgi.py:
 
     > cp wsgi_default.py wsgi.py
 
