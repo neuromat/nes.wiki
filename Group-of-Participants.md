@@ -1,4 +1,4 @@
-Participants of the experiments are organized into groups. This page about group of participants is divided into 7 sections:
+Participants of the experiments are organized into groups. This page is about the groups of participants and it is divided into 7 sections:
 * [[Creating and Editing a Group | Group-of-Participants#creating-and-editing-a-group]]
 * [[Visualizing a Group | Group-of-Participants#visualizing-a-group]]
 * [[Inclusion Criteria | Group-of-Participants#inclusion-criteria]]
@@ -20,26 +20,26 @@ However, while creating a new group, the screen asks only for the title and desc
 ![Screenshot of the screen for creating a new group or updating an existing group](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_group.png)
 
 #### Visualizing a Group
-While in the screen for visualizing an experiment, you can see more information about an existing group by clicking its title in the list of groups. While viewing a group, you can delete it by clicking the _Delete_ button. However, this button is visible only for the users that have permission to update the group.
+While in the screen for visualizing an experiment, you can see more information about an existing group by clicking on its title in the list of groups. While viewing a group, you can delete it by clicking the _Delete_ button. However, this button is visible only for the users that have permission to update the group.
 
 ![Screenshot of the screen that shows information about an existing group](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/view_group.png)
 
 #### Inclusion Criteria
-Researchers may include one or more diagnoses to be used as inclusion criteria for participants in the group. This information is only informative. The system does not verify if participants included in the group have the specified disease. To include a new diagnosis, you should type the name or part of the name of the disease. A drop down list of suggestion will be shown for you to select one of the diagnoses from the list. To remove an inclusion criteria, you simply click the :x: button associated to it. Again, only users that have permission to update a group can add or remove inclusion criteria. Non-authorized users cannot see the text field.
+Researchers may include one or more diagnoses to be used as inclusion criteria for participants in the group. This information is only informative. The system does not verify if participants included in the group have the specified disease. To include a new diagnosis, you should type the name or part of the name of the disease or the ICD code. A drop down list of suggestion will be shown for you to select one of the diagnoses from the list. To remove an inclusion criteria, you simply click the :x: button associated to it. Again, only users that have permission to update a group can add or remove inclusion criteria. Non-authorized users can't see the text field.
 
 ![Screenshot of the part of the screen that allows management of inclusion criteria](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/icd.png)
 
 #### Questionnaires of the Experimental Protocol
-To help users visualizing data already collected from participants of the group, the screen that shows detailed information about a group has a specific section that summarizes the number of fills for each questionnaire of the experimental protocol. Each line shows the identification of the questionnaire, the number of fills needed per participant, the total number of fills needed for the group and the total number of fills already done. By clicking the identification of the questionnaire, you can see a screen showing detailed information about the questionnaire and a list of participants. The list includes a graphical representation of the number of fills already done by the participant in relation to the number of fills needed from the participant and the date of each started or finished fill. The date is a link to a page that allows you to finish the fill, in case of an uncompleted fill, or a page that shows the answers, in case of a completed fill. See [[Managing a Questionnaire Fill]] for more details.
+To help users visualizing data already collected from participants of the group, the screen that shows detailed information about a group has a specific section that summarizes the number of fills for each questionnaire of the experimental protocol. Each line shows the identification of the questionnaire, the number of fills needed per participant, the total number of fills needed for the group and the total number of fills already done. Clicking on the identification of the questionnaire, you can see a screen showing detailed information about the questionnaire and a list of participants. The list includes a graphical representation of the number of fills already done by the participant in relation to the number of fills needed from the participant and the date of each started or finished fill. The date is a link to a page that allows you to finish the fill, in case of an uncompleted fill, or a page that shows the answers, in case of a completed fill. See [[Managing a Questionnaire Fill]] for more details.
 
 ![Screenshot of the screen that gives detailed information about a questionnaire from the experimental protocol of the group](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/questionnaire_of_a_group_with_list_of_participants.png)
 
 #### Listing and Inserting Participants
-A group can have an unlimited number of participants. If no participant has yet been registered in the group, you will see a _Register_ button. 
+A group can have an unlimited number of participants. If no participant has yet been registered in the group, you will see a _Add participant/s_ button. 
 
 ![Screenshot of the screen that shows a Register button for a group with no participants](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/group_new_participant.png)
 
-If at least one participant was registered, you will see a link whose text informs the number of participants already registered. Both this link and the _Register_ button will take the user to a screen that allows a participant to be registered and lists the participants already registered. If you do not have the [[permission | Permissions]] to add a participant to a group, you will only see a message informing the number of participants already registered.
+If at least one participant was registered, you will see a link whose text informs the number of participants already registered. Both this link and the _Add participant/s_ button will take the user to a screen that allows a participant to be registered and lists the participants already registered. If you do not have the [[permission | Permissions]] to add a participant to a group, you will only see a message informing the number of participants already registered.
 
 
 To register a new participant, you should type the name or the CPF of the participant. While the user types, the system suggests participants that match the typed term. Suggestions are given since the first character typed. Each suggestion is a link. By clicking the link, you include the participant in the list of registered participants.
