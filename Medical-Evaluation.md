@@ -11,14 +11,13 @@ In this page you will see:
 
 #### Medical Evaluation Tab
 
-You can view the [[Participants]] page to understand how to navigate between tabs.
+You can visit the [[Participants]] page to understand how to navigate between tabs.
 
 #### Viewing Medical Evaluation
 
-![Screenshot showing a list of medical evaluation]
-(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_view.png)
+![Screenshot showing a list of medical evaluation](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_view.png)
 
-In this screen you can see a list, sorted by date, where each line represents a medical evaluation registered for that participant. Each line shows the date and responsible of the evaluation. Click a :mag: button to see details about the medical evaluation. Details are diagnosis and exams.
+In this screen you can see a list, sorted by date, where each line represents a medical evaluation registered for the participant. Each line shows the date and responsible of the evaluation. To see details about the medical evaluation, namely diagnosis and exams, click on the :mag: button.
 
 ![Screenshot showing the diagnoses and exams of a medical evaluation]
 (https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_view_diag_exam.png)
