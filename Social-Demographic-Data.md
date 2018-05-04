@@ -7,10 +7,9 @@ In this page you will see:
 
 #### Social Demographic Data Tab
 
-You can view the [[Participants]] page to understand how to navigate between tabs.
+You can visit the [[Participants]] page to understand how to navigate between tabs.
 
-![Screenshot showing the participant's social demographic data]
-(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_socialdemographic_data.png)
+![Screenshot showing the participant's social demographic data](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_socialdemographic_data.png)
 
 Personal data tab is divided into the following sections:
 
@@ -19,7 +18,7 @@ Personal data tab is divided into the following sections:
 
 #### Basic Information
 
-In this section, you can view or edit some social demographic data or the participant:
+In this section, you can see or edit some social demographic data of the participant:
 * Natural of;
 * Citizenship;
 * Profession;
@@ -27,19 +26,17 @@ In this section, you can view or edit some social demographic data or the partic
 * Indication if the participant receives a benefit from government;
 * Payment method;
 * Religion; and
-* Flesh tone
+* Skin tone.
 
-![Screenshot of part of the screen showing, among other things, participant's place of birth, profession, religion, and race]
-(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_socialdemographic_basic_info.png)
+![Screenshot of part of the screen showing, among other things, participant's place of birth, profession, religion, and race](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_socialdemographic_basic_info.png)
 
 #### Social Class 
 
 The address section contains (all information is optional):
 * Schooling;
 * Amount of comfort itens; and
-* Social class
+* Social class.
 
-This section calculates the social class of the participant according to the _Critério Brasil 2013_ classification. For that, you have to inform the amount comfort items that the participant's family has, like TV, DVD, Radio, number of bathrooms in the house, automobile, number of housekeeping employees, wash machine, refrigerator, and freezer. You can click the quantities for each item. The resulting social class is shown in the *Calculated social class* field.
+This section calculates the social class of the participant according to the _Critério Brasil 2013_ classification. For that, you have to inform the amount comfort items that the participant's family has, like TV, DVD, Radio, number of bathrooms in the house, Automobile, number of housekeeping employees, Wash machine, Refrigerator and Freezer. You can select from the options the quantities for each item. The resulting social class is shown in the *Calculated social class* field.
 
-![Screenshot of part of the screen that shows the schooling, the calculated social class and the amount of comfort itens used in the calculus]
-(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_socialdemographic_social_class.png)
+![Screenshot of part of the screen that shows the schooling, the calculated social class and the amount of comfort itens used in the calculus](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_socialdemographic_social_class.png)
