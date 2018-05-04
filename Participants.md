@@ -13,7 +13,7 @@ In order to access participants registered at NES, click the *Participants* menu
 
 You can also insert a new participant, if you have permission to it (see [[Permissions]] for more information), by clicking *Insert new* button. 
 
-### Viewing a Participant
+#### Viewing a Participant
 
 After selecting a participant from the search result list, the participant's personal information is shown.
 
