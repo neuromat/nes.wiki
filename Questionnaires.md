@@ -5,7 +5,7 @@ In this section, you will find the following information:
 * [[Inserting a New Questionnaire | Questionnaires#inserting-a-new-questionnaire]]
 * [[Viewing a Questionnaire | Questionnaires#viewing-a-questionnaire]]
     * [[Questionnaire title and type | Questionnaires#questionnaire-title-and-type]]
-    * [[Answered as Entrance Evaluation | Questionnaires#answered-as-entrance-evaluation]]
+    * [[Answered by Participants | Questionnaires#answered-by-participants]]
     * [[Use in Experiments | Questionnaires#use-in-experiments]] 
 * [[Deleting a Questionnaire | Questionnaires#deleting-a-questionnaire]]
 * [[Setting sensitive questions | Setting-sensitive-questions-in-questionnaires]]
