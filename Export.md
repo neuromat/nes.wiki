@@ -15,5 +15,5 @@ For each type of export, you can filter the group of participants whose data you
 ![screenshot for export selected participants](https://github.com/neuromat/nes/blob/dev/resources/Participant%20selection.png)
 
 The participants can be filtered by gender, marital status, locations, diagnosis and age. As shows the picture below.
-![screenshot for export selected participants](https://github.com/neuromat/nes/blob/dev/resources/Participant%20selection%20options.png)
 
+![screenshot for export selected participants](https://github.com/neuromat/nes/blob/dev/resources/Participant%20selection%20options.png)
