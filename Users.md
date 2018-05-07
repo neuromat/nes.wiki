@@ -1,4 +1,4 @@
-To have access to NES, you have to be a registered user. This page about users is divided into 5 sections:
+To have access to NES, you have to be a registered user. This page about users and it is divided into 5 sections:
 * [[List of Users | Users#list-of-users]]
 * [[Creating and Editing a User | Users#creating-and-editing-a-user]]
 * [[Logging in and out | Users#logging-in-and-out]]
@@ -6,7 +6,7 @@ To have access to NES, you have to be a registered user. This page about users i
 * [[Resetting the Password | Users#resetting-the-password]]
 
 #### List of Users
-To access the list of users registered in the system, click the _Users_ menu item. This screen allows the creation of a new user or the visualisation of an existing user.
+To access the list of users registered in the system, click the _Users_ menu item. This screen allows the creation of a new user or the visualization of an existing one.
 
 ![Screenshot of the screen that shows the list of registered users](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/list_of_users.png)
 
@@ -14,7 +14,7 @@ To access the list of users registered in the system, click the _Users_ menu ite
 A user contains:
 * A first name;
 * A last name;
-* An username (obligatory);
+* An user name (obligatory);
 * An e-mail (obligatory);
 * A password (obligatory); and
 * A list of roles (obligatory).
@@ -28,14 +28,14 @@ After typing the url of NES, the first screen you see is the login screen. This 
 
 ![Screenshot of the screen that allows you to log into NES](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/login.png)
 
- If you do not remember you pass word, you can click the link _Forgot my password_, which allows you to [[reset the password | Users#resetting-the-password]].
+If you don't remember your password, you can click in the link _Forgot my password_, which allows you to [[reset the password | Users#resetting-the-password]].
 
 To log out, you should click your username shown in the top-right corner of the page and choose the _Exit_ option.
 
 ![Screenshot of the part of the screen that allows to log out from NES](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/logout.png)
 
 #### Changing the password
-In the same manu where the option to log out is located, you can also access the screen to change your password. You have to inform your current password and twice the new password. The rules to create the password are the same as indicated in the section about [[creating and editing a user | Users#creating-and-editing-a-user]]
+In the same manu where the option to log out is located, you can access the screen to change your password. You have to inform your current password once and the new password twice. The rules to create the password are the same as indicated in the section about [[creating and editing a user | Users#creating-and-editing-a-user]]
 
 ![Screenshot of the screen that allows changing your password](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/change_password.png)
 
@@ -43,7 +43,7 @@ After confirming, you are redirected to the screen for searching participants.
 
 #### Resetting the password
 
-If you forgot your password and can no longer log in, you can reset your password. In the log in screen, click the _Forgot my password_ link. You will be asked your e-mail, so that a message is sent to you with a link that gives you access to create a new password.
+If you forgot your password and no longer can login, you can reset your password. In the login screen, click the _Forgot my password_ link. Your e-mail will be asked, so that a message can be sent to you with a link that gives you access to create a new password.
 
 ![Screenshot of the screen that asks your e-mail address to proceed resetting your password](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/reset_password_email_form.png)
 
@@ -51,7 +51,7 @@ After typing your e-mail address, you will see a message explaining about the e-
 
 ![Screenshot of the screen that shows a message informing about the e-mail with instructions on how to reset your password](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/reset_password_message.png)
 
-After clicking the link in the e-mail you received, you will see a screen where you are asked to type your new password twice. Rules to create a password in this screen are more restrictive. The more complex is the password you create, bigger the chances that it gets accepted. A possible password has at least 8 characters, including upper case letters and digits.
+After clicking the link in the e-mail you received, you will see a screen where you will be asked to type your new password twice. Rules to create a password in this screen are more restrictive. The more complex your new password, higher the chances that it gets accepted. A possible password has at least 8 characters, including upper case letters and digits or special characters.
 
 ![Screenshot of the screen that asks for the new password](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/reset_password.png)
 
