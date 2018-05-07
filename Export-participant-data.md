@@ -3,11 +3,11 @@ In the exportation by participant, you can filter of which participants you want
 ![screenshots participant data menu](https://github.com/neuromat/nes/blob/dev/resources/export_participant_data1.png)![screenshots participant data menu](https://github.com/neuromat/nes/blob/dev/resources/export_participant_data2.png)
 
 This page is about participant's data exportation and it is divided into the following sections:
-* [[General Information | Export#general-information]]
-* [[Questionnaire Information | Export#questionnaire-information]]
-* [[Participants | Export#participants]]
-* [[Diagnosis | Export#diagnosis]]
-* [[Executing a export | Export#executing-a-export]]
+* [[General Information | Export participant data#general-information]]
+* [[Questionnaire Information | Export participant data#questionnaire-information]]
+* [[Participants | Export participant data#participants]]
+* [[Diagnosis | Export participant data#diagnosis]]
+* [[Executing a export | Export participant data#executing-a-export]]
 
 ### General Information
 In this section, you are able to configure the structure of the directory where the questionnaires will be stored, the questionnaires evaluation headings and responses format that will be exported from information at LimeSurvey.
