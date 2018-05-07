@@ -48,7 +48,7 @@ A _questionnaire_ contains:
 * An identification (obligatory);
 * A description;
 * A duration; and
-* The name of a questionnaire in LimeSurvey (obligatory).
+* The name of a questionnaire at LimeSurvey (obligatory).
 
 ![Screenshot of the screen for creating a new questionnaire or updating an existing questionnaire](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/edit_questionnaire.png)
 
@@ -63,10 +63,11 @@ The _set of steps_ is a special type of step, because it is used to aggregate us
 A _stimulus_ contains:
 * An identification (obligatory);
 * A description;
-* A duration; and
-* A type (obligatory).
+* A duration;
+* A type (obligatory); and
+* A media file containing the file of the stimulus.
 
-The type of stimulus may be one of the types registered in the NES database. The [[script for creating initial data]] includes the following types: Auditory, Gustative, Interoceptive, Olfactory, Somatosensory, Visual.
+The type of stimulus may be one of the types registered in the NES database. The [[script for creating initial data]] includes the following types: Auditory, Olfactory, Visual, Somatosensory, Interoceptive and Gustative.
 
 ![Screenshot of the screen for creating a new stimulus or updating an existing stimulus](https://github.com/neuromat/nes/blob/dev/resources/Stimulus_step.png)
 
@@ -84,11 +85,11 @@ Both a _task for the experimenter_ or a _task for the subject_ contains:
 
 #### EEG
 
-A _EEG_ step represents that an [[Electroencephalography| https://en.wikipedia.org/wiki/Electroencephalography]] will be performed in this moment of the experiment. The setting of this step must be registered previously and defines how all EEG equipment are configured. An EEG step contains:
-* An identification (required);
+A _EEG_ step represents that an [[Electroencephalography| https://en.wikipedia.org/wiki/Electroencephalography]] will be performed at this moment of the experiment. The setting of this step must be registered previously and defines how all EEG equipment are configured. An EEG step contains:
+* An identification (obligatory);
 * A duration;
-* A description;
-* An EEG setting (required).
+* A description; and
+* An EEG setting (obligatory).
 
 ![Screenshot of the screen for creating a new EEG step](https://github.com/neuromat/nes/blob/dev/resources/EEG_step.png)
 
@@ -96,10 +97,11 @@ A _EEG_ step represents that an [[Electroencephalography| https://en.wikipedia.o
 
 #### EMG
 
-An _EMG_ step represents that an [[Electromyography| https://en.wikipedia.org/wiki/Electromyography]] will be performed in this moment of the experiment. An EMG step contains:
-* An identification (required);
+An _EMG_ step represents that an [[Electromyography| https://en.wikipedia.org/wiki/Electromyography]] will be performed at this moment of the experiment. An EMG step contains:
+* An identification (obligatory);
 * A duration;
-* A description.
+* A description; and
+* An EMG setting (obligatory).
 
 ![Screenshot of the screen for creating a new EMG step](https://github.com/neuromat/nes/blob/dev/resources/EMG_step.png)
 
@@ -107,18 +109,38 @@ An _EMG_ step represents that an [[Electromyography| https://en.wikipedia.org/wi
 
 #### TMS
 
-An _TMS_ step represents a collect of Transcranial Stimulation
-![Screenshot of the screen for goalkeeper game phase step](https://github.com/neuromat/nes/blob/dev/resources/TMS_step.png)
+An _TMS_ step represents that an [[Transcranial Magnetic Stimulation| https://en.wikipedia.org/wiki/Transcranial_magnetic_stimulation]] will be performed at this moment of the experiment. An TMS step contains:
+* An identification (obligatory);
+* A duration;
+* A description; and
+* An TMS setting (obligatory).
+
+![Screenshot of the screen for creating a new TMS step](https://github.com/neuromat/nes/blob/dev/resources/TMS_step.png)
 
 [[Back to top | Managing-Steps-for-Experimental-Protocol]]
 
 #### Goalkeeper game phase
+
+An _Goalkeeper game phase_ step represents that an [[Goalkeeper game phase| http://game.numec.prp.usp.br]] will be performed at this moment of the experiment. An Goalkeeper game phase step contains:
+* An identification (obligatory);
+* A duration;
+* A description;
+* The software version of the Goalkeeper game used in the experiment (obligatory); and
+* The context tree (obligatory).
 
 ![Screenshot of the screen for goalkeeper game phase step](https://github.com/neuromat/nes/blob/dev/resources/Goalkeeper_game_phase_step.png)
 
 [[Back to top | Managing-Steps-for-Experimental-Protocol]]
 
 #### Generic data collection
+
+A _Generic data collection_ contains:
+* An identification (obligatory);
+* A description;
+* A duration; and
+* A type (obligatory).
+
+The type of Generic data collection may be one of the types registered in the NES database. They can be of the following types: kinematic measures, Stabilometry, Response time, Psychophysical measures, Verbal response, Psychometric scale, Unit recording and Multiunit recording.
 
 ![Screenshot of the screen for goalkeeper generic step](https://github.com/neuromat/nes/blob/dev/resources/Generic_data_step.png)
 
