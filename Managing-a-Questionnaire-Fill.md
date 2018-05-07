@@ -21,7 +21,7 @@ By default, date is filled with the current date, but you can change it.
 
 If you click *New fill* button on this screen, you will be redirected to a [[LimeSurvey]] questionnaire, that can be answered by the participant (see [[Answering a LimeSurvey Questionnaire]], for details).
 
-When finished answering the questionnaire at LimeSurvey, you can go to [[After Leaving LimeSurvey | Managing-a-Questionnaire-Fill#after-leaving-limesurvey]].
+When you finish answering the questionnaire at LimeSurvey, you can go to [[After Leaving LimeSurvey | Managing-a-Questionnaire-Fill#after-leaving-limesurvey]].
 
 #### Continuing a Fill
 
