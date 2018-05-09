@@ -11,18 +11,16 @@ This tab allows to register information about the electrode system used in the a
 
 Note: If the wanted manufacturer, identification and/or the electrode localization system do not exist, they should be added in the [[equipment set up | equipment set up ]] module.
 
-![Screenshot of the screen for EEG Electrode Layout Setting]
-(https://github.com/neuromat/nes/blob/dev/resources/EEG%20electrodeLayoutSettings_v0.10.png)
+![Screenshot of the screen for EEG Electrode Layout Setting](https://github.com/neuromat/nes/blob/dev/resources/EEG%20electrodeLayoutSettings_v0.10.png)
 
 ### Electrode position setting
 
 In this tab is possible to see the image map of the electrode system selected. In the right side of the page is shown the electrode positions used in the experiment. The positions are labeled with the reference name of the system selected.  
 In the editing mode is possible to change the electrode position used by clicking in the check box to enable or disable the position selected. The image map will change showing the choices done. 
 
-Note: If the wanted image map does not exist, this should be added in the [[equipment set up | equipment set up ]] module in the item Electrode Localization System. 
+Note: If the wanted image map to not exist, this should be added in the [[equipment set up | equipment set up ]] module in the item Electrode Localization System. 
 
-![Screenshot of the screen for EEG Electrode Layout Setting]
-(https://github.com/neuromat/nes/blob/dev/resources/EEG%20electrode%20position%20v0.10.png)
+![Screenshot of the screen for EEG Electrode Layout Setting](https://github.com/neuromat/nes/blob/dev/resources/EEG%20electrode%20position%20v0.10.png)
 
 ### Electrode model setting
 
@@ -30,8 +28,7 @@ This tab shows a list with the electrode positions and the model of electrode us
 
 Note: If the wanted electrode model does not exist, this should be added in the [[equipment set up | equipment set up ]] module in the item [[Electrode Model | Electrode Model]].
 
-![Screenshot of the screen for EEG Electrode Layout Setting]
-(https://github.com/neuromat/nes/blob/dev/resources/electrode%20model%20setting%20v0.10.png)
+![Screenshot of the screen for EEG Electrode Layout Setting](https://github.com/neuromat/nes/blob/dev/resources/electrode%20model%20setting%20v0.10.png)
 
 
 [[Back to EEG Settings | EEG Settings]]
