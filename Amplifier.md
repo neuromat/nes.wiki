@@ -19,8 +19,8 @@ For adding a new amplifier, it is needed to register the following information:
 * Gain: in this field is registered the gain by default used by this amplifier.
 * Maximum number of channels;
 * Minimum Common-mode Rejection;
-* Input Impedance;
-* Unit;
+* Input Impedance: the initial impedance of the electrode model registered;
+* Unit: the unit of the impedance registered;
 * Tethering system; and
 * Amplifier detection type.
 
