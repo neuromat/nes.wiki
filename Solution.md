@@ -7,17 +7,15 @@ On this page can be registered information about of the solutions used in any ex
 #### View the list of Solutions
 This page shows the list of solutions contemplated by NES. By clicking a item of the list you can edit this item.
 
-![Screenshot from screen Solution list]
-(https://github.com/neuromat/nes/blob/dev/resources/Solution%20list%20v0.10.png)
+![Screenshot from screen Solution list](https://github.com/neuromat/nes/blob/dev/resources/Solution%20list%20v0.10.png)
 
 #### Add Solution
-For adding a new solution, it needed to register the following information:
+For adding a new solution, you must register the following information:
 
-* Name: the name of the solution. This information is mandatory.
-* Components: the information about the components of the solution.
-* [[Manufacturer | Manufacturer]]: the name of the manufacturer of the solution. This information is mandatory.
+* Name: the name of the solution; (obligatory)
+* Components: the information about the components of the solution; and
+* [[Manufacturer | Manufacturer]]: the name of the manufacturer of the solution. (obligatory)
 
-![Screenshot from screen Solution create/edit]
-(https://github.com/neuromat/nes/blob/dev/resources/Solution%20edit%20v0.10.png)
+![Screenshot from screen Solution create/edit](https://github.com/neuromat/nes/blob/dev/resources/Solution%20edit%20v0.10.png)
 
 [[Back to Equipment set up | Equipment set up ]]
