@@ -5,7 +5,6 @@ NES allows to register the EEG machine settings used in the experiment. The info
 
 Note: If the manufacturer and/or Identification does not exist, it must to be added in the [[Equipment set up | Equipment set up]] module.
 
-![Screenshot of the screen for EEG machine settings]
-(https://github.com/neuromat/nes/blob/dev/resources/EEG%20machine%20settings.png)
+![Screenshot of the screen for EEG machine settings](https://github.com/neuromat/nes/blob/dev/resources/EEG%20machine%20settings.png)
 
 [[Back to EEG Settings | EEG Settings]]
