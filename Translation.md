@@ -1,4 +1,4 @@
-NES offers the  possibility of translating data from Portuguese into English and vice-versa. 
+NES offers the  possibility of translating data and interface from Portuguese into English and vice-versa. 
 
 ### Introduction
 
@@ -6,17 +6,11 @@ Translation is offered from NES system to all users. This version allows transla
 
 Other languages can be installed, but a translation procedure must be created.
 
-In order to change from one language into other, you can access the language menu and click the options of languages.
+In order to switch between one language and another, you access the language menu on top-right and click to see the other languages available.
 
 ![Screenshot showing menu with language option](https://raw.githubusercontent.com/neuromat/nes/dev/resources/translation_menu_english.png)
 
-As soon as you click every translatable information is translated and showed in the screen.
+Once you selected the language, every translatable information will be translated and showed in the screen.
 
 ![Screenshot showing menu with language option](https://raw.githubusercontent.com/neuromat/nes/dev/resources/translation_menu_portuguese.png)
-
-
-Before export runs, it is necessary to select data from participants that will be exported. You see more details on participation selection here.
-
-Data from questionnaire evaluation, participants and diagnosis are offered to export.
-
 
