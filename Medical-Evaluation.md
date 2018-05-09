@@ -36,7 +36,7 @@ You can click on the ![download](https://raw.githubusercontent.com/neuromat/nes/
 
 #### Creating and Editing Medical Evaluation
 
-Clicking *Edit* button enters the [[edition mode | Participants#creating-and-editing-participant]] and allows the creation of a new medical evaluation. Unless for the bottom buttons, the behavior of this edition is the same as [[Viewing Medical Evaluation | Medical-Evaluation#viewing-medical-evaluation]] and it does not allow changing the data. 
+Clicking *Edit* button enters the [[edition mode | Participants#creating-and-editing-a-participant]] and allows the creation of a new medical evaluation. Unless for the bottom buttons, the behavior of this edition is the same as [[Viewing Medical Evaluation | Medical-Evaluation#viewing-medical-evaluation]] and it does not allow changing the data. 
 
 ![Screenshot showing a list of medical evaluation while in the edit mode](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_edit.png)
 
