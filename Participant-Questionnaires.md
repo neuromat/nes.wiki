@@ -6,6 +6,7 @@ In this page you will see:
      * [[Viewing a Questionnaire | Participant-Questionnaires#viewing-a-questionnaire]]
      * [[Deleting a Questionnaire | Participant-Questionnaires#deleting-a-questionnaire]]
      * [[Answering a Questionnaire | Participant-Questionnaires#answering-a-questionnaire]]
+     * [[Editing a Questionnaire | Participant-Questionnaires#editing-a-questionnaire]]
      * [[Including a New Fill | Participant-Questionnaires#including-a-new-fill]]
   * [[List of Experiment Questionnaires | Participant-Questionnaires#list-of-experiment-questionnaires]]
      * [[Viewing a Questionnaire of Experiment | Participant-Questionnaires#viewing-a-questionnaire-of-experiment]]
@@ -62,6 +63,10 @@ When you enter the [[edition mode|Participants#creating-and-editing-a-participan
 * If the fill status is incomplete (yellow message) - you can click _Fill_ field link and access the questionnaire once more (see [[Editing a Questionnaire|Participant-Questionnaires#editing-a-questionnaire]]).
 
 * Start a new fill - you can see [[Including a New Fill|Participant-Questionnaires#including-a-new-fill]], for more information.
+
+#### Editing a Questionnaire
+Clinking at the link with the date of the beginning of the questionnaire filling of an incomplete questionnaire will take you to a _Fill information_ page where you can see data about the participant and the responsible for filling the questionnaire; Clicking on *Continue filling* will take you to a page where you can fill the questionnaire.
+
 
 #### Including a New Fill
 
