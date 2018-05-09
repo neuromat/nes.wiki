@@ -55,7 +55,7 @@ Click either *Delete* button to confirm deletion of the questionnaire or *Cancel
 
 #### Answering a Questionnaire
 
-When you enter the [[edition mode|Participants#creating-and-editing-participant]], different actions can be taken:
+When you enter the [[edition mode|Participants#creating-and-editing-a-participant]], different actions can be taken:
 
 * If the fill status is complete (green message) - you can view the questionnaire fill (see [[Viewing a Questionnaire|Participant-Questionnaires#viewing-a-questionnaire]]). In this case, you will not be able to change the questionnaire fill.
 
@@ -87,7 +87,7 @@ The experiments questionnaires section lists the following fields (sorted by dat
 * Fill (date that a questionnaire was filled)
 * message (indicator that informs if the participant filled the questionnaire, as explained [[here | Participant-Questionnaires#list-of-questionnairefff-fills]])
 
-Even if you are in the [[edition mode | Participants#creating-and-editing-participant]] you can only see information here. If you want to add/continue/remove an experiment questionnaire fill, see [[Questionnaires of the Experimental Protocol | Group-of-Participants#questionnaires-of-the-experimental-protocol]].
+Even if you are in the [[edition mode | Participants#creating-and-editing-a-participant]] you can only see information here. If you want to add/continue/remove an experiment questionnaire fill, see [[Questionnaires of the Experimental Protocol | Group-of-Participants#questionnaires-of-the-experimental-protocol]].
 
 #### Viewing a Questionnaire of Experiment
 
