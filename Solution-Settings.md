@@ -5,9 +5,8 @@ This setting allows to register the solution used in the experiment. The followi
 * [[Identification | Solution]]: The name of the solution. This can be filtered by manufacturer. 
 When an identification is selected, the description field shows information about the solution used.
 
-Note: If the manufacturer and/or Identification does not exist, it must to be added in the [[Equipment set up | Equipment set up ]] module. 
+Note: If the manufacturer and/or Identification does not exist, it has to be added in the [[Equipment set up | Equipment set up ]] module. 
 
-![Screenshot of the screen for Solution]
-(https://github.com/neuromat/nes/blob/dev/resources/Solution%20v0.10.png)
+![Screenshot of the screen for Solution](https://github.com/neuromat/nes/blob/dev/resources/Solution%20v0.10.png)
 
 [[Back to EEG Settings | EEG Settings ]]
