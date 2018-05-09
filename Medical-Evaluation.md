@@ -114,8 +114,7 @@ You can save exam information by clicking *Save* button.
 
 If you click *Back* button, you will see the attached exam.
 
-![Screenshot showing information about a medical evaluation with a diagnosis with details and a exam]
-(https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_show_exam.png)
+![Screenshot showing information about a medical evaluation with a diagnosis with details and a exam](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_medical_evaluation_show_exam.png)
 
 You can include more exams if necessary.
 
