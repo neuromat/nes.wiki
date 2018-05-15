@@ -1,7 +1,7 @@
 NES allows to register the localization system for TMS experiments. INDC is a example of a localization system.
 
 * [[View the list of TMS localization systems | TMS Localization System#view-the-list-of-tms-localization-systems ]]
-* [[Add a TMS Localization System | EMG Placement System#add-a-tms-localization-system ]]
+* [[Add a TMS Localization System | TMS Localization System#add-a-tms-localization-system ]]
 
 ### View the list of TMS localization systems
 This page shows the list of TMS localization systems registered in NES. By clicking a item of the list you can edit this item.
