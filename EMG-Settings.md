@@ -1,6 +1,6 @@
 NES allows to register all the information related to settings and parameters of the equipments and materials involving in the acquisition of EMG raw data. In the EMG experiments the main settings are the electrode(s), the A/D converter and digital filters that are used in the experiment. In the picture below is showed a screenshot for register a new EMG setting: 
 
-![Screenshot of the screen for adding a EMG setting](https://github.com/neuromat/nes/blob/dev/resources/EEG_Setting_add_v1.35.png)
+![Screenshot of the screen for adding a EMG setting](https://github.com/neuromat/nes/blob/dev/resources/EMG_Setting_add_v1.35.png)
 
 The fields that compose the new EMG setting screen are:
 
