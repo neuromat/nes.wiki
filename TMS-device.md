@@ -12,6 +12,6 @@ This page shows the list of TMS devices registered in NES. By clicking a item of
 To add a new TMS device, you have to insert the manufacturer and the identification of the device; optionally, a description, the pulse type and the serial number.
 The picture below show a example of this screen:
 
-![Screenshot from the screen TMS devicem add](https://github.com/neuromat/nes/blob/dev/resources/TMS_device_-_add.png)
+![Screenshot from the screen TMS device add](https://github.com/neuromat/nes/blob/dev/resources/TMS_device_-_add.png)
 
 [[Back to Equipment set up | Equipment set up ]]
