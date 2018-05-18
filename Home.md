@@ -21,7 +21,7 @@ Researchers that not have NES installation can send the data and metadata of his
 
 The Research, Innovation and Dissemination Center for Neuromathematics (CEPID NeuroMat) software development team works continually on the development of Neuroscience Experiments System (NES), an open-source tool to organize, control and manage clinical, neurophysiological and experimental data gathered in hospitals and research institutions.
 
-This documentation is divided in 4 parts:
+This documentation is divided in 6 parts:
 
 1. [[Installation]]: Shows the step-by-step required to install the latest version of NES in a new server;
 1. [[Installation using a Docker container]]: Shows the step-by-step required to install NES using a Docker container;
