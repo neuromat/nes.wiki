@@ -9,18 +9,18 @@ This page is divided into 2 sections:
 The first data created by the script are the groups of users, each having specific [[permissions]]. 
 Six groups are created (translations of the group names are shown in parentheses):
 
-**Administrador** (Administrator):
+**Administrator**:
 * _Add user_
 * _Change user_
 * _Delete user_
 
-**Atendente** (Attendant):
+**Attendant**:
 * _Add participant_
 * _Change participant_
 * _View participant_
 * _Delete participant_
 
-**Fisioterapeuta** (Physiotherapist):
+**Physiotherapist**:
 * Same permissions from an attendant
 * _View clinical record data_
 * _View lists of questionnaires_
@@ -32,11 +32,11 @@ Six groups are created (translations of the group names are shown in parentheses
 * _View entrance questionnaire response_
 * _Delete entrance questionnaire response_
 
-**Médico** (Doctor):
+**Doctor**:
 * Same permissions from a physiotherapist
 * _Add clinical record data_
 
-**Pesquisador júnior** (Junior researcher):
+**Junior researcher**:
 * Same permissions from a physiotherapist
 * _Add research project_
 * _Change research project_
@@ -54,7 +54,7 @@ Six groups are created (translations of the group names are shown in parentheses
 * _Delete participant from a group_
 * _Register equipment_
 
-**Pesquisador sênior** (Senior researcher):
+**Senior researcher**:
 * Same permissions from a junior researcher
 * _Change research project belonging to others_
 * _Export participant_
