@@ -21,11 +21,12 @@ Researchers that not have NES installation can send the data and metadata of his
 
 The Research, Innovation and Dissemination Center for Neuromathematics (CEPID NeuroMat) software development team works continually on the development of Neuroscience Experiments System (NES), an open-source tool to organize, control and manage clinical, neurophysiological and experimental data gathered in hospitals and research institutions.
 
-This documentation is divided in 6 parts:
+This documentation is divided in 7 parts:
 
 1. [[Installation]]: Shows the step-by-step required to install the latest version of NES in a new server;
 1. [[Installation using a Docker container]]: Shows the step-by-step required to install NES using a Docker container;
 1. [[LimeSurvey]]: Explains how LimeSurvey, an open source system for online question-and-answer surveys, can be used in a way that allows integration with NES;
-1. [[User Guide]]: Explains the utility and how to use the functionalities of NES;
+1. [[NeuroMat Open Database]]: Explains about the open-access platform for sharing and searching data and metadata from neuroscience experiments provided by NeuroMat;
+1. [[User Guide]]: Explains the utility and how to use each of the functionalities of NES;
 1. [[Videos]]: Lists video tutorials related to the system; and
 1. [[Training]]: Stores learning materials from training courses on NES and LimeSurvey.
