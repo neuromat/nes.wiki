@@ -11,7 +11,7 @@ You can visit the [[Participants]] page to understand how to navigate between ta
 
 ![Screenshot showing the participant's social demographic data](https://raw.githubusercontent.com/neuromat/nes/DEV-0.2.1/resources/participant_socialdemographic_data.png)
 
-Personal data tab is divided into the following sections:
+Social demographic data tab is divided into the following sections:
 
 * [[Basic Information|Social-Demographic-Data#basic-information]]
 * [[Social Class|Social-Demographic-Data#social-class]]
