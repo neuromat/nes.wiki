@@ -36,15 +36,6 @@ You can manage keywords while viewing the information about a study. To add a ne
 
 ![Screenshot of the part of the screen that allows management of keywords](https://github.com/neuromat/nes/blob/dev/resources/keywords_view.png)
 
-#### Colaborators of a study
-To register the researchers collaborating to a study, they must belongs to a team. To register a team you go to [[Teams menu | Teams]]. 
-
-![Screenshot of colaborator list](https://github.com/neuromat/nes/blob/dev/resources/Colaborator_list.png)
-
-If the researcher you want to include belongs to a team, then you can choose her/him from the list
-
-![Screenshot of colaborator insert](https://github.com/neuromat/nes/blob/dev/resources/Colaborator_insert.png)
-
 #### Experiments of a study
 A study may have multiple [[experiments]]. Again, only users that have [[permission | permissions]] to update a study can add experiments. Non-authorized users can't see the _Insert new_ button.
 
