@@ -1,6 +1,7 @@
 Each study can have several experiments. To manage an experiment, NES provide a page where all details and configuration of it can be registered. This section is about experiments and it is divided into the following topics:
 * [[Creating and Editing an Experiment | Experiments#creating-and-editing-an-experiment]]
 * [[Visualizing an Experiment | Experiments#visualizing-an-experiment]]
+* [[Researchers]]
 * [[Groups of Participants | group of participants]]
 * [[Recording Settings | Recording settings]]
 * [[Steps for Experimental Protocol | managing steps for experimental protocol]]
