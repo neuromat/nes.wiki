@@ -20,7 +20,7 @@
         1. [[Questionnaires|Participant Questionnaires]] 
     1. [[Studies]] 
         1. [[Experiments]] 
-            1. [[Researchers of a Experiment]]
+            1. [[Researchers of an Experiment]]
             1. [[Group of Participants]]
             1. [[Raw data and additional files]]
             1. [[Recording Settings]]
