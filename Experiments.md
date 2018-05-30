@@ -1,7 +1,7 @@
 Each study can have several experiments. To manage an experiment, NES provide a page where all details and configuration of it can be registered. This section is about experiments and it is divided into the following topics:
 * [[Creating and Editing an Experiment | Experiments#creating-and-editing-an-experiment]]
 * [[Visualizing an Experiment | Experiments#visualizing-an-experiment]]
-* [[Researchers | Researchers of an Experiment]]
+* [[Researchers of the Experiment | Researchers of an Experiment]]
 * [[Groups of Participants | group of participants]]
 * [[Recording Settings | Recording settings]]
 * [[Steps for Experimental Protocol | managing steps for experimental protocol]]
@@ -20,6 +20,7 @@ To create an experiment, NES allows to register relevant information about it. A
 ![Screenshot of the screen for creating a new experiment or updating an existing experiment](https://github.com/neuromat/nes/blob/dev/resources/experiment_create.png)
 
 After register the experiment primary information you can start configuring your experiment registering informations such as:
+* A list of [[researchers]] involved in that specific experiment;
 * A list of [[groups of participants | group of participants]]: group of participants involved in the experiment. An experiment can have an unlimited number of group of participants. Only authorized users can see the _Insert new_ button and include new groups to an experiment.
 * [[Equipment settings | Recording settings]]: record of the settings of the equipments involved at the data acquisition. 
 * A list of [[steps for experimental protocol | managing steps for experimental protocol]]: description of the experimental protocol used by each group of participants. An experimental protocol is composed of steps, that may be of one of the following types: _instruction_, _pause_, _questionnaire_, _stimulus_, _task for participant_, _task for the experimenter_, _EEG_, _EMG_, _TMS_, _goalkeeper game phase_, _generic data collection_ or another _set of steps_. A single step may be used more than once in the same experiment. The protocol of an experiment is defined by organizing the uses of steps in a way that determines the moment in which they should happen. This is done inside each group of participant, because the experimental protocol of a group might be different from the experimental protocol of another group. However, as it is possible to use a specific step in more than one group, you access the screen for [[managing steps for experimental protocol]] from the screen for visualizing the experiment.
